@@ -1,0 +1,20 @@
+# Secrets - never commit
+.env
+
+# Virtual environment
+.venv/
+venv/
+
+# Runtime state and generated output
+data/
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,39 @@
+[
+  {
+    "publisher": "Plant Engineering",
+    "source_type": "industry_pub",
+    "url": "https://www.plantengineering.com/feed/"
+  },
+  {
+    "publisher": "Maintworld",
+    "source_type": "industry_pub",
+    "url": "https://www.maintworld.com/feed/"
+  },
+  {
+    "publisher": "FacilitiesNet",
+    "source_type": "industry_pub",
+    "url": "https://www.facilitiesnet.com/rss/facilitiesnetarticles.aspx"
+  },
+  {
+    "publisher": "FacilitiesNet (Maintenance & Operations)",
+    "source_type": "industry_pub",
+    "url": "https://www.facilitiesnet.com/rss/section/Maintenance-Operations--154",
+    "topic": "Maintenance Management"
+  },
+  {
+    "publisher": "FacilitiesNet (Facilities Management)",
+    "source_type": "industry_pub",
+    "url": "https://www.facilitiesnet.com/rss/section/Facilities-Management--149",
+    "topic": "Facilities Management"
+  },
+  {
+    "publisher": "Building Operating Management",
+    "source_type": "industry_pub",
+    "url": "https://www.facilitiesnet.com/rss/bomarticles.asp"
+  },
+  {
+    "publisher": "Facility Maintenance Decisions",
+    "source_type": "industry_pub",
+    "url": "https://www.facilitiesnet.com/rss/msarticles.asp"
+  }
+]

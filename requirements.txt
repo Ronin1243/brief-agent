@@ -1,0 +1,10 @@
+# IMA Intelligence Briefing Agent - dependencies
+# Install inside the venv:  python -m pip install -r requirements.txt
+
+google-genai>=3.7.0        # Gemini SDK (NOT google-generativeai - deprecated)
+groq>=1.7.0                # fallback LLM provider, free tier, no card
+tavily-python>=0.8.5       # web search built for AI agents
+feedparser>=6.0.11         # reads RSS feeds
+requests>=2.32.0           # fetches feeds with a timeout and User-Agent
+python-dotenv>=1.0.1       # loads API keys from .env
+streamlit>=1.40.0          # the dashboard (used from S7)
