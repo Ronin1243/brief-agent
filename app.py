@@ -51,6 +51,9 @@ def _load_secrets() -> None:
 
 
 _load_secrets()
+# analyse read LLM_PROVIDER when it was imported above, before the secrets
+# were loaded. Re-read it now so the Streamlit secret takes effect.
+analyse.PROVIDER = os.getenv("LLM_PROVIDER", "auto").lower()
 
 
 # ----------------------------------------------------------------------
