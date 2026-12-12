@@ -218,3 +218,245 @@ if os.path.exists(_VERIFIED_PATH):
     except (OSError, json.JSONDecodeError) as e:
         print(f"WARNING: could not read feeds_verified.json ({e}). "
               f"Falling back to candidates.")
+
+
+# ======================================================================
+#  PHASE 2 - case-study library
+# ======================================================================
+# Everything below is read by the Phase 2 code (collect_case_studies,
+# casestudy.py, the site's filters). Phase 1 never touches it, so the
+# daily brief keeps working exactly as before.
+
+# --- taxonomy: what the site's filter chips show ------------------------
+# "live" = returns real data on Monday. Everything else is drawn on the
+# page as a dashed "coming soon" chip, so Fahad sees the full vision.
+TYPES = [
+    {"key": "case_study", "label": "Case study", "live": True},
+    {"key": "news",       "label": "News",       "live": True},
+    {"key": "ai_article", "label": "Article",    "live": True},
+    {"key": "blog",       "label": "Blog",       "live": True},
+    {"key": "newsletter", "label": "Newsletter", "live": True},
+    {"key": "magazine",   "label": "Magazine",   "live": False},
+]
+
+YEARS = [
+    {"key": 2026, "label": "2026", "live": True},
+    {"key": 2025, "label": "2025", "live": True},
+    {"key": 2024, "label": "2024", "live": False},
+]
+
+INDUSTRIES = [
+    {"key": "railways",      "label": "Railways",      "live": True},
+    {"key": "energy",        "label": "Energy",        "live": False},
+    {"key": "water",         "label": "Water",         "live": False},
+    {"key": "manufacturing", "label": "Manufacturing", "live": False},
+    {"key": "facilities",    "label": "Facilities",    "live": False},
+    {"key": "oil_gas",       "label": "Oil and gas",   "live": False},
+]
+
+REGIONS = [
+    {"key": "europe",      "label": "Europe",      "live": True},
+    {"key": "middle_east", "label": "Middle East", "live": False},
+    {"key": "asia",        "label": "Asia",        "live": False},
+    {"key": "americas",    "label": "Americas",    "live": False},
+    {"key": "africa",      "label": "Africa",      "live": False},
+]
+
+# --- Europe: ISO code -> display name ------------------------------------
+EUROPE_COUNTRIES = {
+    "AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "HR": "Croatia",
+    "CY": "Cyprus", "CZ": "Czechia", "DK": "Denmark", "EE": "Estonia",
+    "FI": "Finland", "FR": "France", "DE": "Germany", "GR": "Greece",
+    "HU": "Hungary", "IE": "Ireland", "IT": "Italy", "LV": "Latvia",
+    "LT": "Lithuania", "LU": "Luxembourg", "MT": "Malta", "NL": "Netherlands",
+    "PL": "Poland", "PT": "Portugal", "RO": "Romania", "SK": "Slovakia",
+    "SI": "Slovenia", "ES": "Spain", "SE": "Sweden",
+    "GB": "United Kingdom", "CH": "Switzerland", "NO": "Norway",
+    "IS": "Iceland", "RS": "Serbia", "BA": "Bosnia and Herzegovina",
+    "ME": "Montenegro", "MK": "North Macedonia", "AL": "Albania",
+    "UA": "Ukraine", "MD": "Moldova",
+}
+
+# Other names people write for the same country. Lower case.
+COUNTRY_ALIASES = {
+    "uk": "GB", "britain": "GB", "great britain": "GB", "england": "GB",
+    "scotland": "GB", "wales": "GB", "northern ireland": "GB",
+    "holland": "NL", "the netherlands": "NL", "dutch": "NL",
+    "czech republic": "CZ", "german": "DE", "french": "FR",
+    "swiss": "CH", "austrian": "AT", "belgian": "BE", "swedish": "SE",
+    "norwegian": "NO", "danish": "DK", "finnish": "FI", "spanish": "ES",
+    "italian": "IT", "polish": "PL", "hungarian": "HU", "irish": "IE",
+    "portuguese": "PT",
+}
+
+# A railway operator or infrastructure manager pins the country far more
+# reliably than any mention of a place name in the text.
+OPERATOR_COUNTRY = {
+    "network rail": "GB", "great british railways": "GB", "hs2": "GB",
+    "transport for london": "GB", "tfl": "GB", "eurostar": "GB",
+    "prorail": "NL", "nederlandse spoorwegen": "NL", "dutch railways": "NL",
+    "infrabel": "BE", "sncb": "BE", "nmbs": "BE",
+    "sncf": "FR", "sncf réseau": "FR", "sncf reseau": "FR", "ratp": "FR",
+    "deutsche bahn": "DE", "db netz": "DE", "db infrago": "DE",
+    "öbb": "AT", "obb": "AT", "oebb": "AT",
+    "sbb": "CH", "bls": "CH", "rhb": "CH",
+    "trafikverket": "SE", "sj ab": "SE",
+    "bane nor": "NO", "vy": "NO",
+    "banedanmark": "DK", "dsb": "DK",
+    "rfi": "IT", "trenitalia": "IT", "trenord": "IT", "ferrovie dello stato": "IT",
+    "adif": "ES", "renfe": "ES",
+    "infraestruturas de portugal": "PT", "cp - comboios": "PT",
+    "iarnród éireann": "IE", "irish rail": "IE",
+    "pkp plk": "PL", "pkp": "PL",
+    "gysev": "HU", "máv": "HU", "mav": "HU",
+    "správa železnic": "CZ", "sprava zeleznic": "CZ", "české dráhy": "CZ",
+    "väylä": "FI", "vayla": "FI", "vr group": "FI",
+    "cfl": "LU", "zssk": "SK", "žsr": "SK", "cfr": "RO", "hž": "HR",
+}
+
+# --- railways: words that make a page about railways ---------------------
+RAIL_KEYWORDS = [
+    "railway", "railways", "rail ", "rail-", "railroad", "train", "trains",
+    "rolling stock", "locomotive", "metro", "tram", "light rail",
+    "track", "signalling", "signaling", "catenary", "overhead line",
+    "overhead contact", "sleeper", "ballast", "turnout", "switches and crossings",
+    "points", "bogie", "wagon", "depot", "infrastructure manager",
+    "level crossing", "ertms", "etcs",
+]
+
+# --- evidence: who published a case study, and how much that tells us ----
+# Rank 1 is strongest. This is shown on every card, never hidden: most case
+# studies are written by the vendor that sold the solution, and the reader
+# deserves to know that.
+EVIDENCE_LABELS = {
+    "peer_reviewed": ("Peer-reviewed", 1),
+    "operator":      ("Operator-published", 2),
+    "eu_research":   ("EU research", 3),
+    "association":   ("Industry body", 4),
+    "press":         ("Independent press", 5),
+    "consultant":    ("Consultant-reported", 6),
+    "vendor":        ("Vendor-reported", 7),
+}
+
+# domain -> (publisher name, evidence key)
+CASE_STUDY_SOURCES = {
+    # EU research and EU bodies
+    "rail-research.europa.eu": ("Europe's Rail", "eu_research"),
+    "cordis.europa.eu": ("CORDIS (EU research)", "eu_research"),
+    "shift2rail.org": ("Shift2Rail", "eu_research"),
+    "era.europa.eu": ("EU Agency for Railways", "eu_research"),
+    # industry bodies
+    "uic.org": ("UIC", "association"),
+    "cer.be": ("CER", "association"),
+    "eim-rail.eu": ("EIM", "association"),
+    "unife.org": ("UNIFE", "association"),
+    # independent trade press
+    "globalrailwayreview.com": ("Global Railway Review", "press"),
+    "railwaygazette.com": ("Railway Gazette International", "press"),
+    "railtech.com": ("RailTech", "press"),
+    "railway-news.com": ("Railway-News", "press"),
+    "railway-technology.com": ("Railway Technology", "press"),
+    "railjournal.com": ("International Railway Journal", "press"),
+    "railengineer.co.uk": ("Rail Engineer", "press"),
+    "railwaypro.com": ("Railway PRO", "press"),
+    "railadvent.co.uk": ("RailAdvent", "press"),
+    "newcivilengineer.com": ("New Civil Engineer", "press"),
+    "smartrailworld.com": ("SmartRail World", "press"),
+    "railbusinessdaily.com": ("Rail Business Daily", "press"),
+    # operators and infrastructure managers
+    "networkrail.co.uk": ("Network Rail", "operator"),
+    "prorail.nl": ("ProRail", "operator"),
+    "ns.nl": ("Dutch Railways (NS)", "operator"),
+    "infrabel.be": ("Infrabel", "operator"),
+    "sncf-reseau.com": ("SNCF Réseau", "operator"),
+    "sncf.com": ("SNCF", "operator"),
+    "deutschebahn.com": ("Deutsche Bahn", "operator"),
+    "oebb.at": ("ÖBB", "operator"),
+    "sbb.ch": ("SBB", "operator"),
+    "trafikverket.se": ("Trafikverket", "operator"),
+    "banenor.no": ("Bane NOR", "operator"),
+    "bane.dk": ("Banedanmark", "operator"),
+    "rfi.it": ("RFI", "operator"),
+    "adif.es": ("Adif", "operator"),
+    "irishrail.ie": ("Irish Rail", "operator"),
+    "plk-sa.pl": ("PKP PLK", "operator"),
+    "spravazeleznic.cz": ("Správa železnic", "operator"),
+    "infraestruturasdeportugal.pt": ("Infraestruturas de Portugal", "operator"),
+    "vayla.fi": ("Finnish Transport Infrastructure Agency", "operator"),
+    "tfl.gov.uk": ("Transport for London", "operator"),
+    "hs2.org.uk": ("HS2", "operator"),
+    # vendors
+    "siemens.com": ("Siemens Mobility", "vendor"),
+    "alstom.com": ("Alstom", "vendor"),
+    "hitachirail.com": ("Hitachi Rail", "vendor"),
+    "knorr-bremse.com": ("Knorr-Bremse", "vendor"),
+    "skf.com": ("SKF", "vendor"),
+    "konux.com": ("KONUX", "vendor"),
+    "nttdata.com": ("NTT DATA", "vendor"),
+    "ibm.com": ("IBM", "vendor"),
+    "wabteccorp.com": ("Wabtec", "vendor"),
+    "stadlerrail.com": ("Stadler", "vendor"),
+    "caf.net": ("CAF", "vendor"),
+    "plassertheurer.com": ("Plasser & Theurer", "vendor"),
+    "voestalpine.com": ("voestalpine Railway Systems", "vendor"),
+    "nomad-digital.com": ("Nomad Digital", "vendor"),
+    "thalesgroup.com": ("Thales", "vendor"),
+    "sap.com": ("SAP", "vendor"),
+    "ifs.com": ("IFS", "vendor"),
+    "bentley.com": ("Bentley Systems", "vendor"),
+    "hexagon.com": ("Hexagon", "vendor"),
+    "aveva.com": ("AVEVA", "vendor"),
+    # consultancies and engineering firms
+    "kpmg.com": ("KPMG", "consultant"),
+    "mckinsey.com": ("McKinsey", "consultant"),
+    "bcg.com": ("BCG", "consultant"),
+    "deloitte.com": ("Deloitte", "consultant"),
+    "pwc.com": ("PwC", "consultant"),
+    "ey.com": ("EY", "consultant"),
+    "accenture.com": ("Accenture", "consultant"),
+    "capgemini.com": ("Capgemini", "consultant"),
+    "rolandberger.com": ("Roland Berger", "consultant"),
+    "ramboll.com": ("Ramboll", "consultant"),
+    "arcadis.com": ("Arcadis", "consultant"),
+    "atkinsrealis.com": ("AtkinsRéalis", "consultant"),
+    "mottmac.com": ("Mott MacDonald", "consultant"),
+    "arup.com": ("Arup", "consultant"),
+    "wsp.com": ("WSP", "consultant"),
+    "systra.com": ("SYSTRA", "consultant"),
+    # peer-reviewed publishers
+    "mdpi.com": ("MDPI", "peer_reviewed"),
+    "sciencedirect.com": ("ScienceDirect", "peer_reviewed"),
+    "springer.com": ("Springer", "peer_reviewed"),
+    "tandfonline.com": ("Taylor & Francis", "peer_reviewed"),
+    "ieeexplore.ieee.org": ("IEEE Xplore", "peer_reviewed"),
+    "sagepub.com": ("SAGE", "peer_reviewed"),
+    "wiley.com": ("Wiley", "peer_reviewed"),
+}
+
+
+def _domains(evidence: str) -> list[str]:
+    return [d for d, (_, ev) in CASE_STUDY_SOURCES.items() if ev == evidence]
+
+
+# --- the case-study searches ---------------------------------------------
+# (label, query, include_domains or None). Twelve searches per run.
+# Open searches catch sources we have never heard of; domain searches make
+# sure the known good sources are always covered. The word "case study"
+# is in most queries on purpose: that is how these pages describe themselves.
+CASE_STUDY_QUERIES = [
+    ("open: maintenance", "railway maintenance case study results Europe", None),
+    ("open: predictive", "rail infrastructure predictive maintenance case study operator", None),
+    ("open: rolling stock", "rolling stock maintenance case study depot results", None),
+    ("open: track inspection", "track inspection AI case study railway infrastructure manager", None),
+    ("open: asset management", "railway asset management digital twin case study", None),
+    ("open: condition monitoring", "railway signalling overhead line condition monitoring case study", None),
+    ("EU research", "railway maintenance asset management demonstration results", _domains("eu_research")),
+    ("trade press", "case study railway maintenance results", _domains("press")),
+    ("operators", "predictive maintenance programme results railway", _domains("operator")),
+    ("vendors", "railway customer case study maintenance", _domains("vendor")),
+    ("consultants", "rail client case study maintenance asset management", _domains("consultant")),
+    ("peer-reviewed", "railway maintenance case study", _domains("peer_reviewed")),
+]
+
+CASE_STUDY_YEAR_FROM = 2025   # Monday slice: 2025 and 2026
+CASE_STUDY_MAX_RESULTS = 15   # per search; 12 searches -> up to 180 pages

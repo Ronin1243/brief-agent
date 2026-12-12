@@ -11,8 +11,10 @@ S1 builds the RSS half. S2 adds Tavily to the same shape.
 from __future__ import annotations
 
 import html
+import json
+import os
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import feedparser
 import requests
@@ -207,9 +209,15 @@ def _publisher_from_url(url: str) -> tuple[str, str]:
 
 def _tavily_date(value: str | None) -> str | None:
     """Tavily returns RFC-822 dates: 'Thu, 03 Dec 2026 19:00:00 GMT'.
+    General (non-news) searches sometimes return ISO dates instead.
     Returns an ISO date, or None. Never guesses."""
-    if not value:
+    if not value or not isinstance(value, str):
         return None
+    if re.match(r"^\d{4}-\d{2}-\d{2}", value):
+        try:
+            return date.fromisoformat(value[:10]).isoformat()
+        except ValueError:
+            return None
     try:
         from email.utils import parsedate_to_datetime
         return parsedate_to_datetime(value).date().isoformat()
@@ -321,7 +329,282 @@ def collect_all(window_days: int = 7) -> list[dict]:
     return records
 
 
+# ======================================================================
+#  PHASE 2 - CASE STUDIES (S12)
+# ======================================================================
+# Same rule as everything above: this file only FETCHES. Whether a page
+# really is a case study, which country it is about, and what its results
+# are is decided in S13 (casestudy.py). Here we gather candidate pages,
+# with their full text, and save them so S13 can be re-run as often as we
+# like without spending a single extra Tavily credit.
+
+_HERE = os.path.dirname(os.path.abspath(__file__))
+CANDIDATES_PATH = os.path.join(_HERE, "data", "candidates.json")
+RAW_CONTENT_LIMIT = 20_000   # characters kept per page; plenty for extraction
+
+# /2026/04/10/ or /2026-04-10  -> a full date we can trust
+_URL_DATE_RE = re.compile(r"/(20\d{2})[/-](\d{1,2})[/-](\d{1,2})(?=[/\-_.]|$)")
+# /2026/ or /2026-  -> only a year, kept as a hint, never as a date
+_URL_YEAR_RE = re.compile(r"/(20\d{2})(?=[/\-_])")
+
+
+def blank_candidate() -> dict:
+    """The Phase 1 record plus the fields the case-study library needs.
+
+    Built on blank_record() so nothing downstream breaks: every Phase 1
+    field is still there, with the same meaning.
+    """
+    record = blank_record()
+    record.update({
+        "type": "candidate",   # becomes case_study / news / dropped in S13
+        "industry": None,      # S13
+        "region": None,        # S13
+        "country": None,       # S13, ISO code
+        "year": None,          # S13, from the publication date
+        "year_hint": None,     # year seen in the URL or Tavily date
+        "evidence": None,      # vendor / operator / press / ... from the domain
+        "raw_content": "",     # the page text the extraction will read
+        "query_label": None,   # which search found it, for debugging
+        "image": None,         # S14
+    })
+    return record
+
+
+def _host(url: str) -> str:
+    return urlparse(url).netloc.lower().removeprefix("www.")
+
+
+def _case_source(url: str) -> tuple[str, str | None]:
+    """(publisher, evidence) for a URL.
+
+    Matches on a domain boundary, so "siemens.com" matches
+    "mobility.siemens.com" but not "notsiemens.com". Unknown domains get
+    evidence None; S13 decides what they are.
+    """
+    host = _host(url)
+    for domain, (name, evidence) in sources.CASE_STUDY_SOURCES.items():
+        if host == domain or host.endswith("." + domain):
+            return name, evidence
+    return host or "unknown", None
+
+
+def _date_from_url(url: str) -> tuple[str | None, int | None]:
+    """(ISO date or None, year hint or None) read from the URL path.
+
+    A full /YYYY/MM/DD/ is a date. A lone /YYYY/ is only a hint: a page
+    under /2025/ might have been updated in 2026, so it never becomes
+    published_at.
+    """
+    path = urlparse(url).path
+    this_year = date.today().year
+    m = _URL_DATE_RE.search(path)
+    if m:
+        try:
+            d = date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+            if 2000 <= d.year <= this_year:
+                return d.isoformat(), d.year
+        except ValueError:
+            pass
+    m = _URL_YEAR_RE.search(path)
+    if m and 2000 <= int(m.group(1)) <= this_year:
+        return None, int(m.group(1))
+    return None, None
+
+
+def _norm_url(url: str) -> str:
+    """Same page, different tracking codes -> one key."""
+    p = urlparse(url)
+    return f"{p.netloc.lower().removeprefix('www.')}{p.path.rstrip('/')}"
+
+
+def _search_case_studies(client, label: str, query: str,
+                         include_domains: list[str] | None,
+                         year_from: int, max_results: int) -> list[dict]:
+    """One case-study search with full page text. Never raises.
+
+    Tries an exact date range first (from 1 Jan of year_from to today).
+    If the API or the installed client refuses that, retries once with
+    "the last 12 months" - fewer 2025 pages, but the run carries on.
+    """
+    base = {
+        "query": query,
+        "topic": "general",
+        "search_depth": "basic",          # 1 credit per search
+        "max_results": max_results,
+        "include_raw_content": True,      # the full page text, for S13
+    }
+    if include_domains:
+        base["include_domains"] = include_domains
+
+    attempts = [
+        dict(base, start_date=f"{year_from}-01-01", end_date=date.today().isoformat()),
+        dict(base, time_range="year"),
+    ]
+    response, last_error = None, None
+    for i, kwargs in enumerate(attempts):
+        try:
+            response = client.search(**kwargs)
+            break
+        except Exception as e:
+            last_error = e
+            if i == 0:
+                print(f"   [retry] {label}: date range refused "
+                      f"({type(e).__name__}) - trying the last 12 months")
+    if response is None:
+        print(f"   [skip] {label}: {type(last_error).__name__}: {last_error}")
+        return []
+
+    results = response.get("results") if isinstance(response, dict) else None
+    if not results:
+        print(f"   [empty] {label}: no results")
+        return []
+
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    records = []
+    for r in results:
+        if not isinstance(r, dict):
+            continue
+        url, title = r.get("url"), r.get("title")
+        if not url or not title:
+            continue
+
+        publisher, evidence = _case_source(url)
+        url_date, url_year = _date_from_url(url)
+        published = _tavily_date(r.get("published_date")) or url_date
+        raw = r.get("raw_content")
+        raw = raw if isinstance(raw, str) else ""
+
+        record = blank_candidate()
+        record.update({
+            "title": strip_html(title),
+            "url": url,
+            "publisher": publisher,
+            "published_at": published,
+            "summary": strip_html(r.get("content"))[:600],
+            "source_type": evidence or "unknown",
+            "origin": "tavily_case",
+            "retrieved_at": now,
+            "provider_score": r.get("score"),
+            "evidence": evidence,
+            "raw_content": raw[:RAW_CONTENT_LIMIT],
+            "year_hint": int(published[:4]) if published else url_year,
+            "query_label": label,
+        })
+        records.append(record)
+
+    with_text = sum(1 for x in records if x["raw_content"])
+    print(f"   [ok]   {label}: {len(records)} pages ({with_text} with full text)")
+    return records
+
+
+def _save_candidates(records: list[dict], path: str | None = None) -> None:
+    """Atomic write, same pattern as store.py: never leave half a file."""
+    path = path or CANDIDATES_PATH
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    payload = {
+        "saved_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "count": len(records),
+        "records": records,
+    }
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        json.dump(payload, fh, ensure_ascii=False, indent=1)
+    os.replace(tmp, path)
+
+
+def load_candidates(path: str | None = None) -> list[dict]:
+    """The last saved case-study candidates, or [] if there are none."""
+    path = path or CANDIDATES_PATH
+    try:
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+        records = data.get("records", []) if isinstance(data, dict) else []
+        return [r for r in records if isinstance(r, dict)]
+    except (OSError, json.JSONDecodeError):
+        return []
+
+
+def collect_case_studies(year_from: int | None = None,
+                         max_results: int | None = None,
+                         client=None, save: bool = True) -> list[dict]:
+    """Run every case-study search, merge duplicates, save the candidates.
+
+    About 12 Tavily credits per run. Returns the candidate records; the
+    same list is written to data/candidates.json unless save=False.
+    """
+    year_from = year_from or sources.CASE_STUDY_YEAR_FROM
+    max_results = max_results or sources.CASE_STUDY_MAX_RESULTS
+
+    if client is None:
+        from dotenv import load_dotenv
+        load_dotenv()
+        api_key = os.getenv("TAVILY_API_KEY")
+        if not api_key:
+            print("TAVILY_API_KEY missing - cannot search for case studies.")
+            return []
+        try:
+            from tavily import TavilyClient
+            client = TavilyClient(api_key=api_key)
+        except Exception as e:
+            print(f"Could not start Tavily client: {e}")
+            return []
+
+    print(f"Case-study searches ({len(sources.CASE_STUDY_QUERIES)} queries, "
+          f"from {year_from}):")
+    found: dict[str, dict] = {}
+    for label, query, domains in sources.CASE_STUDY_QUERIES:
+        for rec in _search_case_studies(client, label, query, domains,
+                                        year_from, max_results):
+            key = _norm_url(rec["url"])
+            kept = found.get(key)
+            # Same page found by two searches: keep the copy with more text.
+            if kept is None or len(rec["raw_content"]) > len(kept["raw_content"]):
+                found[key] = rec
+
+    records = list(found.values())
+    if save and records:
+        _save_candidates(records)
+        print(f"\nSaved {len(records)} candidates to {CANDIDATES_PATH}")
+    elif save:
+        print("\nNothing found - existing candidates file left untouched.")
+    return records
+
+
+def _print_candidate_summary(records: list[dict]) -> None:
+    from collections import Counter
+
+    print(f"\n{'=' * 70}\n  {len(records)} case-study candidates\n{'=' * 70}")
+    ev = Counter(sources.EVIDENCE_LABELS.get(r.get("evidence"), ("Unknown source",))[0]
+                 for r in records)
+    print("\nBy who published it:")
+    for name, n in ev.most_common():
+        print(f"   {n:>3}  {name}")
+    yrs = Counter(r.get("year_hint") or "unknown" for r in records)
+    print("\nBy year (from date or URL, S13 confirms):")
+    for y, n in sorted(yrs.items(), key=lambda kv: str(kv[0]), reverse=True):
+        print(f"   {n:>3}  {y}")
+    with_text = sum(1 for r in records if r.get("raw_content"))
+    print(f"\nWith full page text: {with_text} of {len(records)}")
+    print("\nFirst 15:")
+    for r in records[:15]:
+        print(f"   [{r.get('year_hint') or '----'}] {r.get('publisher')}: "
+              f"{(r.get('title') or '')[:80]}")
+
+
 if __name__ == "__main__":
+    import sys
+
+    if "--case-studies" in sys.argv:
+        if "--from-cache" in sys.argv:
+            cached = load_candidates()
+            if not cached:
+                print("No saved candidates yet. Run: python collect.py --case-studies")
+            else:
+                _print_candidate_summary(cached)
+        else:
+            _print_candidate_summary(collect_case_studies())
+        raise SystemExit(0)
+
     records = collect_all(window_days=7)
 
     print(f"\n{'=' * 70}")

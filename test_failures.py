@@ -195,6 +195,80 @@ check(analyse._looks_truncated("Cut off half way thr"),
 
 
 # ----------------------------------------------------------------------
+print("\n7. Case-study search fails or returns junk (Phase 2)")
+# ----------------------------------------------------------------------
+check(collect._search_case_studies(BoomClient(), "x", "q", None, 2025, 5) == [],
+      "API error on both attempts: returns empty, run continues")
+
+
+class DateRefusingClient:
+    """Refuses the exact date range, accepts 'last 12 months'."""
+    def __init__(self):
+        self.calls = []
+
+    def search(self, **kw):
+        self.calls.append(kw)
+        if "start_date" in kw:
+            raise TypeError("unexpected keyword argument 'start_date'")
+        return {"results": [{"url": "https://www.railwaygazette.com/2026/04/10/a",
+                             "title": "Track case study", "content": "c",
+                             "raw_content": "full text"}]}
+
+
+c = DateRefusingClient()
+out = collect._search_case_studies(c, "x", "q", None, 2025, 5)
+check(len(out) == 1 and len(c.calls) == 2 and "time_range" in c.calls[1],
+      "date range refused: retries with last 12 months and keeps results")
+check(out and out[0]["published_at"] == "2026-04-10" and out[0]["evidence"] == "press",
+      "date read from URL, evidence read from domain")
+
+
+class JunkClient:
+    def search(self, **kw):
+        return {"results": ["not a dict", {"url": None, "title": "x"},
+                            {"url": "https://a.example/p", "title": "Ok",
+                             "raw_content": {"weird": "type"}}]}
+
+
+out = collect._search_case_studies(JunkClient(), "x", "q", None, 2025, 5)
+check(len(out) == 1 and out[0]["raw_content"] == "",
+      "junk results skipped; non-text page content becomes empty string")
+
+check(collect._case_source("https://notsiemens.com/x")[1] is None
+      and collect._case_source("https://mobility.siemens.com/x")[1] == "vendor",
+      "domain match respects boundaries (notsiemens.com is not Siemens)")
+
+check(collect._date_from_url("https://x.example/2025/news/a") == (None, 2025)
+      and collect._date_from_url("https://x.example/2099/01/01/a") == (None, None),
+      "year-only URL is a hint, not a date; future years ignored")
+
+
+class DupClient:
+    def search(self, **kw):
+        return {"results": [
+            {"url": "https://www.example.org/cs?utm=1", "title": "A", "raw_content": "short"},
+            {"url": "https://example.org/cs/", "title": "A", "raw_content": "much longer text"},
+        ]}
+
+
+tmp = tempfile.mkdtemp()
+collect.CANDIDATES_PATH = os.path.join(tmp, "candidates.json")
+out = collect.collect_case_studies(client=DupClient(), max_results=2)
+check(len(out) == 1 and out[0]["raw_content"] == "much longer text",
+      "same page from two searches: merged, copy with more text kept")
+check(len(collect.load_candidates()) == 1 and not os.path.exists(collect.CANDIDATES_PATH + ".tmp"),
+      "candidates saved atomically and load back")
+with open(collect.CANDIDATES_PATH, "w") as fh:
+    fh.write("{ broken")
+check(collect.load_candidates() == [], "corrupt candidates file: empty, no crash")
+_before = open(collect.CANDIDATES_PATH).read()
+check(collect.collect_case_studies(client=EmptyClient()) == []
+      and open(collect.CANDIDATES_PATH).read() == _before,
+      "nothing found: returns empty and leaves the saved file untouched")
+shutil.rmtree(tmp)
+
+
+# ----------------------------------------------------------------------
 print("\n" + "=" * 62)
 passed = sum(1 for ok, _ in results if ok)
 print(f"  {passed}/{len(results)} failure paths handled")
