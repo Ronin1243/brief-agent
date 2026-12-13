@@ -269,6 +269,178 @@ shutil.rmtree(tmp)
 
 
 # ----------------------------------------------------------------------
+print("\n8. The case-study engine meets bad pages and a lying model (Phase 2)")
+# ----------------------------------------------------------------------
+import casestudy
+import library
+
+PAGE = ("GYSEV, the Hungarian-Austrian railway, worked with NTT DATA on track inspection. "
+        "Video and LiDAR data from the inspection train were analysed with AI. "
+        "The project delivered 20% lower total cost of ownership for track maintenance. "
+        "Maintenance time fell by 20% compared with manual inspection. "
+        "Published 10 March 2026. ") * 2
+
+
+def fake_writer(answer):
+    return lambda prompt, label: (answer, "fake-model")
+
+
+good = {"kind": "case_study", "organisation": "GYSEV", "country": "Hungary",
+        "title": "GYSEV uses AI to plan track maintenance", "standfirst": "s",
+        "results": [
+            {"value": "20%", "label": "lower total cost of ownership",
+             "quote": "The project delivered 20% lower total cost of ownership for track maintenance."},
+            {"value": "35%", "label": "fewer delays", "quote": "Delays fell by 35%."},
+            {"value": "20%", "label": "less maintenance time",
+             "quote": "Maintenance time went down 20 percent versus manual inspection."}],
+        "published_date": "2026-03-10", "published_date_quote": "Published 10 March 2026.",
+        "publisher_type": "vendor"}
+rec = {"url": "https://uk.nttdata.com/insights/case-studies/gysev", "title": "GYSEV case",
+       "publisher": "NTT DATA", "evidence": "vendor", "raw_content": PAGE,
+       "retrieved_at": "2026-12-12T10:00:00+00:00"}
+
+item, outcome = casestudy.build_item(rec, good, "fake")
+vals = [r["value"] for r in item["results"]] if item else []
+check(item and "35%" not in vals, "invented result (35% fewer delays) removed: not on the page")
+check(item and len(vals) == 2
+      and all(casestudy._norm(r["quote"]) in casestudy._norm(PAGE) for r in item["results"]),
+      "paraphrased quote replaced by the page's own sentence")
+check(item and item["country"] == "HU" and item["region"] == "europe" and item["year"] == 2026,
+      "country from operator list, region Europe, year from the stated date")
+
+liar = dict(good, organisation="Network Rail")
+check(casestudy.build_item(rec, liar, "fake")[0] is None,
+      "organisation not on the page: rejected")
+
+noresult = dict(good, results=[{"value": "50%", "label": "x", "quote": "y"}], outcome_quote=None)
+it2, out2 = casestudy.build_item(rec, noresult, "fake")
+check(it2 and it2["type"] == "news" and out2 == "project_update",
+      "no verifiable outcome: kept as a project update, not a case study")
+
+abroad = dict(good, organisation="NTT DATA", country="Morocco")
+it3, _ = casestudy.build_item(rec, abroad, "fake")
+check(it3 and it3["region"] == "other" and it3["country"] is None,
+      "country outside Europe: kept out of the Europe filter")
+
+check(casestudy.parse_json("```json\n{\"kind\": \"review\",}\n```") == {"kind": "review"}
+      and casestudy.parse_json("I cannot help with that") is None,
+      "model wraps JSON in fences or answers in prose: parsed or safely None")
+
+check(casestudy.screen({"url": "https://www.instagram.com/p/x", "title": "Rail", "raw_content": PAGE})
+      and casestudy.screen({"url": "https://x.org/a", "title": "A systematic literature review of rail",
+                            "raw_content": PAGE})
+      and casestudy.screen({"url": "https://x.org/a", "title": "Soil remediation reaches targets",
+                            "raw_content": "We reduced contamination by 40% in the track record of our "
+                                           "results at many points. " * 20}),
+      "rules drop social media, literature reviews, and pages not about railways")
+
+check(casestudy.date_from_html('<meta property="article:published_time" content="2026-04-02T08:00:00Z">')
+      == "2026-04-02" and casestudy.date_from_html("<html>no date</html>") is None,
+      "publication date read from page metadata; none invented when absent")
+
+tmp = tempfile.mkdtemp()
+casestudy.EXTRACT_CACHE_PATH = os.path.join(tmp, "cache.json")
+library.LIBRARY_PATH = os.path.join(tmp, "library.json")
+_slept = casestudy.time.sleep
+casestudy.time.sleep = lambda s: None
+calls = []
+
+
+def counting_writer(prompt, label):
+    calls.append(1)
+    return json.dumps(good), "fake"
+
+
+out = casestudy.run(writer=counting_writer, candidates=[dict(rec), dict(rec, url=rec["url"] + "-2")])
+casestudy.fetch_html = lambda url: ""
+out_again = casestudy.run(writer=counting_writer, candidates=[dict(rec), dict(rec, url=rec["url"] + "-2")])
+check(len(calls) == 2 and len(out_again) == 2,
+      "second run uses the cache: no extra AI calls")
+check(len({i["slug"] for i in out}) == 2, "two items get two different page addresses")
+
+
+def down_writer(prompt, label):
+    raise RuntimeError("No provider could write the extraction.")
+
+
+before = library.load_library()
+casestudy.EXTRACT_CACHE_PATH = os.path.join(tmp, "cache2.json")
+check(casestudy.run(writer=down_writer, candidates=[dict(rec, url="https://n.example/z")]) == []
+      and library.load_library() == before,
+      "every AI provider down: nothing published, library left untouched")
+casestudy.time.sleep = _slept
+shutil.rmtree(tmp)
+
+
+# ----------------------------------------------------------------------
+print("\n9. Images are missing, broken or logos (Phase 2)")
+# ----------------------------------------------------------------------
+import images
+
+html = ('<head><meta property="og:image" content="/media/track-inspection.jpg">'
+        '<meta property="og:image:width" content="1200"></head>')
+url, width = images.og_image(html, "https://www.railwaygazette.com/news/a")
+check(url == "https://www.railwaygazette.com/media/track-inspection.jpg" and width == 1200,
+      "relative preview image turned into a full address")
+check(images.is_bad_image("https://x.com/assets/logo-2024.png")
+      and images.is_bad_image("https://x.com/a.jpg", width=300)
+      and not images.is_bad_image("https://x.com/photo.jpg", width=1200),
+      "logos and small images rejected, real photos kept")
+
+item = {"type": "case_study", "url": "https://x.example/cs", "title": "T",
+        "publisher": "X", "industry": "railways", "asset": "Track", "topics": []}
+no_page = lambda u: ""
+no_stock = lambda q: []
+img = images.find_image(item, fetch=no_page, stock=no_stock)
+check(img["source"] == "placeholder", "no page image and no stock: designed placeholder, never empty")
+
+stock = lambda q: [{"url": "https://images.pexels.com/1.jpg", "source": "stock",
+                    "credit": "Photo by A on Pexels", "credit_url": "https://pexels.com/1", "alt": q},
+                   {"url": "https://images.pexels.com/2.jpg", "source": "stock",
+                    "credit": "Photo by B on Pexels", "credit_url": "https://pexels.com/2", "alt": q}]
+img = images.find_image(item, fetch=lambda u: '<meta property="og:image" content="https://x.example/logo.png">',
+                        stock=stock)
+check(img["source"] == "stock" and img["credit"].startswith("Photo by") and len(img["alternatives"]) == 1,
+      "page image is a logo: stock photo used, credited, alternatives kept for the editor")
+
+_get = images.requests.get
+images.requests.get = lambda *a, **k: (_ for _ in ()).throw(requests.ConnectionError("x"))
+check(images.openverse_search("railway track") == [],
+      "stock library unreachable or over its limit: returns empty, placeholder follows")
+images.requests.get = _get
+
+images.STOCK_CACHE_PATH = os.path.join(tempfile.mkdtemp(), "stock.json")
+_calls = []
+images.openverse_search = lambda q, n=20: (_calls.append(q) or
+                                           [{"url": f"https://p.example/{i}.jpg", "source": "stock",
+                                             "credit": "Photo: A, CC BY 2.0", "credit_url": "u",
+                                             "alt": q} for i in range(5)])
+images.stock_search("railway track"); images.stock_search("railway track")
+check(len(_calls) == 1, "each photo theme searched once, then served from the saved file")
+check(images.stock_query({"title": "Monitoring railway bridges as trains pass"}) == "railway bridge"
+      and images.stock_query({"title": "Something else"}) == "train railway",
+      "photo theme chosen from the item's subject")
+
+ai_item = dict(item, type="ai_article")
+img = images.find_image(ai_item, fetch=lambda u: '<meta property="og:image" content="https://x.example/p.jpg">',
+                        stock=stock)
+check(img["source"] == "stock", "AI articles never borrow a source site's image")
+
+_key = os.environ.pop("PEXELS_API_KEY", None)
+check(images.pexels_search("railway") == [], "no Pexels key: returns empty, no crash")
+if _key:
+    os.environ["PEXELS_API_KEY"] = _key
+
+tmp = tempfile.mkdtemp()
+library.LIBRARY_PATH = os.path.join(tmp, "library.json")
+library.save_library([dict(item), dict(item, url="https://x.example/2", title="U")])
+out = images.run(fetch=no_page, stock=no_stock)
+check(len(out) == 2 and all(i.get("image") for i in library.load_library()),
+      "every library item ends up with an image")
+shutil.rmtree(tmp)
+
+
+# ----------------------------------------------------------------------
 print("\n" + "=" * 62)
 passed = sum(1 for ok, _ in results if ok)
 print(f"  {passed}/{len(results)} failure paths handled")

@@ -526,7 +526,9 @@ def load_candidates(path: str | None = None) -> list[dict]:
 
 def collect_case_studies(year_from: int | None = None,
                          max_results: int | None = None,
-                         client=None, save: bool = True) -> list[dict]:
+                         client=None, save: bool = True,
+                         queries: list | None = None,
+                         merge: bool = False) -> list[dict]:
     """Run every case-study search, merge duplicates, save the candidates.
 
     About 12 Tavily credits per run. Returns the candidate records; the
@@ -549,10 +551,14 @@ def collect_case_studies(year_from: int | None = None,
             print(f"Could not start Tavily client: {e}")
             return []
 
-    print(f"Case-study searches ({len(sources.CASE_STUDY_QUERIES)} queries, "
-          f"from {year_from}):")
+    queries = queries or sources.CASE_STUDY_QUERIES
+    print(f"Case-study searches ({len(queries)} queries, from {year_from}):")
     found: dict[str, dict] = {}
-    for label, query, domains in sources.CASE_STUDY_QUERIES:
+    if merge:   # add to what we already have instead of replacing it
+        for rec in load_candidates():
+            found[_norm_url(rec.get("url") or "")] = rec
+    before = len(found)
+    for label, query, domains in queries:
         for rec in _search_case_studies(client, label, query, domains,
                                         year_from, max_results):
             key = _norm_url(rec["url"])
@@ -562,6 +568,8 @@ def collect_case_studies(year_from: int | None = None,
                 found[key] = rec
 
     records = list(found.values())
+    if merge:
+        print(f"\n{len(records) - before} new pages added to the {before} already saved.")
     if save and records:
         _save_candidates(records)
         print(f"\nSaved {len(records)} candidates to {CANDIDATES_PATH}")
@@ -601,6 +609,9 @@ if __name__ == "__main__":
                 print("No saved candidates yet. Run: python collect.py --case-studies")
             else:
                 _print_candidate_summary(cached)
+        elif "--boost" in sys.argv:
+            _print_candidate_summary(collect_case_studies(
+                queries=sources.CASE_STUDY_BOOST_QUERIES, merge=True))
         else:
             _print_candidate_summary(collect_case_studies())
         raise SystemExit(0)

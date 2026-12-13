@@ -35,13 +35,20 @@ load_dotenv()
 # and a hardcoded one eventually 404s.
 MODEL = os.getenv("GEMINI_MODEL", "")
 
+# Seconds one AI request may take before we give up on it and move on.
+AI_TIMEOUT_S = int(os.getenv("AI_TIMEOUT_S", "90"))
+
 
 def _client():
     from google import genai
     api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY missing from .env")
-    return genai.Client(api_key=api_key)
+    # A time limit on every request. Without it, a stalled Google server
+    # leaves the program waiting forever (it did: 40 minutes on one page).
+    from google.genai import types
+    return genai.Client(api_key=api_key,
+                        http_options=types.HttpOptions(timeout=AI_TIMEOUT_S * 1000))
 
 
 def _rank_models(client) -> list[str]:
@@ -263,7 +270,7 @@ def _groq_write(prompt: str, tries: int = 2) -> tuple[str, str] | None:
     if "groq" in _SESSION["exhausted"]:
         return None
 
-    client = Groq(api_key=api_key)
+    client = Groq(api_key=api_key, timeout=AI_TIMEOUT_S, max_retries=1)
     models = GROQ_MODELS
     last = _SESSION.get("last_groq")
     if last in models:
@@ -349,6 +356,16 @@ def _gemini_write(prompt: str, model: str | None = None,
                     return None
                 last_error = f"{name}: {msg[:90]}"
                 break                               # retired or bad request
+            except Exception as e:                 # timeout, dropped connection
+                last_error = f"{name}: {type(e).__name__}"
+                _SESSION["gemini_timeouts"] = _SESSION.get("gemini_timeouts", 0) + 1
+                print(f"   {name} did not answer in time ({type(e).__name__})")
+                if _SESSION["gemini_timeouts"] >= 2:
+                    print("   gemini keeps timing out - using the fallback "
+                          "provider for the rest of this run")
+                    _SESSION["exhausted"].add("gemini")
+                    return None
+                break
         print(f"   giving up on {name}, trying the next model")
 
     print(f"   no Gemini model answered ({last_error})")
@@ -487,7 +504,7 @@ Aim for 600 to 900 words. Write it now."""
 def _looks_truncated(text: str) -> bool:
     """A cut-off draft ends mid-sentence. Cheap to check, embarrassing to miss."""
     tail = text.rstrip()
-    return bool(tail) and tail[-1] not in ".!?)*_`\"\'" and not tail.endswith("---")
+    return bool(tail) and tail[-1] not in ".!?)*_`\"\'}]" and not tail.endswith("---")
 
 
 def _write(prompt: str, label: str) -> tuple[str, str]:

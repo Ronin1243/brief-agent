@@ -336,6 +336,7 @@ EVIDENCE_LABELS = {
     "press":         ("Independent press", 5),
     "consultant":    ("Consultant-reported", 6),
     "vendor":        ("Vendor-reported", 7),
+    "other":         ("Other source", 8),
 }
 
 # domain -> (publisher name, evidence key)
@@ -363,6 +364,9 @@ CASE_STUDY_SOURCES = {
     "newcivilengineer.com": ("New Civil Engineer", "press"),
     "smartrailworld.com": ("SmartRail World", "press"),
     "railbusinessdaily.com": ("Rail Business Daily", "press"),
+    "case-studies.ai": ("Case-Studies.ai", "press"),
+    "rollingstockworld.com": ("Rolling Stock World", "press"),
+    "railway-international.com": ("Railway International", "press"),
     # operators and infrastructure managers
     "networkrail.co.uk": ("Network Rail", "operator"),
     "prorail.nl": ("ProRail", "operator"),
@@ -456,6 +460,20 @@ CASE_STUDY_QUERIES = [
     ("vendors", "railway customer case study maintenance", _domains("vendor")),
     ("consultants", "rail client case study maintenance asset management", _domains("consultant")),
     ("peer-reviewed", "railway maintenance case study", _domains("peer_reviewed")),
+]
+
+# Second pass (S13): name the operators. The first pass found that pages
+# about a named railway's project are the ones that become case studies;
+# generic "case study" searches mostly return papers and vendor brochures.
+CASE_STUDY_BOOST_QUERIES = [
+    ("boost: Network Rail", "Network Rail predictive maintenance results reduced", None),
+    ("boost: ProRail NS", "ProRail OR \"Dutch Railways\" maintenance inspection results", None),
+    ("boost: Deutsche Bahn", "Deutsche Bahn predictive maintenance results digital", None),
+    ("boost: SNCF", "SNCF predictive maintenance results trains infrastructure", None),
+    ("boost: Infrabel OBB SBB", "Infrabel OR ÖBB OR SBB maintenance monitoring results", None),
+    ("boost: Nordics", "Trafikverket OR \"Bane NOR\" OR Banedanmark maintenance results", None),
+    ("boost: Southern Europe", "Adif OR RFI OR Renfe OR Trenitalia predictive maintenance results", None),
+    ("boost: case-study sites", "railway rail train maintenance inspection", ["case-studies.ai", "railway-news.com", "railwaypro.com"]),
 ]
 
 CASE_STUDY_YEAR_FROM = 2025   # Monday slice: 2025 and 2026
