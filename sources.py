@@ -293,6 +293,18 @@ COUNTRY_ALIASES = {
 # reliably than any mention of a place name in the text.
 OPERATOR_COUNTRY = {
     "network rail": "GB", "great british railways": "GB", "hs2": "GB",
+    "gwr": "GB", "great western railway": "GB", "southeastern": "GB",
+    "south eastern railway": "GB", "lner": "GB", "avanti west coast": "GB",
+    "scotrail": "GB", "northern trains": "GB", "transpennine": "GB",
+    "merseyrail": "GB", "crossrail": "GB", "elizabeth line": "GB",
+    "london underground": "GB", "govia thameslink": "GB", "c2c": "GB",
+    "chiltern railways": "GB", "translink": "GB",
+    "metro do porto": "PT", "metro of porto": "PT", "porto metro": "PT",
+    "metro de madrid": "ES", "euskotren": "ES",
+    "arriva nederland": "NL", "de lijn": "BE",
+    "db engineering": "DE", "db cargo": "DE", "s-bahn": "DE", "bvg": "DE",
+    "wiener linien": "AT", "sncf voyageurs": "FR", "transilien": "FR",
+    "getlink": "FR", "eurotunnel": "FR", "ruter": "NO", "atm milano": "IT",
     "transport for london": "GB", "tfl": "GB", "eurostar": "GB",
     "prorail": "NL", "nederlandse spoorwegen": "NL", "dutch railways": "NL",
     "infrabel": "BE", "sncb": "BE", "nmbs": "BE",

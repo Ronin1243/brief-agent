@@ -367,6 +367,15 @@ def _gemini_write(prompt: str, model: str | None = None,
                     return None
                 break
         print(f"   giving up on {name}, trying the next model")
+        if last_error and "server busy" in last_error:
+            # Two busy models in a row means Google is overloaded right now.
+            # Cycling through every model costs minutes per page; switch to
+            # the fallback provider for the rest of this run instead.
+            _SESSION["gemini_busy"] = _SESSION.get("gemini_busy", 0) + 1
+            if _SESSION["gemini_busy"] >= 2:
+                print("   gemini overloaded - using the fallback provider for the rest of this run")
+                _SESSION["exhausted"].add("gemini")
+                return None
 
     print(f"   no Gemini model answered ({last_error})")
     return None

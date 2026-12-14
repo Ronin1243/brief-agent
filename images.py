@@ -38,6 +38,16 @@ STOCK_CACHE_PATH = os.path.join(_HERE, "data", "stock_cache.json")
 TIMEOUT = 12
 MIN_WIDTH = 600   # narrower than this looks blurry on a card
 
+# Sites whose preview "image" is a generated card with the title printed on
+# it. On our page that reads as the headline written twice, so their
+# preview images are never used.
+TEXT_CARD_HOSTS = ("case-studies.ai",)
+
+
+def _text_card_site(url: str | None) -> bool:
+    host = urlparse(url or "").netloc.lower().removeprefix("www.")
+    return any(host == h or host.endswith("." + h) for h in TEXT_CARD_HOSTS)
+
 # URLs that are almost always logos, icons or tracking pixels.
 BAD_IMAGE_RE = re.compile(
     r"logo|icon|favicon|sprite|avatar|placeholder|default[-_]?image|blank|pixel|"
@@ -228,7 +238,8 @@ def find_image(item: dict, fetch=None, stock=None) -> dict:
 
     # 1. The source page's own preview image (not for AI-written pieces,
     #    which IMA publishes as its own and illustrates with licensed photos).
-    if item.get("type") not in ("ai_article", "blog", "newsletter") and item.get("url"):
+    if (item.get("type") not in ("ai_article", "blog", "newsletter") and item.get("url")
+            and not _text_card_site(item["url"])):
         url, width = og_image(fetch(item["url"]), item["url"])
         if not is_bad_image(url, width):
             publisher = item.get("publisher") or urlparse(item["url"]).netloc
@@ -258,7 +269,8 @@ def run(force: bool = False, fetch=None, stock=None) -> list[dict]:
     if not items:
         print("Library is empty. Run: python casestudy.py")
         return []
-    todo = [i for i in items if force or not (i.get("image") or {}).get("source")]
+    todo = [i for i in items if force or not (i.get("image") or {}).get("source")
+            or ((i.get("image") or {}).get("source") == "og" and _text_card_site(i.get("url")))]
     print(f"Finding images for {len(todo)} of {len(items)} items...")
     for n, item in enumerate(todo, 1):
         item["image"] = find_image(item, fetch=fetch, stock=stock)

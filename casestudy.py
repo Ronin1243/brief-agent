@@ -76,8 +76,12 @@ def _norm(text: str | None) -> str:
 
 
 def _sentences(text: str) -> list[str]:
-    flat = re.sub(r"\s+", " ", text or "").strip()
-    return [s.strip() for s in re.split(r"(?<=[.!?])\s+", flat) if s.strip()]
+    """Sentences, also cut at line breaks so list items stay separate."""
+    out = []
+    for line in (text or "").splitlines():
+        flat = re.sub(r"\s+", " ", line).strip()
+        out.extend(s.strip() for s in re.split(r"(?<=[.!?])\s+", flat) if s.strip())
+    return out
 
 
 _WORD_RE = re.compile(r"[a-z0-9]+")
@@ -131,8 +135,29 @@ RESULT_SIGNALS = ("case study", "case-study", "pilot", "trial", "deployed",
                   "increase", "decrease", "%", "achieved", "lower", "fewer")
 
 
+_MD_LINK = re.compile(r"!?\[([^\]]*)\]\([^)]*\)")
+_MD_BARE_URL = re.compile(r"\(https?://[^)]*\)|https?://\S+")
+
+
+def clean_markdown(text: str) -> str:
+    """Plain text from pages that arrive as Markdown.
+
+    Some sites (case-studies.ai among them) send their text with **stars**,
+    [links](https://...) and ### headings. Left in, those end up inside the
+    quotes we show. Line breaks are kept: they separate list items, which
+    must not run together into one giant "sentence".
+    """
+    # [text](url) -> " text "; footnote links like [1](#source-1) vanish.
+    t = _MD_LINK.sub(lambda m: "" if m.group(1).strip().isdigit() else f" {m.group(1)} ", text or "")
+    t = _MD_BARE_URL.sub("", t)
+    t = re.sub(r"[*_`]{1,3}", "", t)
+    t = re.sub(r"(?m)^\s{0,3}(#{1,6}|>|[-+•]|\d+[.)])\s+", "", t)
+    t = re.sub(r"[ \t]+", " ", t)
+    return t
+
+
 def _page_text(rec: dict) -> str:
-    return rec.get("raw_content") or rec.get("summary") or ""
+    return clean_markdown(rec.get("raw_content") or rec.get("summary") or "")
 
 
 _STRONG_RAIL = ("railway", "rail ", "rail-", "railroad", "train", "rolling stock",
@@ -405,6 +430,11 @@ def resolve_country(org: str | None, country: str | None, page_text: str) -> str
         for op, iso in sources.OPERATOR_COUNTRY.items():
             if op and re.search(r"(?<![a-z])" + re.escape(op) + r"(?![a-z])", n):
                 return iso
+    # "metro operator of Porto, Portugal": the country is in the name itself.
+    on = f" {_norm(org)} "
+    for iso, name in sources.EUROPE_COUNTRIES.items():
+        if re.search(r"(?<![a-z])" + re.escape(_norm(name)) + r"(?![a-z])", on):
+            return iso
     c = _norm(country)
     if c:
         for iso, name in sources.EUROPE_COUNTRIES.items():
@@ -574,16 +604,23 @@ def run(limit: int | None = None, screen_only: bool = False, writer=None,
         print("No candidates. Run: python collect.py --case-studies")
         return []
 
-    # Pages Tavily returned without text: try fetching them ourselves.
-    fetched = 0
+    # Pages Tavily returned without text: try fetching them ourselves -
+    # ONCE. The attempt is remembered in candidates.json, so later runs
+    # don't spend 12 seconds per page re-trying pages that never load.
+    fetched = tried = 0
     for rec in candidates:
-        if not rec.get("raw_content") and rail_hits(f"{rec.get('title')} {rec.get('summary')}") >= 1:
+        if (not rec.get("raw_content") and not rec.get("fetch_tried")
+                and rail_hits(f"{rec.get('title')} {rec.get('summary')}") >= 1):
+            tried += 1
+            rec["fetch_tried"] = True
             text = html_to_text(fetch_html(rec.get("url") or ""))
             if len(text) > 300:
                 rec["raw_content"] = text[:collect.RAW_CONTENT_LIMIT]
                 fetched += 1
-    if fetched:
-        print(f"Fetched page text directly for {fetched} pages.\n")
+    if tried:
+        print(f"Fetched page text directly for {fetched} of {tried} pages.\n")
+        if save:
+            collect._save_candidates(candidates)
 
     drops = Counter()
     passed = []
@@ -647,13 +684,23 @@ def run(limit: int | None = None, screen_only: bool = False, writer=None,
             items.append(item)
 
     # Dates still missing: read the page's own metadata, for survivors only.
+    # Looked up once per page, remembered in the extraction cache.
+    date_lookups = 0
     for it in items:
         if not it["published_at"]:
-            found = date_from_html(fetch_html(it["url"] or ""))
+            key = collect._norm_url(it["url"] or "")
+            entry = cache.setdefault(key, {})
+            if "html_date" not in entry:
+                entry["html_date"] = date_from_html(fetch_html(it["url"] or "")) or ""
+                date_lookups += 1
+            found = entry["html_date"]
             if found:
                 it["published_at"] = it["sources"][0]["published_at"] = found
                 it["year"] = int(found[:4])
                 it["score"], it["score_reason"] = score_case_study(it)
+
+    if date_lookups and save:
+        _save_cache(cache)
 
     mark_corroborated(items)
     assign_ids(items)

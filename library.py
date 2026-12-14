@@ -87,3 +87,226 @@ def filter_items(items: list[dict], *, type: str | None = None,
             continue
         out.append(i)
     return out
+
+
+# ======================================================================
+#  S17 - the library online: a "data" branch of the GitHub repo
+# ======================================================================
+# Why a separate branch: Streamlit Cloud redeploys the site whenever the
+# deployed branch (main) changes. Data on "main" would restart the site on
+# every editor approval. The "data" branch is read over the web instead.
+#
+# Two files, two owners, so they never overwrite each other:
+#   library.json   written by the daily builder (case studies, news)
+#   articles.json  written by the editor (AI drafts, approved articles)
+
+import base64
+
+import requests
+
+GITHUB_REPO = os.getenv("GITHUB_REPO", "Ronin1243/brief-agent")
+DATA_BRANCH = os.getenv("DATA_BRANCH", "data")
+ARTICLES_PATH = os.path.join(_HERE, "data", "articles.json")
+_API = "https://api.github.com"
+_TIMEOUT = 15
+
+
+def _token() -> str | None:
+    return os.getenv("GITHUB_TOKEN") or None
+
+
+def _headers() -> dict:
+    h = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
+    if _token():
+        h["Authorization"] = f"Bearer {_token()}"
+    return h
+
+
+def fetch_remote(name: str) -> list[dict] | None:
+    """Items from <name> on the data branch, or None if it can't be read.
+
+    With a token it reads through the GitHub API, which also works for a
+    private repo; without one it reads the public raw file.
+    """
+    try:
+        if _token():
+            r = requests.get(f"{_API}/repos/{GITHUB_REPO}/contents/{name}",
+                             headers=dict(_headers(), Accept="application/vnd.github.raw+json"),
+                             params={"ref": DATA_BRANCH}, timeout=_TIMEOUT)
+        else:
+            r = requests.get(f"https://raw.githubusercontent.com/{GITHUB_REPO}/{DATA_BRANCH}/{name}",
+                             timeout=_TIMEOUT)
+        if r.status_code != 200:
+            return None
+        data = r.json()
+        items = data.get("items", []) if isinstance(data, dict) else []
+        return [i for i in items if isinstance(i, dict)]
+    except Exception:
+        return None
+
+
+_WHY = {
+    401: "the token is wrong or expired. Copy it again into .env as GITHUB_TOKEN=... (no quotes, no spaces).",
+    403: "the token has no write access. Edit the token: Repository permissions -> Contents -> Read and write.",
+    404: "the token cannot see {repo}. Edit the token: Repository access -> Only select repositories -> "
+         "add brief-agent. If the token's Resource owner is not Ronin1243, make a new token with that owner.",
+    409: "the repository is empty or the branch is in a strange state.",
+    422: "GitHub rejected the request (often: the data branch was half-created). Try again once.",
+}
+
+
+def _explain(status: int | None, where: str) -> str:
+    why = _WHY.get(status, "unexpected answer from GitHub.").format(repo=GITHUB_REPO)
+    return f"GitHub said {status} while {where}: {why}"
+
+
+def _ensure_branch() -> None:
+    """Create the data branch from main the first time. Raises on failure."""
+    r = requests.get(f"{_API}/repos/{GITHUB_REPO}/git/ref/heads/{DATA_BRANCH}",
+                     headers=_headers(), timeout=_TIMEOUT)
+    if r.status_code == 200:
+        return
+    repo = requests.get(f"{_API}/repos/{GITHUB_REPO}", headers=_headers(), timeout=_TIMEOUT)
+    repo.raise_for_status()
+    base = repo.json().get("default_branch") or "main"
+    main = requests.get(f"{_API}/repos/{GITHUB_REPO}/git/ref/heads/{base}",
+                        headers=_headers(), timeout=_TIMEOUT)
+    main.raise_for_status()
+    sha = main.json()["object"]["sha"]
+    made = requests.post(f"{_API}/repos/{GITHUB_REPO}/git/refs", headers=_headers(),
+                         json={"ref": f"refs/heads/{DATA_BRANCH}", "sha": sha}, timeout=_TIMEOUT)
+    made.raise_for_status()
+
+
+def push_remote(name: str, items: list[dict], message: str) -> tuple[bool, str]:
+    """Write items to <name> on the data branch as one commit.
+
+    Returns (ok, message). Never raises: the caller shows the message and
+    keeps the work, so nothing is lost when GitHub is unreachable.
+    """
+    if not _token():
+        return False, "GITHUB_TOKEN is not set, so nothing could be published online."
+    step = "checking the data branch"
+    try:
+        step = "creating the data branch"
+        _ensure_branch()
+        step = "writing " + name
+        url = f"{_API}/repos/{GITHUB_REPO}/contents/{name}"
+        current = requests.get(url, headers=_headers(), params={"ref": DATA_BRANCH}, timeout=_TIMEOUT)
+        sha = current.json().get("sha") if current.status_code == 200 else None
+        payload = {"built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "items": items}
+        body = {
+            "message": message,
+            "branch": DATA_BRANCH,
+            "content": base64.b64encode(json.dumps(payload, ensure_ascii=False, indent=1)
+                                        .encode("utf-8")).decode("ascii"),
+        }
+        if sha:
+            body["sha"] = sha
+        r = requests.put(url, headers=_headers(), json=body, timeout=30)
+        if r.status_code in (200, 201):
+            return True, "Published."
+        return False, _explain(r.status_code, step)
+    except requests.HTTPError as e:
+        return False, _explain(getattr(e.response, "status_code", None), step)
+    except Exception as e:
+        return False, f"Could not reach GitHub ({type(e).__name__}) while {step}."
+
+
+def check_github() -> list[str]:
+    """Step-by-step diagnosis for `python library.py --check`."""
+    out = []
+    tok = _token()
+    if not tok:
+        return ["FAIL  GITHUB_TOKEN is not set in .env"]
+    out.append(f"ok    token found ({tok[:11]}..., {len(tok)} characters)")
+    try:
+        me = requests.get(f"{_API}/user", headers=_headers(), timeout=_TIMEOUT)
+        if me.status_code != 200:
+            return out + ["FAIL  " + _explain(me.status_code, "checking who the token belongs to")]
+        out.append(f"ok    token belongs to {me.json().get('login')}")
+        repo = requests.get(f"{_API}/repos/{GITHUB_REPO}", headers=_headers(), timeout=_TIMEOUT)
+        if repo.status_code != 200:
+            return out + ["FAIL  " + _explain(repo.status_code, f"opening {GITHUB_REPO}")]
+        info = repo.json()
+        out.append(f"ok    can see {GITHUB_REPO} ({'private' if info.get('private') else 'public'}, "
+                   f"default branch {info.get('default_branch')})")
+        perms = info.get("permissions") or {}
+        if perms and not perms.get("push"):
+            return out + ["FAIL  " + _WHY[403]]
+        out.append("ok    token can write to the repository" if perms else
+                   "?     GitHub did not report write permission; --push will tell")
+    except Exception as e:
+        out.append(f"FAIL  could not reach GitHub ({type(e).__name__})")
+    return out
+
+
+# --- articles (editor-owned) -------------------------------------------
+
+def load_articles(path: str | None = None) -> list[dict]:
+    """Drafts and published AI pieces. Online copy wins when a token exists."""
+    if _token():
+        remote = fetch_remote("articles.json")
+        if remote is not None:
+            return remote
+    path = path or ARTICLES_PATH
+    try:
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+        items = data.get("items", []) if isinstance(data, dict) else []
+        return [i for i in items if isinstance(i, dict)]
+    except (OSError, json.JSONDecodeError):
+        return []
+
+
+def save_articles(items: list[dict], message: str, path: str | None = None) -> tuple[bool, str]:
+    """Save locally always; also online when a token exists."""
+    path = path or ARTICLES_PATH
+    try:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        tmp = path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as fh:
+            json.dump({"items": items}, fh, ensure_ascii=False, indent=1)
+        os.replace(tmp, path)
+        local_ok = True
+    except OSError:
+        local_ok = False          # read-only disk on Streamlit Cloud: fine
+    if _token():
+        return push_remote("articles.json", items, message)
+    if local_ok:
+        return True, "Saved on this computer (no GITHUB_TOKEN, so not online yet)."
+    return False, "Could not save: no GITHUB_TOKEN and the disk is read-only."
+
+
+def load_site_items() -> list[dict]:
+    """Everything the site shows: library plus articles.
+
+    Local file first (when you run the site on your laptop), else the data
+    branch (the deployed site).
+    """
+    items = load_library()
+    if not items:
+        items = fetch_remote("library.json") or []
+    return items + load_articles()
+
+
+if __name__ == "__main__":
+    import sys
+
+    from dotenv import load_dotenv
+    load_dotenv()
+    if "--check" in sys.argv:
+        for line in check_github():
+            print(line)
+    elif "--push" in sys.argv:
+        lib = load_library()
+        if not lib:
+            print("No local library to push. Run casestudy.py and images.py first.")
+            raise SystemExit(1)
+        ok, msg = push_remote("library.json", lib, f"library: {len(lib)} items")
+        print(("OK  " if ok else "FAILED  ") + msg)
+        if ok:
+            print(f"Online at https://github.com/{GITHUB_REPO}/blob/{DATA_BRANCH}/library.json")
+    else:
+        print("Usage: python library.py --check   (tests the GitHub token step by step)\n"
+              "       python library.py --push    (uploads data/library.json to the data branch)")

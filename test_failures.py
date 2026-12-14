@@ -441,6 +441,71 @@ shutil.rmtree(tmp)
 
 
 # ----------------------------------------------------------------------
+print("\n10. The article writer and the online save misbehave (Phase 2)")
+# ----------------------------------------------------------------------
+import generate
+
+case_item = {"slug": "cs-x", "title": "ProRail inspects all NS90 sleepers in 11 days",
+             "organisation": "ProRail", "country": "NL", "published_at": "2026-03-10",
+             "publisher": "RailTech", "evidence": "press", "url": "https://railtech.com/x",
+             "results": [{"value": "11 days", "label": "to inspect every sleeper",
+                          "quote": "Within 11 days, all NS90 sleepers were inspected."}],
+             "sources": [{"accessed_at": "2026-12-12"}]}
+ev = generate.evidence_block([case_item])
+check("http" not in ev and "[1]" in ev, "evidence sent to the AI is numbered and has no web addresses")
+
+good_answer = ("TITLE: ProRail checks every sleeper in 11 days\nSTANDFIRST: A fast inspection.\n"
+               "IMAGE KEYWORDS: railway track\nBODY:\nProRail inspected all NS90 sleepers within 11 days [1]. "
+               "The work used cameras on a measuring train to find cracks quickly [1].")
+lying_answer = good_answer.replace("within 11 days [1]", "within 9 days [3]")
+draft, msg = generate.generate("digest", [case_item], writer=lambda p, l: (good_answer, "fake"),
+                               image_finder=lambda i: {"url": None, "source": "placeholder"})
+check(draft and draft["status"] == "draft" and draft["checks"]["ok"],
+      "good draft: status 'draft' (never published by the writer), all checks pass")
+bad, _ = generate.generate("digest", [case_item], writer=lambda p, l: (lying_answer, "fake"),
+                           image_finder=lambda i: {"url": None, "source": "placeholder"})
+check(bad and bad["checks"]["invalid_refs"] == [3] and "9" in bad["checks"]["unknown_numbers"],
+      "invented number and a citation to a source that does not exist: both flagged")
+check(generate.generate("digest", [case_item], writer=lambda p, l: ("I cannot do that", "fake"))[0] is None,
+      "answer in the wrong layout: no draft, clear message")
+check(generate.generate("trend", [case_item], writer=lambda p, l: (good_answer, "fake"))[0] is None,
+      "too few case studies for the chosen format: refused before any AI call")
+
+def _down(p, l):
+    raise RuntimeError("No provider could write this")
+check(generate.generate("digest", [case_item], writer=_down)[0] is None,
+      "every AI provider down: no draft, no crash")
+
+_tok = os.environ.pop("GITHUB_TOKEN", None)
+tmp = tempfile.mkdtemp()
+ok, note = library.save_articles([draft], "test", path=os.path.join(tmp, "a.json"))
+check(ok and "not online" in note, "no GitHub token: saved on this computer, says so")
+check(library.push_remote("library.json", [], "x")[0] is False, "no GitHub token: online write refused politely")
+os.environ["GITHUB_TOKEN"] = "fake-token"
+_put = library.requests.put
+_get2 = library.requests.get
+library.requests.get = lambda *a, **k: (_ for _ in ()).throw(requests.ConnectionError("down"))
+okr, msgr = library.push_remote("articles.json", [draft], "x")
+check(okr is False and "Could not reach GitHub" in msgr, "GitHub unreachable: write fails with a clear message, no crash")
+check(library.fetch_remote("library.json") is None, "GitHub unreachable: reading online library returns nothing, no crash")
+class _R:
+    def __init__(self, code): self.status_code = code
+    def json(self): return {}
+    def raise_for_status(self):
+        e = requests.HTTPError("x"); e.response = self; raise e
+library.requests.get = lambda *a, **k: _R(404)
+okr, msgr = library.push_remote("articles.json", [draft], "x")
+check(okr is False and "404" in msgr and "Repository access" in msgr,
+      "token cannot see the repo (404): message says exactly which token setting to fix")
+library.requests.get = _get2
+library.requests.put = _put
+os.environ.pop("GITHUB_TOKEN", None)
+if _tok:
+    os.environ["GITHUB_TOKEN"] = _tok
+shutil.rmtree(tmp)
+
+
+# ----------------------------------------------------------------------
 print("\n" + "=" * 62)
 passed = sum(1 for ok, _ in results if ok)
 print(f"  {passed}/{len(results)} failure paths handled")
