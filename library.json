@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T15:46:20+00:00",
+ "built_at": "2026-12-14T16:26:07+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -1586,74 +1586,6 @@
    "score_reason": "Other source | 3 verified result(s) | year not stated | topic 0.67"
   },
   {
-   "id": "cs-2026-one-big-circle-how-machine-learning-is-changing-the-way",
-   "slug": "cs-2026-one-big-circle-how-machine-learning-is-changing-the-way",
-   "type": "case_study",
-   "subtype": null,
-   "title": "How Machine Learning Is Changing the Way We Inspect the Railway",
-   "standfirst": "One Big Circle’s AIVR system uses machine‑learning models to automatically detect and assess assets across the railway, reducing the need for physical inspections.",
-   "industry": "railways",
-   "region": "europe",
-   "country": "GB",
-   "year": 2026,
-   "published_at": "2026-09-14",
-   "topics": [
-    "Maintenance Management"
-   ],
-   "image": {
-    "url": "https://onebigcircle.co.uk/wp-content/uploads/2026/09/data-capture-overview.webp",
-    "source": "og",
-    "credit": "Image: onebigcircle.co.uk",
-    "credit_url": "https://onebigcircle.co.uk/news/how-machine-learning-is-changing-the-way-we-inspect-the-railway",
-    "alt": "How Machine Learning Is Changing the Way We Inspect the Railway"
-   },
-   "status": "published",
-   "organisation": "One Big Circle",
-   "partners": [
-    "Network Rail"
-   ],
-   "asset": null,
-   "technologies": [
-    "machine learning",
-    "AI",
-    "computer vision",
-    "video technology",
-    "cloud infrastructure"
-   ],
-   "context": "Since introducing AIVR in 2019, One Big Circle has expanded from spotting graffiti for Network Rail to a suite of models covering track, signalling and infrastructure.",
-   "challenge": "Network Rail needed a way to detect graffiti and other asset conditions from lineside footage to improve safety and reduce manual inspections.",
-   "approach": "One Big Circle built in‑house machine‑learning models trained on millions of miles of video, thermal and line‑scanning data captured by over 500 AIVR devices, delivering detections via an online platform.",
-   "lessons": null,
-   "outcome_quote": "To date, OBC has processed over seven petabytes of data and built more than 100 machine learning models to detect assets and conditions across the network.",
-   "results": [
-    {
-     "value": "over seven petabytes of data processed and more than 100 machine learning models built",
-     "label": "Data processed / models built",
-     "quote": "To date, OBC has processed over seven petabytes of data and built more than 100 machine learning models to detect assets and conditions across the network.",
-     "source_n": 1
-    }
-   ],
-   "evidence": "vendor",
-   "corroborated": false,
-   "project_year": null,
-   "url": "https://onebigcircle.co.uk/news/how-machine-learning-is-changing-the-way-we-inspect-the-railway",
-   "publisher": "onebigcircle.co.uk",
-   "sources": [
-    {
-     "n": 1,
-     "title": "Machine Learning in Rail Inspection | AIVR – One Big Circle",
-     "publisher": "onebigcircle.co.uk",
-     "url": "https://onebigcircle.co.uk/news/how-machine-learning-is-changing-the-way-we-inspect-the-railway",
-     "published_at": "2026-09-14",
-     "accessed_at": "2026-12-12",
-     "evidence": "vendor"
-    }
-   ],
-   "extracted_by": "groq:openai/gpt-oss-120b",
-   "score": 0.433,
-   "score_reason": "Vendor-reported | 1 verified result(s) | 2026 | topic 0.33"
-  },
-  {
    "id": "cs-nd-indian-railways-how-predictive-analytics-is-enhancing-ra",
    "slug": "cs-nd-indian-railways-how-predictive-analytics-is-enhancing-ra",
    "type": "case_study",
@@ -2050,6 +1982,74 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.35,
    "score_reason": "Vendor-reported | 0 verified result(s) | 2026 | topic 0.33"
+  },
+  {
+   "id": "cs-nd-one-big-circle-how-machine-learning-is-changing-the-way",
+   "slug": "cs-nd-one-big-circle-how-machine-learning-is-changing-the-way",
+   "type": "case_study",
+   "subtype": null,
+   "title": "How Machine Learning Is Changing the Way We Inspect the Railway",
+   "standfirst": "One Big Circle’s AIVR system uses machine‑learning models to automatically detect and assess assets across the railway, reducing the need for physical inspections.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://onebigcircle.co.uk/wp-content/uploads/2026/09/data-capture-overview.webp",
+    "source": "og",
+    "credit": "Image: onebigcircle.co.uk",
+    "credit_url": "https://onebigcircle.co.uk/news/how-machine-learning-is-changing-the-way-we-inspect-the-railway",
+    "alt": "How Machine Learning Is Changing the Way We Inspect the Railway"
+   },
+   "status": "published",
+   "organisation": "One Big Circle",
+   "partners": [
+    "Network Rail"
+   ],
+   "asset": null,
+   "technologies": [
+    "machine learning",
+    "AI",
+    "computer vision",
+    "video technology",
+    "cloud infrastructure"
+   ],
+   "context": "Since introducing AIVR in 2019, One Big Circle has expanded from spotting graffiti for Network Rail to a suite of models covering track, signalling and infrastructure.",
+   "challenge": "Network Rail needed a way to detect graffiti and other asset conditions from lineside footage to improve safety and reduce manual inspections.",
+   "approach": "One Big Circle built in‑house machine‑learning models trained on millions of miles of video, thermal and line‑scanning data captured by over 500 AIVR devices, delivering detections via an online platform.",
+   "lessons": null,
+   "outcome_quote": "To date, OBC has processed over seven petabytes of data and built more than 100 machine learning models to detect assets and conditions across the network.",
+   "results": [
+    {
+     "value": "over seven petabytes of data processed and more than 100 machine learning models built",
+     "label": "Data processed / models built",
+     "quote": "To date, OBC has processed over seven petabytes of data and built more than 100 machine learning models to detect assets and conditions across the network.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://onebigcircle.co.uk/news/how-machine-learning-is-changing-the-way-we-inspect-the-railway",
+   "publisher": "onebigcircle.co.uk",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Machine Learning in Rail Inspection | AIVR – One Big Circle",
+     "publisher": "onebigcircle.co.uk",
+     "url": "https://onebigcircle.co.uk/news/how-machine-learning-is-changing-the-way-we-inspect-the-railway",
+     "published_at": null,
+     "accessed_at": "2026-12-12",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.293,
+   "score_reason": "Vendor-reported | 1 verified result(s) | year not stated | topic 0.33"
   },
   {
    "id": "cs-2025-db-engineering-consu-digital-twin-pilot",
@@ -2716,63 +2716,6 @@
    "score_reason": "EU research | 0 verified result(s) | 2025 | topic 0.67"
   },
   {
-   "id": "pu-2026-europes-rail-data-centric-digital-twin-for-railway-st",
-   "slug": "pu-2026-europes-rail-data-centric-digital-twin-for-railway-st",
-   "type": "news",
-   "subtype": "project_update",
-   "title": "Data-Centric Digital Twin for Railway Station Management",
-   "standfirst": "Europe's Rail has developed a digital twin solution unifying operational and technical data for station management.",
-   "industry": "railways",
-   "region": null,
-   "country": null,
-   "year": 2026,
-   "published_at": "2026-08-24",
-   "topics": [],
-   "image": {
-    "url": "https://rail-research.europa.eu/wp-content/uploads/2026/08/AdobeStock_1964015143-scaled.jpeg",
-    "source": "og",
-    "credit": "Image: Europe's Rail",
-    "credit_url": "https://rail-research.europa.eu/solutions-catalogue/data-centric-digital-twin-for-railway-station-management",
-    "alt": "Data-Centric Digital Twin for Railway Station Management"
-   },
-   "status": "published",
-   "organisation": "Europe’s Rail",
-   "partners": [],
-   "asset": "Łódź Kaliska railway station",
-   "technologies": [
-    "data-centric digital twin",
-    "data lakehouse",
-    "data reconciliation service",
-    "automated cleanliness monitoring",
-    "decision support tools"
-   ],
-   "context": "Railway stations produce vast amounts of operational and technical data across disparate systems.",
-   "challenge": "Station operators face fragmented information, making it difficult to understand station performance and make informed operational decisions.",
-   "approach": "The project developed a modular data-centric digital twin featuring a data lakehouse and decision support tools, validated against a representative station environment.",
-   "lessons": null,
-   "outcome_quote": null,
-   "results": [],
-   "evidence": "eu_research",
-   "corroborated": false,
-   "project_year": null,
-   "url": "https://rail-research.europa.eu/solutions-catalogue/data-centric-digital-twin-for-railway-station-management",
-   "publisher": "Europe's Rail",
-   "sources": [
-    {
-     "n": 1,
-     "title": "Data-Centric Digital Twin for Railway Station Management - Europe's Rail",
-     "publisher": "Europe's Rail",
-     "url": "https://rail-research.europa.eu/solutions-catalogue/data-centric-digital-twin-for-railway-station-management",
-     "published_at": "2026-08-24",
-     "accessed_at": "2026-12-12",
-     "evidence": "eu_research"
-    }
-   ],
-   "extracted_by": "models/gemini-3.8-flash",
-   "score": 0.5,
-   "score_reason": "EU research | 0 verified result(s) | 2026 | topic 0.00"
-  },
-  {
    "id": "pu-2026-europe-s-rail-europe-s-rail-demonstrates-decision-supp",
    "slug": "pu-2026-europe-s-rail-europe-s-rail-demonstrates-decision-supp",
    "type": "news",
@@ -3280,6 +3223,63 @@
    "score_reason": "Industry body | 0 verified result(s) | year not stated | topic 0.67"
   },
   {
+   "id": "pu-nd-europes-rail-data-centric-digital-twin-for-railway-st",
+   "slug": "pu-nd-europes-rail-data-centric-digital-twin-for-railway-st",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "Data-Centric Digital Twin for Railway Station Management",
+   "standfirst": "Europe's Rail has developed a digital twin solution unifying operational and technical data for station management.",
+   "industry": "railways",
+   "region": null,
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [],
+   "image": {
+    "url": "https://rail-research.europa.eu/wp-content/uploads/2026/08/AdobeStock_1964015143-scaled.jpeg",
+    "source": "og",
+    "credit": "Image: Europe's Rail",
+    "credit_url": "https://rail-research.europa.eu/solutions-catalogue/data-centric-digital-twin-for-railway-station-management",
+    "alt": "Data-Centric Digital Twin for Railway Station Management"
+   },
+   "status": "published",
+   "organisation": "Europe’s Rail",
+   "partners": [],
+   "asset": "Łódź Kaliska railway station",
+   "technologies": [
+    "data-centric digital twin",
+    "data lakehouse",
+    "data reconciliation service",
+    "automated cleanliness monitoring",
+    "decision support tools"
+   ],
+   "context": "Railway stations produce vast amounts of operational and technical data across disparate systems.",
+   "challenge": "Station operators face fragmented information, making it difficult to understand station performance and make informed operational decisions.",
+   "approach": "The project developed a modular data-centric digital twin featuring a data lakehouse and decision support tools, validated against a representative station environment.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "evidence": "eu_research",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://rail-research.europa.eu/solutions-catalogue/data-centric-digital-twin-for-railway-station-management",
+   "publisher": "Europe's Rail",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Data-Centric Digital Twin for Railway Station Management - Europe's Rail",
+     "publisher": "Europe's Rail",
+     "url": "https://rail-research.europa.eu/solutions-catalogue/data-centric-digital-twin-for-railway-station-management",
+     "published_at": null,
+     "accessed_at": "2026-12-12",
+     "evidence": "eu_research"
+    }
+   ],
+   "extracted_by": "models/gemini-3.8-flash",
+   "score": 0.36,
+   "score_reason": "EU research | 0 verified result(s) | year not stated | topic 0.00"
+  },
+  {
    "id": "pu-2026-norwegian-university-railway-bridge-monitoring-with-low-noise",
    "slug": "pu-2026-norwegian-university-railway-bridge-monitoring-with-low-noise",
    "type": "news",
@@ -3714,30 +3714,11 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTY0MjE5Ny1pbWFnZS1rd3Z2aGpibS5qcGc.jpg",
-    "source": "stock",
-    "credit": "Photo: unknown, Public domain",
-    "credit_url": "https://www.rawpixel.com/image/5908633/free-train-railway-public-domain-cc0-photo",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "alt": "Free train & railway",
-    "alternatives": [
-     {
-      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2lzMTMxMTktaW1hZ2Uta3d2d3NnZ3YuanBn.jpg",
-      "source": "stock",
-      "credit": "Photo: unknown, Public domain",
-      "credit_url": "https://www.rawpixel.com/image/5916874/free-train-railway-public-domain-cc0-photo",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "alt": "Free train & railway"
-     },
-     {
-      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTIxNTUwMTQwOTQtaW1hZ2UuanBn.jpg",
-      "source": "stock",
-      "credit": "Photo: unknown, Public domain",
-      "credit_url": "https://www.rawpixel.com/image/11189273/train-railway-transportation-travelling",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "alt": "Train railway transportation travelling"
-     }
-    ]
+    "url": "https://www.dbmindbox.com/resource/image/13446402/16:9/1200/630/d716872c7635a14a447aba59ae59d757/31053D3AB28D0A2BA3236C1CF8EC08F6/Header.jpg",
+    "source": "og",
+    "credit": "Image: dbmindbox.com",
+    "credit_url": "https://www.dbmindbox.com/mindbox/current-calls/smart-maintenance-innovation-challenge",
+    "alt": "Smart Maintenance Innovation Challenge"
    },
    "status": "published",
    "organisation": "DB Long-Distance",
