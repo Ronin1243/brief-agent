@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T16:00:06+00:00",
+ "built_at": "2026-12-14T17:14:42+00:00",
  "items": [
   {
    "id": "prorail-accelerates-sleeper-crack-inspection-with-ai-202612141556",
@@ -67,6 +67,74 @@
     ]
    },
    "approved_by": "MOHID"
+  },
+  {
+   "id": "rapid-workshop-build-restores-nordland-line-service-202612141714",
+   "slug": "rapid-workshop-build-restores-nordland-line-service-202612141714",
+   "type": "ai_article",
+   "format": "digest",
+   "title": "Rapid Workshop Build Restores Nordland Line Service",
+   "standfirst": "Bane NOR responded to a landslide that blocked the Nordland Line by erecting a temporary maintenance workshop in Bodø within 12 weeks, enabling train services to resume.",
+   "body": "## The situation  \nThe Nordland Line linking Trondheim and Bodø was blocked by a landslide at Nesvatnet in August 2025, cutting access to existing maintenance facilities [1]. The landslide prevented trains from reaching the workshops in Støren and Trondheim, halting services and limiting maintenance north of the incident [1]. This disruption threatened the continuity of passenger and freight operations along the line [1].\n\n## What they did  \nBane NOR, together with local and regional stakeholders, rapidly constructed a temporary workshop in Bodø, completing the project in 12 weeks [1]. The collaboration involved several local and regional stakeholders, as highlighted in the project quote [1]. The temporary facility was designed to provide essential maintenance capacity that had been lost due to the blockage of the traditional workshops [1]. By situating the workshop in Bodø, the team restored a maintenance hub within the affected northern segment of the line [1].\n\n## The result  \nThe project was completed in just 12 weeks through the collaboration of several local and regional stakeholders [1]. The new workshop allows the operator SJ Norge to resume train service between Levanger and Bodø following the landslide at Nesvatnet [1]. This rapid response re‑established a functional maintenance capability, supporting the resumption of regular train operations along the previously disrupted section of the Nordland Line [1].",
+   "industry": "railways",
+   "region": "europe",
+   "country": "NO",
+   "year": 2026,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "status": "in_review",
+   "evidence": null,
+   "publisher": "IMA Editorial",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Norway opens a maintenance workshop in record time",
+     "publisher": "Railway PRO",
+     "url": "https://www.railwaypro.com/wp?p=137503",
+     "published_at": "2026-04-06",
+     "accessed_at": "2026-12-12",
+     "evidence": "press",
+     "slug": "cs-2026-bane-nor-norway-opens-a-maintenance-workshop-in-r"
+    }
+   ],
+   "checks": {
+    "invalid_refs": [],
+    "unknown_numbers": [],
+    "uncited_paragraphs": 0,
+    "citations": 10,
+    "ok": true
+   },
+   "model": "groq:openai/gpt-oss-120b",
+   "created_at": "2026-12-14T17:14:18+00:00",
+   "image_query": "temporary workshop, railway",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Probark_-_Railway_tracks_01.jpg",
+    "source": "stock",
+    "credit": "Photo: Yarl, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=27267853",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Probark - Railway tracks 01",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jianshui_-_MengBao_Railway_tracks_-_P1370467.JPG",
+      "source": "stock",
+      "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57465323",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Jianshui - MengBao Railway tracks - P1370467"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Victoria_Esplanade_playground_and_railway_track.jpg",
+      "source": "stock",
+      "credit": "Photo: Jonathan Harker, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=85393007",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Victoria Esplanade playground and railway track"
+     }
+    ]
+   }
   }
  ]
 }
