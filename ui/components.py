@@ -93,6 +93,8 @@ def credit(image: dict | None) -> str:
 
 
 def evidence_badge(item: dict) -> str:
+    if item.get("type") in ("ai_article", "blog", "newsletter"):
+        return '<span class="mi-badge mi-ev-ai" title="Written with AI, approved by an editor">AI-assisted · reviewed</span>'
     key = item.get("evidence") or "other"
     label = EVIDENCE.get(key, ("Other source", 8))[0]
     return f'<span class="mi-badge mi-ev-{esc(key)}" title="Who published the source">{esc(label)}</span>'
@@ -342,7 +344,10 @@ def md_to_html(text: str) -> str:
 
     def inline(s: str) -> str:
         s = esc(s)
+        s = _re.sub(r"\[([^\]]+)\]\((https?://[^\s)]+)\)",
+                    r'<a href="\2" target="_blank" rel="noopener">\1</a>', s)
         s = _re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+        s = _re.sub(r"(?<![*\w])\*([^*\n]+?)\*(?!\*)", r"<i>\1</i>", s)
         s = _re.sub(r"\[(\d+)\]", lambda m: sup(int(m.group(1))), s)
         return s
 
@@ -376,7 +381,7 @@ def md_to_html(text: str) -> str:
 
 def reading_time(text: str) -> str:
     words = len((text or "").split())
-    return f"{max(1, round(words / 220))} min read"
+    return f"{max(1, -(-words // 220))} min read"
 
 
 def ai_byline(item: dict) -> str:

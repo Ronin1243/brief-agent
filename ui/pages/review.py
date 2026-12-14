@@ -47,6 +47,9 @@ def render(_items: list[dict]) -> None:
                    '<p class="mi-lead">Nothing AI-written is public until it is approved here.</p>'))
     if not _login():
         return
+    if st.button("Refresh now", help="Show the newest library, brief and articles without waiting"):
+        st.cache_data.clear()
+        st.rerun()
     arts = library.load_articles()
     queue = sorted([a for a in arts if a.get("status") == "in_review"],
                    key=lambda a: a.get("created_at") or "", reverse=True)

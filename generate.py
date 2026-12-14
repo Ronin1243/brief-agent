@@ -97,7 +97,7 @@ def parse_draft(text: str | None) -> dict | None:
     if len(body) < 80:
         return None
     return {"title": m.group(1).strip().strip("*#").strip(),
-            "standfirst": m.group(2).strip(),
+            "standfirst": re.sub(r"\s*\[\d+\]", "", m.group(2)).strip(),
             "image_query": m.group(3).strip(),
             "body": body}
 
@@ -123,6 +123,31 @@ def check_draft(body: str, title: str, n_sources: int, evidence: str) -> dict:
 def _slugify(text: str) -> str:
     t = re.sub(r"[^a-zA-Z0-9]+", "-", text or "").strip("-").lower()
     return t[:60].rstrip("-") or "draft"
+
+
+def _with_source_photos(found: dict | None, items: list[dict]) -> dict | None:
+    """Picture options for the editor, best first.
+
+    The case studies' own stock photos were already chosen for that subject,
+    so they lead. Only licensed stock photos are reused: a source site's own
+    image (og) belongs to that site, and IMA's articles are IMA's own.
+    """
+    options = []
+    for it in items:
+        img = it.get("image") or {}
+        if img.get("source") in ("stock", "openverse", "pexels") and img.get("url"):
+            options.append({k: v for k, v in img.items() if k != "alternatives"})
+    if found and found.get("url"):
+        options.append({k: v for k, v in found.items() if k != "alternatives"})
+        options += list(found.get("alternatives") or [])
+    seen, unique = set(), []
+    for o in options:
+        if o.get("url") and o["url"] not in seen:
+            seen.add(o["url"]); unique.append(o)
+    if not unique:
+        return found
+    first = dict(unique[0]); first["alternatives"] = unique[1:4]
+    return first
 
 
 def generate(fmt: str, items: list[dict], writer=None, image_finder=None) -> tuple[dict | None, str]:
@@ -185,5 +210,6 @@ def generate(fmt: str, items: list[dict], writer=None, image_finder=None) -> tup
     except Exception:
         import images
         draft["image"] = images.placeholder(draft)
+    draft["image"] = _with_source_photos(draft["image"], items)
     return draft, ("Draft ready. All checks passed." if checks["ok"]
                    else "Draft ready. Some checks need the editor's attention.")

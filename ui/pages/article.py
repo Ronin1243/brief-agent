@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import re
+
 import streamlit as st
 
 from ui import components as c
@@ -12,7 +14,7 @@ def render_body(item: dict) -> str:
     return (
         f'<div class="mi-label">{c.esc(c.kicker(item))}</div>'
         f'<h1>{c.esc(item.get("title"))}</h1>'
-        f'<div class="mi-standfirst">{c.esc(item.get("standfirst"))}</div>'
+        f'<div class="mi-standfirst">{c.esc(re.sub(r"\s*\[\d+\]", "", item.get("standfirst") or ""))}</div>'
         f'{c.ai_byline(item)}'
         f'<figure class="mi-figure">{c.media(item.get("image"))}{c.credit(item.get("image"))}</figure>'
         f'<div class="mi-body">{c.md_to_html(item.get("body"))}</div>'

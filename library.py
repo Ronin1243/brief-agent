@@ -213,6 +213,114 @@ def push_remote(name: str, items: list[dict], message: str) -> tuple[bool, str]:
         return False, f"Could not reach GitHub ({type(e).__name__}) while {step}."
 
 
+def push_file(name: str, path: str, message: str) -> tuple[bool, str]:
+    """Upload one local file as-is to the data branch (used for caches)."""
+    if not _token():
+        return False, "GITHUB_TOKEN is not set."
+    try:
+        with open(path, "rb") as fh:
+            raw = fh.read()
+    except OSError as e:
+        return False, f"could not read {path} ({type(e).__name__})"
+    step = "writing " + name
+    try:
+        _ensure_branch()
+        url = f"{_API}/repos/{GITHUB_REPO}/contents/{name}"
+        current = requests.get(url, headers=_headers(), params={"ref": DATA_BRANCH}, timeout=_TIMEOUT)
+        sha = current.json().get("sha") if current.status_code == 200 else None
+        body = {"message": message, "branch": DATA_BRANCH,
+                "content": base64.b64encode(raw).decode("ascii")}
+        if sha:
+            body["sha"] = sha
+        r = requests.put(url, headers=_headers(), json=body, timeout=60)
+        if r.status_code in (200, 201):
+            return True, "Published."
+        return False, _explain(r.status_code, step)
+    except requests.HTTPError as e:
+        return False, _explain(getattr(e.response, "status_code", None), step)
+    except Exception as e:
+        return False, f"Could not reach GitHub ({type(e).__name__}) while {step}."
+
+
+def fetch_file(name: str) -> bytes | None:
+    """Raw bytes of <name> on the data branch, or None."""
+    try:
+        if _token():
+            r = requests.get(f"{_API}/repos/{GITHUB_REPO}/contents/{name}",
+                             headers=dict(_headers(), Accept="application/vnd.github.raw+json"),
+                             params={"ref": DATA_BRANCH}, timeout=60)
+        else:
+            r = requests.get(f"https://raw.githubusercontent.com/{GITHUB_REPO}/{DATA_BRANCH}/{name}",
+                             timeout=60)
+        return r.content if r.status_code == 200 else None
+    except Exception:
+        return None
+
+
+# Working files the daily job needs from one run to the next. They live on
+# the data branch under cache/, so the job on GitHub starts where the last
+# run stopped instead of paying for every search and AI call again.
+CACHE_FILES = ["candidates.json", "extract_cache.json", "stock_cache.json", "seen.json"]
+
+
+def pull_caches(data_dir: str | None = None) -> list[str]:
+    """Download cache files that are missing locally. Returns names fetched."""
+    data_dir = data_dir or os.path.join(_HERE, "data")
+    os.makedirs(data_dir, exist_ok=True)
+    got = []
+    for name in CACHE_FILES:
+        path = os.path.join(data_dir, name)
+        if os.path.exists(path):
+            continue
+        raw = fetch_file(f"cache/{name}")
+        if raw:
+            try:
+                json.loads(raw.decode("utf-8"))      # never install a broken file
+            except (UnicodeDecodeError, json.JSONDecodeError):
+                continue
+            with open(path, "wb") as fh:
+                fh.write(raw)
+            got.append(name)
+    return got
+
+
+def push_caches(data_dir: str | None = None) -> list[str]:
+    """Upload the cache files that exist locally. Returns names pushed."""
+    data_dir = data_dir or os.path.join(_HERE, "data")
+    done = []
+    for name in CACHE_FILES:
+        path = os.path.join(data_dir, name)
+        if os.path.exists(path) and push_file(f"cache/{name}", path, f"cache: {name}")[0]:
+            done.append(name)
+    return done
+
+
+# --- today's brief -------------------------------------------------------
+
+BRIEF_PATH = os.path.join(_HERE, "data", "brief.json")
+
+
+def save_brief(brief: dict, path: str | None = None) -> None:
+    path = path or BRIEF_PATH
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        json.dump({"items": [brief]}, fh, ensure_ascii=False, indent=1)
+    os.replace(tmp, path)
+
+
+def load_brief(path: str | None = None) -> dict | None:
+    """Today's brief: this computer's copy, else the data branch."""
+    path = path or BRIEF_PATH
+    try:
+        with open(path, encoding="utf-8") as fh:
+            items = json.load(fh).get("items") or []
+    except (OSError, json.JSONDecodeError, AttributeError):
+        items = fetch_remote("brief.json") or []
+    good = [b for b in items if isinstance(b, dict) and b.get("markdown")]
+    return good[0] if good else None
+
+
 def check_github() -> list[str]:
     """Step-by-step diagnosis for `python library.py --check`."""
     out = []
@@ -298,6 +406,8 @@ if __name__ == "__main__":
     if "--check" in sys.argv:
         for line in check_github():
             print(line)
+    elif "--push-caches" in sys.argv:
+        print("Pushed:", push_caches() or "nothing")
     elif "--push" in sys.argv:
         lib = load_library()
         if not lib:

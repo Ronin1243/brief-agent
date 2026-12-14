@@ -1,0 +1,49 @@
+# Daily library build: searches, checks case studies, finds images, writes
+# today's brief, and publishes everything to the "data" branch.
+# The site reads that branch, so it updates without restarting.
+#
+# Runs at 06:00 Pakistan time (01:00 UTC). Run it by hand any time:
+# GitHub -> Actions -> Daily library build -> Run workflow.
+#
+# Secrets needed (Settings -> Secrets and variables -> Actions):
+#   GEMINI_API_KEY, TAVILY_API_KEY, GROQ_API_KEY
+# The GitHub token is GitHub's own (no setup) and may only write this repo.
+
+name: Daily library build
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install
+        run: python -m pip install -r requirements.txt
+
+      - name: Build and publish
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPO: ${{ github.repository }}
+          PYTHONUNBUFFERED: "1"
+        run: python build_library.py

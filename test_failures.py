@@ -506,6 +506,71 @@ shutil.rmtree(tmp)
 
 
 # ----------------------------------------------------------------------
+print("\n11. The daily job and the brief misbehave (Phase 2)")
+# ----------------------------------------------------------------------
+import build_library
+from ui import components as _c
+
+ok_, why_ = build_library.safe_to_publish([], [{"type": "case_study"}] * 20)
+check(not ok_, "new library with no case studies: not published")
+ok_, why_ = build_library.safe_to_publish([{"type": "case_study"}] * 5, [{"type": "case_study"}] * 30)
+check(not ok_ and "bad run" in why_, "library shrank from 30 to 5: not published, yesterday's stays up")
+ok_, _ = build_library.safe_to_publish([{"type": "case_study"}] * 28, [{"type": "case_study"}] * 30)
+check(ok_, "normal day (28 vs 30): published")
+
+def _boom():
+    raise RuntimeError("search quota used up")
+_saved = (build_library.search, build_library.case_studies, build_library.pictures, build_library.brief)
+build_library.search = build_library.case_studies = build_library.pictures = _boom
+build_library.brief = lambda: _boom()
+import io, contextlib
+_buf = io.StringIO()
+with contextlib.redirect_stdout(_buf), contextlib.redirect_stderr(io.StringIO()):
+    code = build_library.main(["--no-push"])
+out = _buf.getvalue()
+check(code == 0 and out.count("FAILED") == 4 and "Summary" in out,
+      "every step fails: each failure reported, the run still finishes with a summary")
+build_library.search, build_library.case_studies, build_library.pictures, build_library.brief = _saved
+
+tmp = tempfile.mkdtemp()
+_ff = library.fetch_file
+_tok = os.environ.get("GITHUB_TOKEN")
+library.fetch_file = lambda name: b"{not json" if "seen" in name else (b'{"a": 1}' if "stock" in name else None)
+got = library.pull_caches(tmp)
+check(got == ["stock_cache.json"] and not os.path.exists(os.path.join(tmp, "seen.json")),
+      "damaged cache file online: not installed; good one is")
+with open(os.path.join(tmp, "candidates.json"), "w") as fh:
+    fh.write("[]")
+library.fetch_file = lambda name: b'["online"]'
+library.pull_caches(tmp)
+check(open(os.path.join(tmp, "candidates.json")).read() == "[]",
+      "local cache file present: never overwritten by the online copy")
+library.fetch_file = _ff
+
+_fr = library.fetch_remote
+library.fetch_remote = lambda name: None
+check(library.load_brief(os.path.join(tmp, "missing.json")) is None, "no brief anywhere: None, page shows 'No brief yet'")
+with open(os.path.join(tmp, "b.json"), "w") as fh:
+    fh.write("{broken")
+library.fetch_remote = lambda name: [{"markdown": "## Online brief"}]
+check((library.load_brief(os.path.join(tmp, "b.json")) or {}).get("markdown") == "## Online brief",
+      "local brief damaged: online brief shown instead")
+library.fetch_remote = _fr
+shutil.rmtree(tmp)
+
+html_ = _c.md_to_html("<script>x</script> [ok](https://a.org/x?a=1&b=2) [bad](javascript:alert(1))")
+check("<script>" not in html_ and 'href="https://a.org' in html_ and 'href="javascript' not in html_,
+      "brief text: HTML escaped, web links clickable, javascript links not")
+
+opts = generate._with_source_photos(
+    {"url": "https://stock/b.jpg", "source": "stock", "alternatives": [{"url": "https://stock/c.jpg"}]},
+    [{"image": {"url": "https://site/og.jpg", "source": "og"}},
+     {"image": {"url": "https://stock/a.jpg", "source": "stock"}}])
+check(opts["url"] == "https://stock/a.jpg" and "https://site/og.jpg" not in str(opts),
+      "article pictures: case study's licensed photo first, source site's own image never reused")
+
+
+# ----------------------------------------------------------------------
 print("\n" + "=" * 62)
 passed = sum(1 for ok, _ in results if ok)
 print(f"  {passed}/{len(results)} failure paths handled")

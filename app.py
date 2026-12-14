@@ -50,8 +50,8 @@ _load_secrets()
 import analyse  # noqa: E402  (after secrets, so it sees LLM_PROVIDER)
 import library  # noqa: E402
 from ui import components as c  # noqa: E402
-from ui.pages import (article, articles, case, cases, generate_page,  # noqa: E402
-                      home, news, review)
+from ui.pages import (article, articles, brief, case, cases,  # noqa: E402
+                      generate_page, home, method, news, review)
 
 analyse.PROVIDER = os.getenv("LLM_PROVIDER", "auto").lower()
 _CSS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ui", "styles.css")
@@ -60,6 +60,11 @@ _CSS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ui", "styles.cs
 @st.cache_data(ttl=600, show_spinner=False)
 def _load_items() -> list[dict]:
     return library.load_site_items()
+
+
+@st.cache_data(ttl=600, show_spinner=False)
+def _load_brief() -> dict | None:
+    return library.load_brief()
 
 
 @st.cache_data(show_spinner=False)
@@ -87,12 +92,15 @@ elif page == "newsletter":
     articles.render_newsletter(items)
 elif page == "generate":
     generate_page.render(items, params)
+elif page == "brief":
+    brief.render(_load_brief())
+elif page == "method":
+    method.render(items)
 elif page == "review":
     review.render(items)
 elif page == "home":
     home.render(items)
 else:
-    # Today's brief and How we verify arrive in S18.
     active = page if page in {k for k, _, _ in c.NAV} else ""
     st.html(c.page(c.masthead(active),
                    c.empty("This page is being built", "It arrives in the next sprint."),

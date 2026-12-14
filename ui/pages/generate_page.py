@@ -63,7 +63,7 @@ def render(items: list[dict], params) -> None:
         return
 
     st.html(c.page(f'<div class="mi-section">{c.section_head("Automatic checks")}'
-                   f'{_checks_html(draft["checks"])}<p class="mi-lead">{c.esc(msg)}</p></div>',
+                   f'{_checks_html(draft["checks"])}<p class="mi-check-msg">{c.esc(msg)}</p></div>',
                    f'<div class="mi-section">{c.section_head("Preview")}'
                    f'<div class="mi-article"><article>{render_body(draft)}</article><aside></aside></div></div>'))
     col1, col2 = st.columns(2)
