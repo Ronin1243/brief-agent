@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T17:14:42+00:00",
+ "built_at": "2026-12-14T17:15:11+00:00",
  "items": [
   {
    "id": "prorail-accelerates-sleeper-crack-inspection-with-ai-202612141556",
@@ -80,11 +80,11 @@
    "region": "europe",
    "country": "NO",
    "year": 2026,
-   "published_at": null,
+   "published_at": "2026-12-14",
    "topics": [
     "Maintenance Management"
    ],
-   "status": "in_review",
+   "status": "published",
    "evidence": null,
    "publisher": "IMA Editorial",
    "sources": [
@@ -110,20 +110,38 @@
    "created_at": "2026-12-14T17:14:18+00:00",
    "image_query": "temporary workshop, railway",
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Probark_-_Railway_tracks_01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jianshui_-_MengBao_Railway_tracks_-_P1370467.JPG",
     "source": "stock",
-    "credit": "Photo: Yarl, CC BY-SA 3.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=27267853",
+    "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57465323",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "alt": "Probark - Railway tracks 01",
+    "alt": "Jianshui - MengBao Railway tracks - P1370467",
     "alternatives": [
      {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jianshui_-_MengBao_Railway_tracks_-_P1370467.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Probark_-_Railway_tracks_01.jpg",
       "source": "stock",
-      "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57465323",
+      "credit": "Photo: Yarl, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=27267853",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "alt": "Jianshui - MengBao Railway tracks - P1370467"
+      "alt": "Probark - Railway tracks 01",
+      "alternatives": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jianshui_-_MengBao_Railway_tracks_-_P1370467.JPG",
+        "source": "stock",
+        "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+        "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57465323",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "alt": "Jianshui - MengBao Railway tracks - P1370467"
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Victoria_Esplanade_playground_and_railway_track.jpg",
+        "source": "stock",
+        "credit": "Photo: Jonathan Harker, CC BY-SA 4.0",
+        "credit_url": "https://commons.wikimedia.org/w/index.php?curid=85393007",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Victoria Esplanade playground and railway track"
+       }
+      ]
      },
      {
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Victoria_Esplanade_playground_and_railway_track.jpg",
@@ -134,7 +152,8 @@
       "alt": "Victoria Esplanade playground and railway track"
      }
     ]
-   }
+   },
+   "approved_by": "MOHIDD"
   }
  ]
 }
