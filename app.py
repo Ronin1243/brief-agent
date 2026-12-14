@@ -93,7 +93,7 @@ elif page == "newsletter":
 elif page == "generate":
     generate_page.render(items, params)
 elif page == "brief":
-    brief.render(_load_brief())
+    brief.render(_load_brief(), params)
 elif page == "method":
     method.render(items)
 elif page == "review":

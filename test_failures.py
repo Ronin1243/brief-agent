@@ -570,6 +570,18 @@ check(opts["url"] == "https://stock/a.jpg" and "https://site/og.jpg" not in str(
       "article pictures: case study's licensed photo first, source site's own image never reused")
 
 
+from ui.pages import brief as _brief_page
+_md = ("# IMA Daily Intelligence Brief\n**14 Dec**\n\n## At a glance\nSummary.\n\n## Facilities Management\n"
+       "**Story A**\nPub | 1 Dec\n\nText.\n\n[Read the original](https://a.org/1)\n\n**Story B**\nPub | 2 Dec\n\n"
+       "Text.\n\n[Read the original](https://a.org/2)\n\n## Themes\nNo pattern.")
+_secs = _brief_page.split_sections(_md)
+check(list(_secs) == ["At a glance", "Facilities Management", "Themes"]
+      and len(_brief_page.split_stories(_secs["Facilities Management"])) == 2,
+      "brief split into sections and stories; title line dropped")
+check(_brief_page.split_sections("A brief in an unexpected layout, no headings") == {},
+      "brief in an unexpected layout: no sections found, page shows it whole instead of nothing")
+
+
 # ----------------------------------------------------------------------
 print("\n" + "=" * 62)
 passed = sum(1 for ok, _ in results if ok)
