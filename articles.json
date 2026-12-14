@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T15:57:12+00:00",
+ "built_at": "2026-12-14T16:00:06+00:00",
  "items": [
   {
    "id": "prorail-accelerates-sleeper-crack-inspection-with-ai-202612141556",
@@ -13,9 +13,9 @@
    "region": "europe",
    "country": "NL",
    "year": 2026,
-   "published_at": null,
+   "published_at": "2026-12-14",
    "topics": [],
-   "status": "in_review",
+   "status": "published",
    "evidence": null,
    "publisher": "IMA Editorial",
    "sources": [
@@ -65,7 +65,8 @@
       "alt": "Close-up of railway track"
      }
     ]
-   }
+   },
+   "approved_by": "MOHID"
   }
  ]
 }
