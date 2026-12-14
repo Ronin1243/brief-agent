@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T16:26:07+00:00",
+ "built_at": "2026-12-14T17:06:28+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -83,6 +83,281 @@
    "score_reason": "Independent press | 3 verified result(s) | 2026 | topic 1.00"
   },
   {
+   "id": "cs-2025-network-rail-local-railway-units-working-together-for",
+   "slug": "cs-2025-network-rail-local-railway-units-working-together-for",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Local railway units – working together for a better railway",
+   "standfirst": "Network Rail teamed up with train operators to launch local railway units that bring track and train teams together to improve journeys.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2025,
+   "published_at": "2025-02-05",
+   "topics": [
+    "Physical Asset Management"
+   ],
+   "image": {
+    "url": "https://www.networkrail.co.uk/wp-content/uploads/2023/12/Four-car-train-on-Cambrian-line-3_TfW.jpg",
+    "source": "og",
+    "credit": "Image: Network Rail",
+    "credit_url": "https://www.networkrail.co.uk/stories/local-railway-units-working-together-for-a-better-railway",
+    "alt": "Local railway units – working together for a better railway"
+   },
+   "status": "published",
+   "organisation": "Network Rail",
+   "partners": [
+    "Great Western Railway",
+    "Transport for Wales",
+    "Avanti West Coast"
+   ],
+   "asset": null,
+   "technologies": [
+    "Track Quality App"
+   ],
+   "context": "Network Rail partnered with train operators to create local railway units that combine track and train teams, sharing local knowledge to enhance service reliability.",
+   "challenge": "The railway needed to reduce delay‑causing track faults and improve overall performance for passengers.",
+   "approach": "Local railway units were formed, empowering front‑line staff and introducing a Track Quality App for drivers to report faults directly to engineers, and reintroducing longer trains on the Cambrian line.",
+   "lessons": "It’s a really exciting to be working in a local railway business unit, it’s all about working with the people who know their railway best so we can deliver better railway service for the people who use our railways.",
+   "outcome_quote": "by the end of 2024, it had led to a 75% decrease in delay-causing incidents due to track faults.",
+   "results": [
+    {
+     "value": "£3m",
+     "label": "overall savings (summer 2022‑summer 2024)",
+     "quote": "It’s already led to £3m of overall savings between summer 2022 and summer 2024 thanks to some brilliant innovations.",
+     "source_n": 1
+    },
+    {
+     "value": "75%",
+     "label": "decrease in delay‑causing incidents due to track faults (by end of 2024)",
+     "quote": "by the end of 2024, it had led to a 75% decrease in delay-causing incidents due to track faults.",
+     "source_n": 1
+    },
+    {
+     "value": "23%",
+     "label": "improvement in performance on the North Devon Line",
+     "quote": "It’s also helped us improve services, with a 23% improvement in performance on the North Devon Line.",
+     "source_n": 1
+    },
+    {
+     "value": "£500,000",
+     "label": "efficiencies saved (2023‑2024)",
+     "quote": "This new way of working has helped save us over £500,000 of efficiencies between 2023 and 2024.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "operator",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://www.networkrail.co.uk/stories/local-railway-units-working-together-for-a-better-railway",
+   "publisher": "Network Rail",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Local railway units – working together for a better railway - Network Rail",
+     "publisher": "Network Rail",
+     "url": "https://www.networkrail.co.uk/stories/local-railway-units-working-together-for-a-better-railway",
+     "published_at": "2025-02-05",
+     "accessed_at": "2026-12-14",
+     "evidence": "operator"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.77,
+   "score_reason": "Operator-published | 4 verified result(s) | 2025 | topic 0.33"
+  },
+  {
+   "id": "cs-nd-sncf-reseau-predictive-ai-enhances-safety-of-sncf-re",
+   "slug": "cs-nd-sncf-reseau-predictive-ai-enhances-safety-of-sncf-re",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Predictive AI Enhances Safety of SNCF Réseau’s Aquatic Foundations",
+   "standfirst": "SNCF Réseau developed the PLATIPUS AI tool to predict flood‑related risks for its 10,000 aquatic‑foundation structures, aiming to shift from costly preventive maintenance to targeted predictive actions.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "FR",
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQyNzk1MS1pbWFnZS1rd3Z4d3dlay5qcGc.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/5923814/free-train-railway-public-domain-cc0-photo",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Free train & railway",
+    "alternatives": [
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTYzNjIzNy1pbWFnZS1rd3Z2azRvMC5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5909012/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     },
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTY0MjQ1MS1pbWFnZS1rd3Z2aW5jZi5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5908927/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "SNCF Réseau",
+   "partners": [],
+   "asset": "ouvrages d’art",
+   "technologies": [
+    "IA prédictive",
+    "Machine Learning",
+    "capteurs",
+    "télémétrie"
+   ],
+   "context": "SNCF Réseau manages over 130,000 civil engineering structures, including about 10,000 with foundations in water, which are increasingly vulnerable to climate‑induced floods.",
+   "challenge": "The ageing structures (average 140 years) face rising flood risk, requiring more vigilant monitoring and costly inspections.",
+   "approach": "SNCF Réseau combined large datasets on foundations, environment, flood history and climate change with machine‑learning algorithms to identify vulnerable assets, predict erosion and submersion, and trigger real‑time alerts via sensors.",
+   "lessons": null,
+   "outcome_quote": "qui atteint une prédiction précise à 98 % (i.e. POC validé)",
+   "results": [
+    {
+     "value": "98 %",
+     "label": "prediction precision (POC)",
+     "quote": "qui atteint une prédiction précise à 98 % (i.e. POC validé)",
+     "source_n": 1
+    },
+    {
+     "value": "86 %",
+     "label": "precision with Japanese dataset",
+     "quote": "nous sommes arrivés à des scores de précision de 86%",
+     "source_n": 1
+    },
+    {
+     "value": "82 %",
+     "label": "precision with British dataset",
+     "quote": "et 82%, ce qui démontre la pertinence de notre outil",
+     "source_n": 1
+    }
+   ],
+   "evidence": "operator",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://numerique.sncf.com/actualites/platipus-lia-predictive-au-service-de-la-securite-des-ouvrages-dart-de-sncf-reseau",
+   "publisher": "SNCF",
+   "sources": [
+    {
+     "n": 1,
+     "title": "PLATIPUS : l'IA prédictive au service de la sécurité des ouvrages d'art de SNCF Réseau - SNCF NUMÉRIQUE",
+     "publisher": "SNCF",
+     "url": "https://numerique.sncf.com/actualites/platipus-lia-predictive-au-service-de-la-securite-des-ouvrages-dart-de-sncf-reseau",
+     "published_at": null,
+     "accessed_at": "2026-12-14",
+     "evidence": "operator"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.76,
+   "score_reason": "Operator-published | 3 verified result(s) | year not stated | topic 0.67"
+  },
+  {
+   "id": "cs-2013-london-underground-part-1-item07-london-underground-reliabi",
+   "slug": "cs-2013-london-underground-part-1-item07-london-underground-reliabi",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Part-1-Item07-London-Underground-Reliability",
+   "standfirst": "Paper updates the Board on London Underground’s programme to improve reliability by 30 % by the end of 2015.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2013,
+   "published_at": "2013-02-06",
+   "topics": [
+    "Reliability Engineering"
+   ],
+   "image": {
+    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTEzODUwOTQ0NjMtaW1hZ2UuanBn.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/11189590/steam-engine-train-railway-transportation",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Steam engine train, railway transportation",
+    "alternatives": [
+     {
+      "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA2OTE5LXdpa2ltZWRpYS1pbWFnZS1rb3dqejd6My5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/3290784/free-photo-image-bus-cable-car-carriage",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "View front train railway tracks"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/The_external_training_railway_lines_at_York_ROC.jpg",
+      "source": "stock",
+      "credit": "Photo: The joy of all things, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=75580383",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "The external training railway lines at York ROC"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "London Underground",
+   "partners": [
+    "British Transport Police (BTP)"
+   ],
+   "asset": null,
+   "technologies": [
+    "Remote Condition Monitoring of Points"
+   ],
+   "context": "Since 2003 London Underground’s reliability has improved while passenger numbers grew, but a mayoral commitment set a further 30 % reliability improvement target for 2015.",
+   "challenge": "Reduce Lost Customer Hours from 28.97 million in 2011 by about 8.7 million to meet the 30 % improvement goal.",
+   "approach": "Implemented the RAMS programme focusing on ‘Response and Recovery’ and ‘Predict and Prevent’ actions, including line reliability meetings, the ERU Blue Light trial, motorcycle spares delivery, BTP medic response, cable‑theft task force, remote condition monitoring, command‑and‑control upgrades and passenger‑alarm covers.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [
+    {
+     "value": "3.2 minutes per mile",
+     "label": "average travel time to site (post‑trial)",
+     "quote": "The trial has reduced the average time travelling to site to 3.2 minutes per mile compared to pre-trial times of 6.5, resulting in an approximate 40,000 LCH reduction in delays during the trial.",
+     "source_n": 1
+    },
+    {
+     "value": "150,000 LCH",
+     "label": "Lost Customer Hours saved by remote monitoring",
+     "quote": "To date, approximately 150,000 LCH has been saved by using this technology to predict when point machines are developing a fault.",
+     "source_n": 1
+    },
+    {
+     "value": "90 per cent",
+     "label": "Improvement in LCH due to PEA covers",
+     "quote": "LCH due to inappropriate PEA operation has improved by an average of 90 per cent on all lines.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "operator",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://tfl.gov.uk/cdn/static/cms/documents/part-1-item07-london-underground-reliability.pdf",
+   "publisher": "Transport for London",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Part-1-Item07-London-Underground-Reliability",
+     "publisher": "Transport for London",
+     "url": "https://tfl.gov.uk/cdn/static/cms/documents/part-1-item07-london-underground-reliability.pdf",
+     "published_at": "2013-02-06",
+     "accessed_at": "2026-12-14",
+     "evidence": "operator"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.74,
+   "score_reason": "Operator-published | 3 verified result(s) | 2013 | topic 0.67"
+  },
+  {
    "id": "cs-nd-metro-operator-of-po-explainable-ml-framework-for-railway-pre",
    "slug": "cs-nd-metro-operator-of-po-explainable-ml-framework-for-railway-pre",
    "type": "case_study",
@@ -98,30 +373,11 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jianshui_-_MengBao_Railway_tracks_-_P1370467.JPG",
-    "source": "stock",
-    "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57465323",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "alt": "Jianshui - MengBao Railway tracks - P1370467",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Victoria_Esplanade_playground_and_railway_track.jpg",
-      "source": "stock",
-      "credit": "Photo: Jonathan Harker, CC BY-SA 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=85393007",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "alt": "Victoria Esplanade playground and railway track"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Wadi_Rum_railway_track%2C_Hejaz_railway%2C_Jordan.jpg",
-      "source": "stock",
-      "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=83485729",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "alt": "Wadi Rum railway track, Hejaz railway, Jordan"
-     }
-    ]
+    "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-025-08084-1/MediaObjects/41598_2025_8084_Fig1_HTML.png",
+    "source": "og",
+    "credit": "Image: nature.com",
+    "credit_url": "https://www.nature.com/articles/s41598-025-08084-1",
+    "alt": "Explainable ML framework for railway predictive maintenance"
    },
    "status": "published",
    "organisation": "metro operator of Porto, Portugal",
@@ -185,11 +441,30 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://www.railwaypro.com/wp/wp-content/uploads/2026/03/Cehia-lucrari-infra.jpg",
-    "source": "og",
-    "credit": "Image: Railway PRO",
-    "credit_url": "https://www.railwaypro.com/wp/maintenance-of-railway-lines-in-the-czech-republic-costs-reduced-by-33",
-    "alt": "Maintenance of railway lines in the Czech Republic, costs reduced by 33%"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Folkestone%2C_Leas_Cliff_Funicular_railway%2C_tracks_and_lifts.jpg",
+    "source": "stock",
+    "credit": "Photo: Paul Bissegger, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=65385514",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Folkestone, Leas Cliff Funicular railway, tracks and lifts",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
+      "source": "stock",
+      "credit": "Photo: Trocaire, CC BY 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Railway_track_in_Balarampur%2C_Purulia.jpg",
+      "source": "stock",
+      "credit": "Photo: Pinakpani, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=61533096",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Railway track in Balarampur, Purulia"
+     }
+    ]
    },
    "status": "published",
    "organisation": "Správa železnic",
@@ -321,6 +596,91 @@
    "score_reason": "Independent press | 2 verified result(s) | 2026 | topic 0.67"
   },
   {
+   "id": "cs-2025-vale-s-a-assessment-of-premature-failures-in-conc",
+   "slug": "cs-2025-vale-s-a-assessment-of-premature-failures-in-conc",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Assessment of Premature Failures in Concrete Railway Ties",
+   "standfirst": "Prestressed concrete railroad ties are the global standard for railway infrastructure due to their structural stability, durability, and cost-effective maintenance.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": 2025,
+   "published_at": "2025-06-24",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Excavators_clearing_railway_tracks_two_days_after_the_rail_accident_near_Bahanaga_Bazar_Railway_station.jpg",
+    "source": "stock",
+    "credit": "Photo: BMphoto, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=132771238",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Excavators clearing railway tracks two days after the rail accident near Bahanaga Bazar Railway station",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Schenker_truck_at_end_of_railway_track_0531.JPG",
+      "source": "stock",
+      "credit": "Photo: User:L.Willms, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=2814035",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Schenker truck at end of railway track 0531"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cross-section_of_Australian_dual-gauge_railway_track.tif",
+      "source": "stock",
+      "credit": "Photo: SCHolar44, Public domain",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107856536",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+      "alt": "Cross-section of Australian dual-gauge railway track"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "VALE S.A",
+   "partners": [
+    "Faculty of Civil Engineering, University Federal of Uberlandia"
+   ],
+   "asset": "prestressed concrete railway ties",
+   "technologies": [
+    "petrography",
+    "X‑ray diffraction (XRD)",
+    "scanning electron microscopy/energy dispersive spectroscopy (SEM/EDS)"
+   ],
+   "context": "The study investigates the degradation of prestressed concrete railway ties after ten years of natural exposure on a Brazilian rail line.",
+   "challenge": "Premature deterioration of prestressed concrete ties, with a 66% reduction in mechanical strength observed in one group.",
+   "approach": "Physical property assessments, petrography, X‑ray diffraction, and SEM/EDS analyses were performed on two groups of ties separated by 30 km.",
+   "lessons": null,
+   "outcome_quote": "Prestressing-induced stresses and environmental moisture further accelerated degradation, leading to a 66% reduction in mechanical strength in the T1 group.",
+   "results": [
+    {
+     "value": "66% reduction in mechanical strength",
+     "label": "strength loss",
+     "quote": "Prestressing-induced stresses and environmental moisture further accelerated degradation, leading to a 66% reduction in mechanical strength in the T1 group.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "peer_reviewed",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.mdpi.com/1996-1944/18/13/2994",
+   "publisher": "MDPI",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Assessment of Premature Failures in Concrete Railway Ties: A Case Study from Brazil",
+     "publisher": "MDPI",
+     "url": "https://www.mdpi.com/1996-1944/18/13/2994",
+     "published_at": "2025-06-24",
+     "accessed_at": "2026-12-14",
+     "evidence": "peer_reviewed"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.653,
+   "score_reason": "Peer-reviewed | 1 verified result(s) | 2025 | topic 0.33"
+  },
+  {
    "id": "cs-2026-acciona-australia-acciona-transformed-rail-infrastructure",
    "slug": "cs-2026-acciona-australia-acciona-transformed-rail-infrastructure",
    "type": "case_study",
@@ -400,6 +760,81 @@
    "score_reason": "Vendor-reported | 3 verified result(s) | 2026 | topic 0.67"
   },
   {
+   "id": "cs-2025-ab-ltg-infra-implementation-of-yard-management-system",
+   "slug": "cs-2025-ab-ltg-infra-implementation-of-yard-management-system",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Implementation of Yard Management System (YMS) at LTG Infra",
+   "standfirst": "LTG Infra adopted a web‑based Yard Management System to automate siding traffic and shunting across 100 sidings in Lithuania.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "LT",
+   "year": 2025,
+   "published_at": "2025-01-28",
+   "topics": [],
+   "image": {
+    "url": "https://railway-news.com/wp-content/uploads/2025/01/LTG-scaled.jpg",
+    "source": "og",
+    "credit": "Image: Railway-News",
+    "credit_url": "https://railway-news.com/case-study-implementation-of-yard-management-system-yms-at-ltg-infra",
+    "alt": "Implementation of Yard Management System (YMS) at LTG Infra"
+   },
+   "status": "published",
+   "organisation": "AB LTG Infra",
+   "partners": [],
+   "asset": "Yard Management System (YMS)",
+   "technologies": [
+    "Graphical visualization",
+    "Billing Management System (BMS)",
+    "SAP integration",
+    "drag-and-drop track management"
+   ],
+   "context": "LTG Infra manages a 1,767 km railway network in Lithuania and previously relied on two limited systems (OPKIS and STOKIS) for siding management.",
+   "challenge": "Managing operations at 100 sidings, automating shunting documentation, providing graphical visualization, and increasing line capacity while controlling traffic.",
+   "approach": "Implemented the Yard Management System (YMS) with features for siding operation management, document automation, graphical infrastructure models, shunting optimization, path configuration and reporting.",
+   "lessons": null,
+   "outcome_quote": "With the implementation of YMS, LTG Infra significantly enhanced the efficiency of siding operations management, automating documentation and shunting processes.",
+   "results": [
+    {
+     "value": "significantly enhanced the efficiency of siding operations management",
+     "label": "operational efficiency",
+     "quote": "With the implementation of YMS, LTG Infra significantly enhanced the efficiency of siding operations management, automating documentation and shunting processes.",
+     "source_n": 1
+    },
+    {
+     "value": "easier planning and execution of operations, minimizing the risk of collisions or bottlenecks",
+     "label": "traffic coordination",
+     "quote": "Graphical visualization of sidings and dynamic track management enabled easier planning and execution of operations, minimizing the risk of collisions or bottlenecks.",
+     "source_n": 1
+    },
+    {
+     "value": "precise billing for carriers for the performed shunting operations",
+     "label": "financial settlement",
+     "quote": "The BMS system facilitated precise billing for carriers for the performed shunting operations, streamlining financial processes.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://railway-news.com/case-study-implementation-of-yard-management-system-yms-at-ltg-infra",
+   "publisher": "Railway-News",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Case Study: Implementation of Yard Management System (YMS) at LTG Infra",
+     "publisher": "Railway-News",
+     "url": "https://railway-news.com/case-study-implementation-of-yard-management-system-yms-at-ltg-infra",
+     "published_at": "2025-01-28",
+     "accessed_at": "2026-12-14",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.62,
+   "score_reason": "Independent press | 3 verified result(s) | 2025 | topic 0.33"
+  },
+  {
    "id": "cs-2026-mtr-corp-mtr-corp-deploys-ontrack-plant-to-maximi",
    "slug": "cs-2026-mtr-corp-mtr-corp-deploys-ontrack-plant-to-maximi",
    "type": "case_study",
@@ -415,11 +850,30 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://www.railwaygazette.com/wp-content/uploads/2026/12/PR-26-081-1a-scaled.jpg",
-    "source": "og",
-    "credit": "Image: Railway Gazette International",
-    "credit_url": "https://www.railwaygazette.com/china/2026/12/07/hong-kongs-mtr-corp-deploys-on-track-plant-to-maximise-golden-two-hours-maintenance-window",
-    "alt": "MTR Corp deploys on‑track plant to maximise ‘golden two hours’"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Excavators_clearing_railway_tracks_two_days_after_the_rail_accident_near_Bahanaga_Bazar_Railway_station.jpg",
+    "source": "stock",
+    "credit": "Photo: BMphoto, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=132771238",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Excavators clearing railway tracks two days after the rail accident near Bahanaga Bazar Railway station",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Schenker_truck_at_end_of_railway_track_0531.JPG",
+      "source": "stock",
+      "credit": "Photo: User:L.Willms, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=2814035",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Schenker truck at end of railway track 0531"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cross-section_of_Australian_dual-gauge_railway_track.tif",
+      "source": "stock",
+      "credit": "Photo: SCHolar44, Public domain",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107856536",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+      "alt": "Cross-section of Australian dual-gauge railway track"
+     }
+    ]
    },
    "status": "published",
    "organisation": "MTR Corp",
@@ -470,6 +924,64 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.617,
    "score_reason": "Independent press | 2 verified result(s) | 2026 | topic 0.33"
+  },
+  {
+   "id": "cs-2026-network-rail-tackling-leaves-on-the-line-with-artific",
+   "slug": "cs-2026-network-rail-tackling-leaves-on-the-line-with-artific",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Tackling leaves on the line with artificial intelligence",
+   "standfirst": "Network Rail uses an AI‑driven seasonal intelligence platform to monitor and treat low‑adhesion caused by leaves.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2026,
+   "published_at": "2026-10-30",
+   "topics": [],
+   "image": {
+    "url": "https://www.networkrail.co.uk/wp-content/uploads/2019/06/Autumn-leaf-leaves-track-seasonal-treatment-train-winter.jpg",
+    "source": "og",
+    "credit": "Image: Network Rail",
+    "credit_url": "https://www.networkrail.co.uk/stories/tackling-leaves-on-the-line-with-artificial-intelligence",
+    "alt": "Tackling leaves on the line with artificial intelligence"
+   },
+   "status": "published",
+   "organisation": "Network Rail",
+   "partners": [
+    "Route Reports"
+   ],
+   "asset": null,
+   "technologies": [
+    "artificial intelligence",
+    "smart data",
+    "GPS",
+    "4G cellular data"
+   ],
+   "context": "Low adhesion from fallen leaves in autumn makes train wheels slip, causing delays and safety concerns.",
+   "challenge": "Identifying exactly which sections of track have been treated and which have been missed, previously relying on crew reports after the service finished.",
+   "approach": "Fitted treatment trains with a GPS/4G device that streams data to an online platform; AI compares actual treatment to the plan and flags missed sites for rapid action.",
+   "lessons": null,
+   "outcome_quote": "The seasonal intelligence platform helps us tackle low adhesion – giving you fewer train delays and smoother, more reliable journeys.",
+   "results": [],
+   "evidence": "operator",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://www.networkrail.co.uk/stories/tackling-leaves-on-the-line-with-artificial-intelligence",
+   "publisher": "Network Rail",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Tackling leaves on the line with artificial intelligence - Network Rail",
+     "publisher": "Network Rail",
+     "url": "https://www.networkrail.co.uk/stories/tackling-leaves-on-the-line-with-artificial-intelligence",
+     "published_at": "2026-10-30",
+     "accessed_at": "2026-12-14",
+     "evidence": "operator"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.6,
+   "score_reason": "Operator-published | 0 verified result(s) | 2026 | topic 0.33"
   },
   {
    "id": "cs-2026-prorail-prorail-inspects-all-ns90-sleepers-for-c",
@@ -714,6 +1226,74 @@
    "score_reason": "Independent press | 2 verified result(s) | 2025 | topic 0.33"
   },
   {
+   "id": "cs-2025-sydney-trains-the-role-of-digital-twins-in-asset-manag",
+   "slug": "cs-2025-sydney-trains-the-role-of-digital-twins-in-asset-manag",
+   "type": "case_study",
+   "subtype": null,
+   "title": "The role of digital twins in asset management",
+   "standfirst": "Digital twins create virtual replicas of assets, enabling real‑time monitoring, predictive maintenance and cost savings.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": 2025,
+   "published_at": "2025-02-23",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://assetmanagementassociates.com.au/img/articles/the-role-of-digital-twins-in-asset-management-cover.jpg",
+    "source": "og",
+    "credit": "Image: assetmanagementassociates.com.au",
+    "credit_url": "https://assetmanagementassociates.com.au/thought-leadership/the-role-of-digital-twins-in-asset-management",
+    "alt": "The role of digital twins in asset management"
+   },
+   "status": "published",
+   "organisation": "Sydney Trains",
+   "partners": [],
+   "asset": "tracks and rolling stock",
+   "technologies": [
+    "digital twins"
+   ],
+   "context": "Sydney Trains operates the metropolitan rail network in Sydney and sought to improve asset management.",
+   "challenge": "Sydney Trains needed to better monitor real‑time conditions and predict maintenance needs.",
+   "approach": "Implemented digital twins of critical infrastructure, including tracks and rolling stock, using sensors and integrating the models with existing asset management systems.",
+   "lessons": null,
+   "outcome_quote": "This proactive approach reduced unexpected delays by 15% and maintenance costs by 10%, significantly improving service reliability and efficiency.",
+   "results": [
+    {
+     "value": "15%",
+     "label": "unexpected delays reduction",
+     "quote": "This proactive approach reduced unexpected delays by 15% and maintenance costs by 10%, significantly improving service reliability and efficiency.",
+     "source_n": 1
+    },
+    {
+     "value": "10%",
+     "label": "maintenance cost reduction",
+     "quote": "This proactive approach reduced unexpected delays by 15% and maintenance costs by 10%, significantly improving service reliability and efficiency.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "consultant",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://assetmanagementassociates.com.au/thought-leadership/the-role-of-digital-twins-in-asset-management",
+   "publisher": "assetmanagementassociates.com.au",
+   "sources": [
+    {
+     "n": 1,
+     "title": "The role of digital twins in asset management | Asset Management Associates",
+     "publisher": "assetmanagementassociates.com.au",
+     "url": "https://assetmanagementassociates.com.au/thought-leadership/the-role-of-digital-twins-in-asset-management",
+     "published_at": "2025-02-23",
+     "accessed_at": "2026-12-14",
+     "evidence": "consultant"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.537,
+   "score_reason": "Consultant-reported | 2 verified result(s) | 2025 | topic 0.67"
+  },
+  {
    "id": "cs-2026-hitachi-managing-cracks-and-fractures-on-gwr-cla",
    "slug": "cs-2026-hitachi-managing-cracks-and-fractures-on-gwr-cla",
    "type": "case_study",
@@ -794,11 +1374,30 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://www.railwaypro.com/wp/wp-content/uploads/2026/04/Norwaywork.jpg",
-    "source": "og",
-    "credit": "Image: Railway PRO",
-    "credit_url": "https://www.railwaypro.com/wp?p=137503",
-    "alt": "Norway opens a maintenance workshop in record time"
+    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA1L2ZsNTIxNTc0MzU4NzQtaW1hZ2UuanBn.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/11189618/vintage-steam-train-railway-transportation",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Vintage steam train railway transportation",
+    "alternatives": [
+     {
+      "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxNjk1NS1pbWFnZS1rd3Z3dW9rOS5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5917206/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     },
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQyNzk1MS1pbWFnZS1rd3Z4d3dlay5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5923814/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     }
+    ]
    },
    "status": "published",
    "organisation": "Bane NOR",
@@ -1089,6 +1688,67 @@
    "score_reason": "Industry body | 2 verified result(s) | year not stated | topic 0.33"
   },
   {
+   "id": "cs-2025-network-rail-hotshot-the-train-helping-us-spot-faults",
+   "slug": "cs-2025-network-rail-hotshot-the-train-helping-us-spot-faults",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Hotshot: the train helping us spot faults before they happen",
+   "standfirst": "Network Rail and partners trial a camera‑fitted train on the South Western Railway to detect electrical faults before they cause disruptions.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2025,
+   "published_at": "2025-11-17",
+   "topics": [],
+   "image": {
+    "url": "https://www.networkrail.co.uk/wp-content/uploads/2025/11/Hotshot-Vinyl.jpg",
+    "source": "og",
+    "credit": "Image: Network Rail",
+    "credit_url": "https://www.networkrail.co.uk?p=144419",
+    "alt": "Hotshot: the train helping us spot faults before they happen"
+   },
+   "status": "published",
+   "organisation": "Network Rail",
+   "partners": [
+    "South Western Railway",
+    "Angel Trains",
+    "One Big Circle",
+    "Siemens",
+    "dg8 Design"
+   ],
+   "asset": "Hotshot train",
+   "technologies": [
+    "thermal imaging camera",
+    "underbody cameras",
+    "real‑time monitoring system"
+   ],
+   "context": "Network Rail needed a way to monitor track conditions and prevent faults on the South Western Railway network.",
+   "challenge": "Detecting overheating and electrical anomalies on the railway’s electrical infrastructure before they lead to service disruptions.",
+   "approach": "Fit a Desiro unit (train 450056) with a thermal imaging camera at the front and two under‑body cameras to provide continuous, real‑time views of asset condition for maintenance teams.",
+   "lessons": null,
+   "outcome_quote": "It’s already changing how we monitor and maintain the railway.",
+   "results": [],
+   "evidence": "operator",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://www.networkrail.co.uk?p=144419",
+   "publisher": "Network Rail",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Hotshot: the train helping us spot faults before they happen - Network Rail",
+     "publisher": "Network Rail",
+     "url": "https://www.networkrail.co.uk?p=144419",
+     "published_at": "2025-11-17",
+     "accessed_at": "2026-12-14",
+     "evidence": "operator"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.52,
+   "score_reason": "Operator-published | 0 verified result(s) | 2025 | topic 0.33"
+  },
+  {
    "id": "cs-2025-hitachi-rail-drones-and-automated-docking-stations-fo",
    "slug": "cs-2025-hitachi-rail-drones-and-automated-docking-stations-fo",
    "type": "case_study",
@@ -1145,6 +1805,94 @@
    "extracted_by": "models/gemini-3.8-flash",
    "score": 0.52,
    "score_reason": "EU research | 0 verified result(s) | 2025 | topic 0.67"
+  },
+  {
+   "id": "cs-2025-network-rail-network-rail-built-digital-twin-to-moder",
+   "slug": "cs-2025-network-rail-network-rail-built-digital-twin-to-moder",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Network Rail Built Digital Twin to Modernize Tunnel Maintenance",
+   "standfirst": "Network Rail created a digital twin of the 137‑year‑old Severn Tunnel, cutting site visits by 50% and saving £350,000.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2025,
+   "published_at": "2025-10-31",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": null,
+    "source": "placeholder",
+    "credit": null,
+    "credit_url": null,
+    "alt": "Network Rail Built Digital Twin to Modernize Tunnel Maintenance",
+    "label": "Maintenance Management"
+   },
+   "status": "published",
+   "organisation": "Network Rail",
+   "partners": [
+    "Bentley"
+   ],
+   "asset": "Severn Tunnel",
+   "technologies": [
+    "Bentley iTwin Platform",
+    "iTwin Experience",
+    "MicroStation",
+    "Bentley Descartes",
+    "OpenRail Designer",
+    "ProjectWise"
+   ],
+   "context": "The Severn Tunnel, a 7 km rail link between England and Wales built in 1886, required extensive maintenance due to water leaks and ageing infrastructure.",
+   "challenge": "Maintaining the historic tunnel involved frequent physical inspections, water leaks, and disruptive manual surveys.",
+   "approach": "Network Rail built a federated digital twin using Bentley’s MicroStation, Descartes, OpenRail Designer, ProjectWise and iTwin Platform to consolidate 3D models, reality data and asset information.",
+   "lessons": "Saving GBP 350,000 by completing the 3D rail asset model in‑house showcases the value of digital twin technology.",
+   "outcome_quote": "Site visits have been cut by 50% and manual surveys by 70%, while improving safety and accelerating timelines.",
+   "results": [
+    {
+     "value": "50%",
+     "label": "reduction in site visits",
+     "quote": "A 50% reduction in site visits and a 70% decrease in manual surveys have minimized disruptions, improved safety, and accelerated rail infrastructure project timelines.",
+     "source_n": 1
+    },
+    {
+     "value": "70%",
+     "label": "decrease in manual surveys",
+     "quote": "A 50% reduction in site visits and a 70% decrease in manual surveys have minimized disruptions, improved safety, and accelerated rail infrastructure project timelines.",
+     "source_n": 1
+    },
+    {
+     "value": "60%",
+     "label": "improvement in document management",
+     "quote": "With a 60% improvement in document management, teams benefit from better version control, faster access to critical information, and more seamless collaboration through a common data environment (CDE).",
+     "source_n": 1
+    },
+    {
+     "value": "GBP 350,000",
+     "label": "cost savings",
+     "quote": "Network Rail saved GBP 350,000 by completing the 3D rail asset model in-house, showcasing the value of digital twin technology in infrastructure planning.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://www.bentley.com/en/blog/yii-project-profile-network-rail-creates-digital-twin-of-historic-severn-tunnel",
+   "publisher": "Bentley Systems",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Network Rail Built Digital Twin to Modernize Tunnel Maintenance",
+     "publisher": "Bentley Systems",
+     "url": "https://www.bentley.com/en/blog/yii-project-profile-network-rail-creates-digital-twin-of-historic-severn-tunnel",
+     "published_at": "2025-10-31",
+     "accessed_at": "2026-12-14",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.52,
+   "score_reason": "Vendor-reported | 4 verified result(s) | 2025 | topic 0.33"
   },
   {
    "id": "cs-nd-trafikverket-life-cycle-management-at-swedish-iron-or",
@@ -1566,7 +2314,7 @@
     }
    ],
    "evidence": "other",
-   "corroborated": false,
+   "corroborated": true,
    "project_year": null,
    "url": "https://railwayacademy.org/blog/digital-transformation-in-rolling-stock-maintenance-from-reactive-to-predictive",
    "publisher": "railwayacademy.org",
@@ -1584,6 +2332,98 @@
    "extracted_by": "groq:openai/gpt-oss-20b",
    "score": 0.46,
    "score_reason": "Other source | 3 verified result(s) | year not stated | topic 0.67"
+  },
+  {
+   "id": "cs-2023-network-rail-infrastructure-asset-management-for-netw",
+   "slug": "cs-2023-network-rail-infrastructure-asset-management-for-netw",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Infrastructure asset management for Network Rail",
+   "standfirst": "Arcadis partnered with Network Rail to pilot a performance‑based asset management model on a 19‑km stretch into London Paddington, aiming to improve efficiency and reduce failures.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2023,
+   "published_at": null,
+   "topics": [
+    "Physical Asset Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Former_Railway_track_Vyso%C4%8Dany_%E2%80%93_T%C4%9B%C5%A1nov%2C_part_with_ties.JPG",
+    "source": "stock",
+    "credit": "Photo: Oprendek, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=9899460",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Former Railway track Vysočany – Těšnov, part with ties",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Kunming_Hekou_Railway_tracks_east_of_Kunming_North_Station_-_P1340831.JPG",
+      "source": "stock",
+      "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=58655687",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "File:Kunming Hekou Railway tracks east of Kunming North Station - P1340831.JPG"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/01708jfSanta_Mesa_PNR_Station_Pandacan_Railway_tracks_Bridges_Manilafvf_10.jpg",
+      "source": "stock",
+      "credit": "Photo: Judgefloro, Public domain",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=58346869",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+      "alt": "01708jfSanta Mesa PNR Station Pandacan Railway tracks Bridges Manilafvf 10"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Network Rail",
+   "partners": [
+    "Arcadis"
+   ],
+   "asset": "railway",
+   "technologies": [
+    "predictive maintenance",
+    "digitalization",
+    "analytics",
+    "performance-based asset management model"
+   ],
+   "context": "Network Rail faces operational pressures and investment challenges on its ageing rail infrastructure, requiring smarter asset management.",
+   "challenge": "The need to reduce technical failures and maintenance costs while enhancing resilience and passenger experience.",
+   "approach": "Arcadis implemented a phased, data‑driven, performance‑based asset management model that uses predictive maintenance, digital tools and analytics to target interventions.",
+   "lessons": null,
+   "outcome_quote": "This innovative model has successfully reduced technical failures by 64% and maintenance costs by 40%.",
+   "results": [
+    {
+     "value": "64%",
+     "label": "technical failures reduction",
+     "quote": "This innovative model has successfully reduced technical failures by 64% and maintenance costs by 40%.",
+     "source_n": 1
+    },
+    {
+     "value": "40%",
+     "label": "maintenance cost reduction",
+     "quote": "This innovative model has successfully reduced technical failures by 64% and maintenance costs by 40%.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "consultant",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://www.arcadis.com/en/insights/blog/united-kingdom/chris-pike/2023/modern-infrastructure-asset-management-for-rail-resilience",
+   "publisher": "Arcadis",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Infrastructure asset management for Network Rail | Blog | Arcadis",
+     "publisher": "Arcadis",
+     "url": "https://www.arcadis.com/en/insights/blog/united-kingdom/chris-pike/2023/modern-infrastructure-asset-management-for-rail-resilience",
+     "published_at": null,
+     "accessed_at": "2026-12-14",
+     "evidence": "consultant"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.457,
+   "score_reason": "Consultant-reported | 2 verified result(s) | 2023 | topic 0.67"
   },
   {
    "id": "cs-nd-indian-railways-how-predictive-analytics-is-enhancing-ra",
@@ -1657,6 +2497,80 @@
      "url": "https://railwayacademy.org/blog/how-predictive-analytics-is-enhancing-railway-safety-and-maintenance-efficiency",
      "published_at": null,
      "accessed_at": "2026-12-13",
+     "evidence": "other"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.41,
+   "score_reason": "Other source | 3 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "cs-nd-sncf-ai-powered-inspection-tools-cut-sncf-ins",
+   "slug": "cs-nd-sncf-ai-powered-inspection-tools-cut-sncf-ins",
+   "type": "case_study",
+   "subtype": null,
+   "title": "AI-powered inspection tools cut SNCF inspection times by 40%",
+   "standfirst": "SNCF deployed AI-driven inspection technology on its high‑speed rail network, achieving faster, more accurate defect detection and fewer service disruptions.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "FR",
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://railwayacademy.org/api/media/file/how-ai-and-data-analytics-are-redefining-safety-in-rail-operations-1-1024x768.png",
+    "source": "og",
+    "credit": "Image: railwayacademy.org",
+    "credit_url": "https://railwayacademy.org/blog/how-ai-and-data-analytics-are-redefining-safety-in-rail-operations",
+    "alt": "AI-powered inspection tools cut SNCF inspection times by 40%"
+   },
+   "status": "published",
+   "organisation": "SNCF",
+   "partners": [],
+   "asset": null,
+   "technologies": [
+    "AI-powered inspection tools"
+   ],
+   "context": "Rail safety has traditionally relied on reactive processes, but AI and data analytics are shifting the industry toward proactive, predictive safety management.",
+   "challenge": "Manual inspections were time‑consuming and prone to errors, limiting safety and efficiency.",
+   "approach": "SNCF implemented AI‑powered inspection tools across its high‑speed rail network to automatically detect cracks and defects.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [
+    {
+     "value": "40% reduction in inspection times",
+     "label": "inspection time reduction",
+     "quote": "40% reduction in inspection times",
+     "source_n": 1
+    },
+    {
+     "value": "Improved accuracy in detecting cracks and defects",
+     "label": "defect detection accuracy",
+     "quote": "Improved accuracy in detecting cracks and defects",
+     "source_n": 1
+    },
+    {
+     "value": "Fewer unplanned service disruptions, enhancing passenger safety and confidence",
+     "label": "service reliability",
+     "quote": "Fewer unplanned service disruptions, enhancing passenger safety and confidence",
+     "source_n": 1
+    }
+   ],
+   "evidence": "other",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://railwayacademy.org/blog/how-ai-and-data-analytics-are-redefining-safety-in-rail-operations",
+   "publisher": "railwayacademy.org",
+   "sources": [
+    {
+     "n": 1,
+     "title": "How AI and Data Analytics Are Redefining Safety in Rail Operations | Zenith Railway Academy",
+     "publisher": "railwayacademy.org",
+     "url": "https://railwayacademy.org/blog/how-ai-and-data-analytics-are-redefining-safety-in-rail-operations",
+     "published_at": null,
+     "accessed_at": "2026-12-14",
      "evidence": "other"
     }
    ],
@@ -1922,6 +2836,74 @@
    "score_reason": "Vendor-reported | 2 verified result(s) | year not stated | topic 0.33"
   },
   {
+   "id": "cs-2025-ibm-research-ai-model-discovers-railroad-defects-befo",
+   "slug": "cs-2025-ibm-research-ai-model-discovers-railroad-defects-befo",
+   "type": "case_study",
+   "subtype": null,
+   "title": "AI model discovers railroad defects before they’re critical",
+   "standfirst": "IBM Research trained an AI model on Bane NOR’s rail images to detect early‑stage defects and reduce inspection workload.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "NO",
+   "year": 2025,
+   "published_at": "2025-09-30",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://research.ibm.com/_next/image?url=https%3A%2F%2Fresearch-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud%2Fblog_tracks_to_tensors_7466572020.jpg&w=1200&q=75",
+    "source": "og",
+    "credit": "Image: IBM",
+    "credit_url": "https://research.ibm.com/blog/ai-model-discovers-railroad-defects-before-theyre-critical",
+    "alt": "AI model discovers railroad defects before they’re critical"
+   },
+   "status": "published",
+   "organisation": "IBM Research",
+   "partners": [
+    "Bane NOR",
+    "Maximo",
+    "Technology Expert Labs (TEL)"
+   ],
+   "asset": "railroad tracks",
+   "technologies": [
+    "AI model",
+    "visual inspection",
+    "Maximo Civil Infrastructure"
+   ],
+   "context": "Rail inspections are traditionally done by walking tracks, creating backlogs and limiting skilled workers’ time.",
+   "challenge": "Scarcity of defect images and lack of annotations made training a reliable model difficult.",
+   "approach": "IBM Research fine‑tuned a visual inspection model on 600,000 Bane NOR photos, creating a defect catalog and annotation guidelines, and deployed it via Maximo.",
+   "lessons": null,
+   "outcome_quote": "The new AI model can accurately detect 10 different railroad defects to flag small problems to rail inspectors and engineers before they become large problems.",
+   "results": [
+    {
+     "value": "10",
+     "label": "different railroad defects detected",
+     "quote": "The new AI model can accurately detect 10 different railroad defects to flag small problems to rail inspectors and engineers before they become large problems.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://research.ibm.com/blog/ai-model-discovers-railroad-defects-before-theyre-critical",
+   "publisher": "IBM",
+   "sources": [
+    {
+     "n": 1,
+     "title": "New AI model finds railroad defects before they’re critical - IBM Research",
+     "publisher": "IBM",
+     "url": "https://research.ibm.com/blog/ai-model-discovers-railroad-defects-before-theyre-critical",
+     "published_at": "2025-09-30",
+     "accessed_at": "2026-12-14",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.353,
+   "score_reason": "Vendor-reported | 1 verified result(s) | 2025 | topic 0.33"
+  },
+  {
    "id": "cs-2026-deutsche-bahn-ag-deutsche-bahn-reduces-onsite-visits-with",
    "slug": "cs-2026-deutsche-bahn-ag-deutsche-bahn-reduces-onsite-visits-with",
    "type": "case_study",
@@ -1982,6 +2964,70 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.35,
    "score_reason": "Vendor-reported | 0 verified result(s) | 2026 | topic 0.33"
+  },
+  {
+   "id": "cs-nd-alstom-maintenance-beyond-borders-supporting-tr",
+   "slug": "cs-nd-alstom-maintenance-beyond-borders-supporting-tr",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Maintenance beyond borders: Supporting Traxx locomotives across Europe",
+   "standfirst": "Locomotives operate across Europe, creating a challenge for operators to maintain mobile fleets; Alstom introduced the Traxx Maintenance Performance Centre to provide seamless cross‑border support.",
+   "industry": "railways",
+   "region": null,
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Physical Asset Management"
+   ],
+   "image": {
+    "url": "https://www.alstom.com/sites/alstom.com/files/2026/11/03/Traxx%20F140%20Multi%20System_5341%20Copyright%20ALSTOM%20SA.%20Traxx%E2%84%A2.jpg",
+    "source": "og",
+    "credit": "Image: Alstom",
+    "credit_url": "https://www.alstom.com/stories/maintenance-beyond-borders-supporting-traxx-locomotives-across-europe",
+    "alt": "Maintenance beyond borders: Supporting Traxx locomotives across Europe"
+   },
+   "status": "published",
+   "organisation": "Alstom",
+   "partners": [],
+   "asset": "Traxx locomotives",
+   "technologies": [
+    "Traxx Maintenance Performance Centre (MPC)",
+    "Traxx Control Room",
+    "MyTraxxFleet digital portal"
+   ],
+   "context": "Alstom’s Traxx platform includes over 2,500 locomotives in service across Europe, with more than 800 maintained by Alstom under long‑term service agreements.",
+   "challenge": "Rail operators need to maintain increasingly mobile fleets across multiple countries, regulatory environments and operational contexts while meeting high reliability and availability expectations.",
+   "approach": "Alstom established the Traxx Maintenance Performance Centre, a European hub that pools maintenance expertise, resources and spare‑part inventory to support locomotives wherever they operate.",
+   "lessons": null,
+   "outcome_quote": "Across a monitored fleet of approximately 270 locomotives over six months, 211 of 460 critical fault events were intercepted and resolved before leading to operational disruption.",
+   "results": [
+    {
+     "value": "211 of 460",
+     "label": "Critical fault events intercepted",
+     "quote": "Across a monitored fleet of approximately 270 locomotives over six months, 211 of 460 critical fault events were intercepted and resolved before leading to operational disruption.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://www.alstom.com/stories/maintenance-beyond-borders-supporting-traxx-locomotives-across-europe",
+   "publisher": "Alstom",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Maintenance beyond borders: Supporting Traxx locomotives across Europe | Alstom",
+     "publisher": "Alstom",
+     "url": "https://www.alstom.com/stories/maintenance-beyond-borders-supporting-traxx-locomotives-across-europe",
+     "published_at": null,
+     "accessed_at": "2026-12-14",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.293,
+   "score_reason": "Vendor-reported | 1 verified result(s) | year not stated | topic 0.33"
   },
   {
    "id": "cs-nd-one-big-circle-how-machine-learning-is-changing-the-way",
@@ -2050,6 +3096,200 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.293,
    "score_reason": "Vendor-reported | 1 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "cs-2018-sncf-reseau-case-study-data-drives-maintenance-for-s",
+   "slug": "cs-2018-sncf-reseau-case-study-data-drives-maintenance-for-s",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Case study: Data drives maintenance for SNCF RÉSEAU",
+   "standfirst": "SNCF Réseau, France’s state‑owned railway infrastructure manager, partnered with OSIsoft to leverage the PI System for smarter maintenance.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "FR",
+   "year": 2018,
+   "published_at": "2018-12-05",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Folkestone%2C_Leas_Cliff_Funicular_railway%2C_tracks_and_lifts.jpg",
+    "source": "stock",
+    "credit": "Photo: Paul Bissegger, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=65385514",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Folkestone, Leas Cliff Funicular railway, tracks and lifts",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
+      "source": "stock",
+      "credit": "Photo: Trocaire, CC BY 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Railway_track_in_Balarampur%2C_Purulia.jpg",
+      "source": "stock",
+      "credit": "Photo: Pinakpani, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=61533096",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Railway track in Balarampur, Purulia"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "SNCF RÉSEAU",
+   "partners": [
+    "OSIsoft"
+   ],
+   "asset": "railway line",
+   "technologies": [
+    "PI System™",
+    "machine learning",
+    "digital tools"
+   ],
+   "context": "SNCF Réseau oversees the management and maintenance of 30,000 kilometres of railway line with 15,000 trains running daily, and ridership has increased 50% in the last 10 years, creating logistical challenges.",
+   "challenge": "Optimising maintenance of railway lines and equipment became critical to handle the growing traffic and logistical pressures.",
+   "approach": "Since 2014 SNCF Réseau worked with OSIsoft, deploying the PI System to give workers digital tools in the field, enable machine learning, and allow operators and maintenance personnel to catch equipment failure before it occurs.",
+   "lessons": null,
+   "outcome_quote": "allowing operators and maintenance personnel to catch equipment failure before it occurs.",
+   "results": [],
+   "evidence": "press",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://www.globalrailwayreview.com/whitepaper/75384/case-study-data-drives-maintenance-for-sncf-reseau",
+   "publisher": "Global Railway Review",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Case study: Data drives maintenance for SNCF RÉSEAU",
+     "publisher": "Global Railway Review",
+     "url": "https://www.globalrailwayreview.com/whitepaper/75384/case-study-data-drives-maintenance-for-sncf-reseau",
+     "published_at": "2018-12-05",
+     "accessed_at": "2026-12-14",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.29,
+   "score_reason": "Independent press | 0 verified result(s) | 2018 | topic 0.33"
+  },
+  {
+   "id": "cs-2025-locmaint-gmbh-case-study-locmaint-odoo-for-locomotive",
+   "slug": "cs-2025-locmaint-gmbh-case-study-locmaint-odoo-for-locomotive",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Case Study: LocMaint – Odoo for Locomotive Maintenance",
+   "standfirst": "Ruetech implemented Odoo for LocMaint to unify availability planning, CRM and internal processes.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "DE",
+   "year": 2025,
+   "published_at": "2025-12-01",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://www.ruetech.com/opengraph-image",
+    "source": "og",
+    "credit": "Image: ruetech.com",
+    "credit_url": "https://www.ruetech.com/en/referenzen/locmaint",
+    "alt": "Case Study: LocMaint – Odoo for Locomotive Maintenance"
+   },
+   "status": "published",
+   "organisation": "LocMaint GmbH",
+   "partners": [
+    "Ruetech"
+   ],
+   "asset": "locomotives",
+   "technologies": [
+    "Odoo CRM",
+    "Odoo Helpdesk",
+    "Odoo Project"
+   ],
+   "context": "LocMaint GmbH maintains locomotives across Europe with complex maintenance cycles and strict availability requirements.",
+   "challenge": "Coordination of maintenance and overhaul cycles was difficult, customer data were fragmented, and departments used different tools.",
+   "approach": "Ruetech advised LocMaint and set up Odoo CRM, Helpdesk and Project modules to centralise planning, customer files and internal processes.",
+   "lessons": null,
+   "outcome_quote": "Availability planning in Odoo: Maintenance cycles are coordinated in one place.",
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.ruetech.com/en/referenzen/locmaint",
+   "publisher": "ruetech.com",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Case Study: LocMaint – Odoo for Locomotive Maintenance | Ruetech",
+     "publisher": "ruetech.com",
+     "url": "https://www.ruetech.com/en/referenzen/locmaint",
+     "published_at": "2025-12-01",
+     "accessed_at": "2026-12-14",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.27,
+   "score_reason": "Vendor-reported | 0 verified result(s) | 2025 | topic 0.33"
+  },
+  {
+   "id": "cs-2025-srbijavoz-srbijavoz-reduces-ticketing-downtime-wit",
+   "slug": "cs-2025-srbijavoz-srbijavoz-reduces-ticketing-downtime-wit",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Srbijavoz Reduces Ticketing Downtime with IBM Instana",
+   "standfirst": "Serbian national rail operator Srbijavoz partnered with Ibis Solutions to deploy IBM Instana, eliminating downtime in its ticketing system.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "RS",
+   "year": 2025,
+   "published_at": "2025-10-15",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://www.ibm.com/content/dam/worldwide-content/stock-assets/adb-stk/ul/g/29/b6/adobestock_294696369.jpeg/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+    "source": "og",
+    "credit": "Image: IBM",
+    "credit_url": "https://www.ibm.com/case-studies/srbijavoz-ibis",
+    "alt": "Srbijavoz Reduces Ticketing Downtime with IBM Instana"
+   },
+   "status": "published",
+   "organisation": "Srbijavoz",
+   "partners": [
+    "Ibis Solutions"
+   ],
+   "asset": "ticketing system",
+   "technologies": [
+    "IBM Instana"
+   ],
+   "context": "Srbijavoz operates a bespoke in‑house ticketing system serving millions of passengers, but rapid growth caused frequent outages.",
+   "challenge": "The surge from 2.6 million to over 7 million passengers led to up to five hours of downtime, threatening revenue and customer satisfaction.",
+   "approach": "Working with Ibis Solutions, Srbijavoz implemented IBM Instana across the entire ticketing stack in 30 days, enabling AI‑driven monitoring and instant issue alerts.",
+   "lessons": null,
+   "outcome_quote": "In the year since deploying IBM Instana, we haven’t had a single minute of downtime,",
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.ibm.com/case-studies/srbijavoz-ibis",
+   "publisher": "IBM",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Srbijavoz & Ibis Solutions | IBM",
+     "publisher": "IBM",
+     "url": "https://www.ibm.com/case-studies/srbijavoz-ibis",
+     "published_at": "2025-10-15",
+     "accessed_at": "2026-12-14",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.27,
+   "score_reason": "Vendor-reported | 0 verified result(s) | 2025 | topic 0.33"
   },
   {
    "id": "cs-2025-db-engineering-consu-digital-twin-pilot",
@@ -2420,6 +3660,83 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.21,
    "score_reason": "Vendor-reported | 0 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "cs-nd-konux-start-up-to-scale-up-our-path-to-maturit",
+   "slug": "cs-nd-konux-start-up-to-scale-up-our-path-to-maturit",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Start-up to Scale-up: Our Path to Maturity in the Rail Industry",
+   "standfirst": "In the landscape of the rail industry, innovative start-ups have been instrumental in driving digital transformation and shaping the future of transportation. Among these, KONUX has been transforming the way railway assets are monitored and maintained.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "DE",
+   "year": null,
+   "published_at": null,
+   "topics": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Folkestone%2C_Leas_Cliff_Funicular_railway%2C_tracks_and_lifts.jpg",
+    "source": "stock",
+    "credit": "Photo: Paul Bissegger, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=65385514",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Folkestone, Leas Cliff Funicular railway, tracks and lifts",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
+      "source": "stock",
+      "credit": "Photo: Trocaire, CC BY 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Railway_track_in_Balarampur%2C_Purulia.jpg",
+      "source": "stock",
+      "credit": "Photo: Pinakpani, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=61533096",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Railway track in Balarampur, Purulia"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "KONUX",
+   "partners": [
+    "DB Netz"
+   ],
+   "asset": "KONUX Switch IIoT device",
+   "technologies": [
+    "artificial intelligence (AI)",
+    "machine learning",
+    "Industrial Internet of Things (IIoT)",
+    "SaaS-driven predictive maintenance"
+   ],
+   "context": "KONUX was founded in 2014 by four students with a singular vision to digitalise the rail industry using AI, machine learning and IIoT, creating a SaaS-driven predictive maintenance solution.",
+   "challenge": "The rail industry needed digitalisation and predictive maintenance, but faced high barriers, strict safety regulations, and a lack of AI‑driven solutions.",
+   "approach": "KONUX developed the KONUX Switch IIoT device, conducted field trials starting in 2016, proved its robustness with an ice‑shooting test, and secured commercial scale by winning a public tender with DB Netz in 2020.",
+   "lessons": "Most start-ups in rail fail exactly at this point – they get caught up in a pilot (trial) loop and never find the path to large‑scale commercialisation.",
+   "outcome_quote": "As a result, the first real commercial proof came in the form of winning the first public tender with DB Netz (the infrastructure arm of Deutsche Bahn) in 2020 in the middle of a pandemic.",
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://konux.com/start-up-to-scale-up-our-path-to-maturity-in-the-rail-industry",
+   "publisher": "KONUX",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Start-up to Scale-up: Our Path to Maturity in the Rail Industry « KONUX",
+     "publisher": "KONUX",
+     "url": "https://konux.com/start-up-to-scale-up-our-path-to-maturity-in-the-rail-industry",
+     "published_at": null,
+     "accessed_at": "2026-12-14",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.16,
+   "score_reason": "Vendor-reported | 0 verified result(s) | year not stated | topic 0.00"
   },
   {
    "id": "pu-2026-vossloh-rail-service-digital-twins-for-supply-chain-efficienc",
@@ -3089,6 +4406,85 @@
    "score_reason": "Operator-published | 0 verified result(s) | 2023 | topic 0.33"
   },
   {
+   "id": "pu-2018-london-underground-london-underground-rolling-stock-renewal",
+   "slug": "pu-2018-london-underground-london-underground-rolling-stock-renewal",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "London Underground Rolling Stock Renewals Programme",
+   "standfirst": "TfL seeks an additional £199 million authority to fund rolling‑stock modifications and engineering‑vehicle upgrades aimed at improving safety, accessibility and reliability on the London Underground.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2018,
+   "published_at": "2018-02-21",
+   "topics": [
+    "Reliability Engineering"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Sydney_Trains_Flemington_Maintenance_Depot.jpg",
+    "source": "stock",
+    "credit": "Photo: BeauGiles, CC BY 2.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=153380132",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Sydney Trains Flemington Maintenance Depot",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Hornsby_Maintenance_Depot_for_Sydney_Trains_1.jpg",
+      "source": "stock",
+      "credit": "Photo: Collywolly, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=129414328",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Hornsby Maintenance Depot for Sydney Trains 1"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Suburban_Rail_Loop_East_-_Train_stabling_facility_under_construction.jpg",
+      "source": "stock",
+      "credit": "Photo: Neb, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=174348385",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Suburban Rail Loop East - Train stabling facility under construction"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "London Underground",
+   "partners": [],
+   "asset": [
+    "passenger rolling stock",
+    "engineering vehicles"
+   ],
+   "technologies": [
+    "mid-life refurbishment",
+    "remote track monitoring",
+    "mechanised renewal vehicles"
+   ],
+   "context": "The Rolling Stock Renewals (RSR) Programme is established to modify passenger rolling stock and engineering vehicles across the LU network to enhance safety, accessibility, reliability and reduce maintenance costs.",
+   "challenge": "A wide range of ages and technologies in the existing fleet causes variation in reliability and performance, leading to high maintenance and renewal costs.",
+   "approach": "The programme proposes mid‑life refurbishments, accessibility upgrades, a new workshop at Acton Works, life‑extension of engineering vehicles and the introduction of mechanised renewal and remote track monitoring capabilities.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "evidence": "operator",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://tfl.gov.uk/cdn/static/cms/documents/pic-20180221-item11-pt1-rolling-stock-renewals.pdf",
+   "publisher": "Transport for London",
+   "sources": [
+    {
+     "n": 1,
+     "title": "pic-20180221-item11-pt1-rolling-stock-renewals.pdf",
+     "publisher": "Transport for London",
+     "url": "https://tfl.gov.uk/cdn/static/cms/documents/pic-20180221-item11-pt1-rolling-stock-renewals.pdf",
+     "published_at": "2018-02-21",
+     "accessed_at": "2026-12-14",
+     "evidence": "operator"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.44,
+   "score_reason": "Operator-published | 0 verified result(s) | 2018 | topic 0.33"
+  },
+  {
    "id": "pu-2025-network-rails-easter-resilience-transforming-track-maintenanc",
    "slug": "pu-2025-network-rails-easter-resilience-transforming-track-maintenanc",
    "type": "news",
@@ -3221,6 +4617,142 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.41,
    "score_reason": "Industry body | 0 verified result(s) | year not stated | topic 0.67"
+  },
+  {
+   "id": "pu-2026-rail-baltica-rail-baltica-uses-gis-digital-twin-to-un",
+   "slug": "pu-2026-rail-baltica-rail-baltica-uses-gis-digital-twin-to-un",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "Rail Baltica uses GIS digital twin to unify infrastructure data",
+   "standfirst": "Esri-based platform enables real-time project visibility and faster defect detection across multi-country railway project.",
+   "industry": "railways",
+   "region": null,
+   "country": null,
+   "year": 2026,
+   "published_at": "2026-04-01",
+   "topics": [],
+   "image": {
+    "url": "https://cdn.induportals-media-publishing.org/Press%20Files/10/87/26/108726-Neris_Bridge_Supervision.jpg",
+    "source": "og",
+    "credit": "Image: Railway International",
+    "credit_url": "https://railway-international.com/application-stories/108726-rail-baltica-uses-gis-digital-twin-to-unify-infrastructure-data",
+    "alt": "Rail Baltica uses GIS digital twin to unify infrastructure data"
+   },
+   "status": "published",
+   "organisation": "Rail Baltica",
+   "partners": [
+    "Esri"
+   ],
+   "asset": null,
+   "technologies": [
+    "GIS",
+    "digital twin",
+    "Esri technology",
+    "LiDAR"
+   ],
+   "context": "Rail Baltica is a large‑scale greenfield railway initiative linking Estonia, Latvia and Lithuania, covering 870 km and involving tracks, signalling systems, utilities, communications networks and stations.",
+   "challenge": "Hundreds of contractors generated large volumes of data stored in separate systems with inconsistent collection and exchange practices, leading to duplication, limited visibility and difficulty tracking information.",
+   "approach": "Implemented a GIS‑based digital twin using Esri technology to consolidate data, define clear workflows, and integrate photos, videos, drone footage and satellite imagery for a continuously updated view of construction progress.",
+   "lessons": "This highlighted the importance of both timely data availability and ensuring that relevant stakeholders actively review the information.",
+   "outcome_quote": null,
+   "results": [],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://railway-international.com/application-stories/108726-rail-baltica-uses-gis-digital-twin-to-unify-infrastructure-data",
+   "publisher": "Railway International",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Rail Baltica uses GIS digital twin to unify infrastructure data | Railway International",
+     "publisher": "Railway International",
+     "url": "https://railway-international.com/application-stories/108726-rail-baltica-uses-gis-digital-twin-to-unify-infrastructure-data",
+     "published_at": "2026-04-01",
+     "accessed_at": "2026-12-14",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.4,
+   "score_reason": "Independent press | 0 verified result(s) | 2026 | topic 0.00"
+  },
+  {
+   "id": "pu-2025-prasarana-malaysia-b-prasarana-railway-predictive-maintenance",
+   "slug": "pu-2025-prasarana-malaysia-b-prasarana-railway-predictive-maintenance",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "Prasarana Railway: Predictive Maintenance for Metro Rail",
+   "standfirst": "Predictive Maintenance (PdM) techniques are designed to assist in determining the condition of in‑service equipment, enabling the estimation of when maintenance should be performed.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": 2025,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cross-section_of_Australian_dual-gauge_railway_track.tif",
+    "source": "stock",
+    "credit": "Photo: SCHolar44, Public domain",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107856536",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "alt": "Cross-section of Australian dual-gauge railway track",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Former_Railway_track_Vyso%C4%8Dany_%E2%80%93_T%C4%9B%C5%A1nov%2C_part_with_ties.JPG",
+      "source": "stock",
+      "credit": "Photo: Oprendek, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=9899460",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Former Railway track Vysočany – Těšnov, part with ties"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Kunming_Hekou_Railway_tracks_east_of_Kunming_North_Station_-_P1340831.JPG",
+      "source": "stock",
+      "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=58655687",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "File:Kunming Hekou Railway tracks east of Kunming North Station - P1340831.JPG"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Prasarana Malaysia Berhad",
+   "partners": [
+    "Trisystems Engineering Sdn. Bhd."
+   ],
+   "asset": null,
+   "technologies": [
+    "AVEVA PI Systems",
+    "AVeVA Mobile Operator",
+    "machine learning"
+   ],
+   "context": "Prasarana Railway seeks to improve the health and lifespan of its metro rail assets by adopting predictive maintenance technologies.",
+   "challenge": "High maintenance and repair costs, unplanned downtime, and the need to enhance train efficiency, availability, safety, and asset lifespan.",
+   "approach": "Using AVEVA’s PI Systems as a monitoring platform, machine‑learning models are developed from sensor data to assess critical components (brake, bogie, wheel‑rail interface), complemented by AVEVA Mobile Operator for digital maintenance inspections.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.aveva.com/en/perspectives/presentations/2025/prasarana-railway--predictive-maintenance-for-metro-rail",
+   "publisher": "AVEVA",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Prasarana Railway: Predictive Maintenance for Metro Rail",
+     "publisher": "AVEVA",
+     "url": "https://www.aveva.com/en/perspectives/presentations/2025/prasarana-railway--predictive-maintenance-for-metro-rail",
+     "published_at": null,
+     "accessed_at": "2026-12-14",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.37,
+   "score_reason": "Vendor-reported | 0 verified result(s) | 2025 | topic 1.00"
   },
   {
    "id": "pu-nd-europes-rail-data-centric-digital-twin-for-railway-st",
@@ -3503,6 +5035,85 @@
    "score_reason": "Vendor-reported | 1 verified result(s) | year not stated | topic 0.33"
   },
   {
+   "id": "pu-2025-konux-konux-and-rail-power-systems-partner-on",
+   "slug": "pu-2025-konux-konux-and-rail-power-systems-partner-on",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "KONUX and Rail Power Systems partner on predictive infrastructure maintenance",
+   "standfirst": "KONUX and Rail Power Systems GmbH have formed a strategic collaboration to develop a sensor‑based solution for real‑time overhead line monitoring, aiming to shift rail infrastructure management from reactive to predictive.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "DE",
+   "year": 2025,
+   "published_at": "2025-12-09",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cross-section_of_Australian_dual-gauge_railway_track.tif",
+    "source": "stock",
+    "credit": "Photo: SCHolar44, Public domain",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107856536",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "alt": "Cross-section of Australian dual-gauge railway track",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Former_Railway_track_Vyso%C4%8Dany_%E2%80%93_T%C4%9B%C5%A1nov%2C_part_with_ties.JPG",
+      "source": "stock",
+      "credit": "Photo: Oprendek, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=9899460",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Former Railway track Vysočany – Těšnov, part with ties"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Kunming_Hekou_Railway_tracks_east_of_Kunming_North_Station_-_P1340831.JPG",
+      "source": "stock",
+      "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=58655687",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "File:Kunming Hekou Railway tracks east of Kunming North Station - P1340831.JPG"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "KONUX",
+   "partners": [
+    "Rail Power Systems GmbH"
+   ],
+   "asset": null,
+   "technologies": [
+    "AI",
+    "IIoT",
+    "sensor-based monitoring",
+    "data intelligence platform"
+   ],
+   "context": "KONUX, a provider of intelligent infrastructure solutions, and RPS, a leading railway electrification company, combine AI, IIoT and rail expertise to create new monitoring capabilities.",
+   "challenge": "Rail operators need to detect overhead line anomalies earlier to improve asset availability and reduce disruptions caused by undetected issues.",
+   "approach": "The partners are jointly developing and commercializing a next‑generation sensor‑based monitoring solution that integrates into existing rail infrastructure, leveraging KONUX’s AI and data platform and RPS’s deployment expertise.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": 2025,
+   "url": "https://konux.com/konux-and-rail-power-systems-join-forces-to-drive-innovation-in-predictive-infrastructure-maintenance",
+   "publisher": "KONUX",
+   "sources": [
+    {
+     "n": 1,
+     "title": "KONUX and Rail Power Systems join forces to drive innovation in predictive infrastructure maintenance « KONUX",
+     "publisher": "KONUX",
+     "url": "https://konux.com/konux-and-rail-power-systems-join-forces-to-drive-innovation-in-predictive-infrastructure-maintenance",
+     "published_at": "2025-12-09",
+     "accessed_at": "2026-12-14",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.27,
+   "score_reason": "Vendor-reported | 0 verified result(s) | 2025 | topic 0.33"
+  },
+  {
    "id": "pu-nd-infrabel-siemens-mobility-and-infrabel-sign-11-ye",
    "slug": "pu-nd-infrabel-siemens-mobility-and-infrabel-sign-11-ye",
    "type": "news",
@@ -3516,30 +5127,11 @@
    "published_at": null,
    "topics": [],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Auburn_railway_signal_box_04.jpg",
-    "source": "stock",
-    "credit": "Photo: Collywolly, CC BY-SA 4.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=74526489",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "alt": "Auburn railway signal box 04",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Auburn_railway_signal_box_03.jpg",
-      "source": "stock",
-      "credit": "Photo: Collywolly, CC BY-SA 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=74526486",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "alt": "Auburn railway signal box 03"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Auburn_railway_signal_box_02.jpg",
-      "source": "stock",
-      "credit": "Photo: Collywolly, CC BY-SA 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=74526487",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "alt": "Auburn railway signal box 02"
-     }
-    ]
+    "url": "https://d2t7mfz1xjpi04.cloudfront.net/Pictures/1024x536/9/7/9/22979_visualsiwatreatmentoptimizer3_544822.jpg",
+    "source": "og",
+    "credit": "Image: Global Railway Review",
+    "credit_url": "https://www.globalrailwayreview.com/siemens-mobility-and-infrabel-sign-11-year-framework-agreement-to-modernise-belgiums-operational-control-system/2136644.article",
+    "alt": "Siemens Mobility and Infrabel sign 11-year OCS modernisation framework"
    },
    "status": "published",
    "organisation": "Infrabel",
@@ -3697,6 +5289,71 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.22,
    "score_reason": "Vendor-reported | 0 verified result(s) | 2025 | topic 0.00"
+  },
+  {
+   "id": "pu-nd-gysev-gysev-transforms-rail-maintenance-with-a",
+   "slug": "pu-nd-gysev-gysev-transforms-rail-maintenance-with-a",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "GYSEV transforms rail maintenance with AI",
+   "standfirst": "GYSEV partnered with NTT DATA, Dell Technologies and NVIDIA to consolidate AI infrastructure and process high‑speed sensor data on‑premises, creating digital twins for track maintenance.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "HU",
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://dam.nttdata.com/api/public/content/2560x1440_GettyImages-640182040_5dc4c0?v=37267858",
+    "source": "og",
+    "credit": "Image: NTT DATA",
+    "credit_url": "https://www.nttdata.com/en-nz/insights/case-studies/gysev-transforms-rail-maintenance-with-ai",
+    "alt": "GYSEV transforms rail maintenance with AI"
+   },
+   "status": "published",
+   "organisation": "GYSEV",
+   "partners": [
+    "NTT DATA",
+    "Dell Technologies",
+    "NVIDIA",
+    "VMware"
+   ],
+   "asset": "rail network",
+   "technologies": [
+    "video",
+    "LiDAR",
+    "AI",
+    "digital twins",
+    "cameras",
+    "3D scanners"
+   ],
+   "context": "GYSEV operates a cross‑border rail network in Hungary and Austria and needed to improve its track‑maintenance efficiency.",
+   "challenge": "Manual inspections, disconnected AI systems and high data‑transfer costs limited GYSEV’s ability to maintain its rail network efficiently.",
+   "approach": "NTT DATA designed a standardized AI infrastructure using Dell, NVIDIA and VMware hardware, processing sensor data on‑premises and creating digital twins to enable proactive maintenance.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.nttdata.com/en-nz/insights/case-studies/gysev-transforms-rail-maintenance-with-ai",
+   "publisher": "NTT DATA",
+   "sources": [
+    {
+     "n": 1,
+     "title": "GYSEV transforms rail maintenance with AI | NTT DATA",
+     "publisher": "NTT DATA",
+     "url": "https://www.nttdata.com/en-nz/insights/case-studies/gysev-transforms-rail-maintenance-with-ai",
+     "published_at": null,
+     "accessed_at": "2026-12-14",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.21,
+   "score_reason": "Vendor-reported | 0 verified result(s) | year not stated | topic 0.33"
   },
   {
    "id": "pu-nd-db-long-distance-smart-maintenance-innovation-challenge",
