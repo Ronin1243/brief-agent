@@ -1,0 +1,812 @@
+{
+ "train railway": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/The_external_training_railway_lines_at_York_ROC.jpg",
+   "source": "stock",
+   "credit": "Photo: The joy of all things, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=75580383",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "The external training railway lines at York ROC"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Jankoy_local_train_railway_station.jpg",
+   "source": "stock",
+   "credit": "Photo: Visem, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=21004221",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "Jankoy local train railway station"
+  },
+  {
+   "url": "https://cdn.stocksnap.io/img-thumbs/960w/0FFHY0DL0E.jpg",
+   "source": "stock",
+   "credit": "Photo: charlotte Ljones, Public domain",
+   "credit_url": "https://stocksnap.io/photo/train-railway-0FFHY0DL0E",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Train Railway"
+  },
+  {
+   "url": "https://cdn.stocksnap.io/img-thumbs/960w/18QM34ULI7.jpg",
+   "source": "stock",
+   "credit": "Photo: Tuur Tisseghem, Public domain",
+   "credit_url": "https://stocksnap.io/photo/train-railway-18QM34ULI7",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Train Railway"
+  },
+  {
+   "url": "https://cdn.stocksnap.io/img-thumbs/960w/X8CLTH2D35.jpg",
+   "source": "stock",
+   "credit": "Photo: Revac Film's&Photography, Public domain",
+   "credit_url": "https://stocksnap.io/photo/train-railway-X8CLTH2D35",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Train Railway"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg4NzU3MzAtaW1hZ2Uta3d2eGQwN20uanBn.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/5920451/photo-image-background-public-domain-free",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Free train railway image"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA1L2ZsNTIxNTc0MzU4NzQtaW1hZ2UuanBn.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/11189618/vintage-steam-train-railway-transportation",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Vintage steam train railway transportation"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxNjk1NS1pbWFnZS1rd3Z3dW9rOS5qcGc.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/5917206/free-train-railway-public-domain-cc0-photo",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Free train & railway"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQyNzk1MS1pbWFnZS1rd3Z4d3dlay5qcGc.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/5923814/free-train-railway-public-domain-cc0-photo",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Free train & railway"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTYzNjIzNy1pbWFnZS1rd3Z2azRvMC5qcGc.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/5909012/free-train-railway-public-domain-cc0-photo",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Free train & railway"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTY0MjQ1MS1pbWFnZS1rd3Z2aW5jZi5qcGc.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/5908927/free-train-railway-public-domain-cc0-photo",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Free train & railway"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxNDQ5NjQ1LWltYWdlLWt3dnh5Zms5LmpwZw.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/5923874/free-train-railway-public-domain-cc0-photo",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Free train & railway"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMyMzUyNy1pbWFnZS1rd3lzNjduai5qcGc.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/5968428/train-railway-city",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Train Railway City"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQ1OTIxMS1pbWFnZS1rd3Z4eHUyYy5qcGc.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/5923884/free-train-railway-public-domain-cc0-photo",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Free train & railway"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NDUxMDc4LWltYWdlLWt3dnZoNno4LmpwZw.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/5908673/free-train-railway-public-domain-cc0-photo",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Free train & railway"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTY0MjE5Ny1pbWFnZS1rd3Z2aGpibS5qcGc.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/5908633/free-train-railway-public-domain-cc0-photo",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Free train & railway"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2lzMTMxMTktaW1hZ2Uta3d2d3NnZ3YuanBn.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/5916874/free-train-railway-public-domain-cc0-photo",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Free train & railway"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTIxNTUwMTQwOTQtaW1hZ2UuanBn.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/11189273/train-railway-transportation-travelling",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Train railway transportation travelling"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTEzODUwOTQ0NjMtaW1hZ2UuanBn.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/11189590/steam-engine-train-railway-transportation",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Steam engine train, railway transportation"
+  },
+  {
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA2OTE5LXdpa2ltZWRpYS1pbWFnZS1rb3dqejd6My5qcGc.jpg",
+   "source": "stock",
+   "credit": "Photo: unknown, Public domain",
+   "credit_url": "https://www.rawpixel.com/image/3290784/free-photo-image-bus-cable-car-carriage",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "View front train railway tracks"
+  }
+ ],
+ "train depot maintenance": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Sydney_Trains_Flemington_Maintenance_Depot.jpg",
+   "source": "stock",
+   "credit": "Photo: BeauGiles, CC BY 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=153380132",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "alt": "Sydney Trains Flemington Maintenance Depot"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Hornsby_Maintenance_Depot_for_Sydney_Trains_1.jpg",
+   "source": "stock",
+   "credit": "Photo: Collywolly, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=129414328",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Hornsby Maintenance Depot for Sydney Trains 1"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Suburban_Rail_Loop_East_-_Train_stabling_facility_under_construction.jpg",
+   "source": "stock",
+   "credit": "Photo: Neb, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=174348385",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Suburban Rail Loop East - Train stabling facility under construction"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/CauldwellTrainMaintenanceDepot.JPG",
+   "source": "stock",
+   "credit": "Photo: Simon Speed, Public domain",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=14721903",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "alt": "CauldwellTrainMaintenanceDepot"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Birkenhead_North_TMD.JPG",
+   "source": "stock",
+   "credit": "Photo: Rept0n1x, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=25054326",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "Birkenhead North TMD"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/P9260948-Enhanced-NR.jpg",
+   "source": "stock",
+   "credit": "Photo: Et147e, CC BY 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=153497988",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "alt": "P9260948-Enhanced-NR"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Tracked_Hovercraft_service_vehicles.jpg",
+   "source": "stock",
+   "credit": "Photo: Gordon Edgar from Ripon, North Yorkshire, England, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=116663778",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "Tracked Hovercraft service vehicles"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Mindanao_Avenue_Extension_Valenzuela_Quezon_City_Section_07.jpg",
+   "source": "stock",
+   "credit": "Photo: SwarmCheng, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=127358127",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Mindanao Avenue Extension Valenzuela Quezon City Section 07"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/TRAIN_AND_TRAM_%28BROOMBRIDGE_TRAM_TERMINUS_AND_THE_BROOMBRIDGE_RAILWAY_STATION%29-147764.jpg",
+   "source": "stock",
+   "credit": "Photo: William Murphy, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=117037624",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "TRAIN AND TRAM (BROOMBRIDGE TRAM TERMINUS AND THE BROOMBRIDGE RAILWAY STATION)-147764"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Entrance_C_to_Ilford_train_maintenance_depot%2C_Seven_Kings_-_geograph.org.uk_-_7728357.jpg",
+   "source": "stock",
+   "credit": "Photo: David Hillas, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=166061745",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "Entrance C to Ilford train maintenance depot, Seven Kings - geograph.org.uk - 7728357"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/View_of_railway_tracks_and_overhead_cables%2C_Ilford_train_maintenance_depot_-_geograph.org.uk_-_7727604.jpg",
+   "source": "stock",
+   "credit": "Photo: David Hillas, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=166053898",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "View of railway tracks and overhead cables, Ilford train maintenance depot - geograph.org.uk - 7727604"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Craigentinny_Train_Maintenance_Depot_-_geograph.org.uk_-_8210388.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "stock",
+   "credit": "Photo: Richard Webb, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=181589510",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "Craigentinny Train Maintenance Depot - geograph.org.uk - 8210388"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Newton_Heath_Train_Maintenance_Depot_%28geograph_1798147%29.jpg",
+   "source": "stock",
+   "credit": "Photo: David Dixon, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=50909243",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "Newton Heath Train Maintenance Depot (geograph 1798147)"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Newton_Heath_Train_Maintenance_Depot_%28geograph_1798154%29.jpg",
+   "source": "stock",
+   "credit": "Photo: David Dixon, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=50909239",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "Newton Heath Train Maintenance Depot (geograph 1798154)"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Craigentinny_Train_Maintenance_Depot_-_geograph.org.uk_-_7812599.jpg",
+   "source": "stock",
+   "credit": "Photo: Richard Webb, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=168284796",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "Craigentinny Train Maintenance Depot - geograph.org.uk - 7812599"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ilford_train_maintenance_depot%2C_Seven_Kings_-_geograph.org.uk_-_7727601.jpg",
+   "source": "stock",
+   "credit": "Photo: David Hillas, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=166053870",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "Ilford train maintenance depot, Seven Kings - geograph.org.uk - 7727601"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Jakarta_MRT_trains_in_maintenance_track_at_Lebak_Bulus_Depot.jpg",
+   "source": "stock",
+   "credit": "Photo: VulcanSphere, CC BY 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=77505570",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "alt": "Jakarta MRT trains in maintenance track at Lebak Bulus Depot"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Craigentinny_Train_Maintenance_Depot_-_geograph.org.uk_-_8210376.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "stock",
+   "credit": "Photo: Richard Webb, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=181589372",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "Craigentinny Train Maintenance Depot - geograph.org.uk - 8210376"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Two_trains_inside_Ilford_train_maintenance_depot_%281%29_-_geograph.org.uk_-_7727632.jpg",
+   "source": "stock",
+   "credit": "Photo: David Hillas, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=166054172",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "Two trains inside Ilford train maintenance depot (1) - geograph.org.uk - 7727632"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Two_trains_inside_Ilford_train_maintenance_depot_%282%29_-_geograph.org.uk_-_7727688.jpg",
+   "source": "stock",
+   "credit": "Photo: David Hillas, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=166054718",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "Two trains inside Ilford train maintenance depot (2) - geograph.org.uk - 7727688"
+  }
+ ],
+ "railway signal": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Railway_signal_at_Utrecht_Centraal.jpg",
+   "source": "stock",
+   "credit": "Photo: G. Wirken, CC BY-SA 2.5",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=1887481",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "alt": "Railway signal at Utrecht Centraal"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Railway_signals_in_Germany_%285%29.jpg",
+   "source": "stock",
+   "credit": "Photo: Hp.Baumeler, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107950231",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Railway signals in Germany (5)"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/China_Railway_Signal_and_Communication_Group_Building_%2820220428104402%29.jpg",
+   "source": "stock",
+   "credit": "Photo: N509FZ, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=143548688",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "China Railway Signal and Communication Group Building (20220428104402)"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ettelbruck_railway_signal_SFA_2026-04-22_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "stock",
+   "credit": "Photo: Entbert, CC BY 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=191283439",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "alt": "Ettelbruck railway signal SFA 2026-04-22 01"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Auburn_railway_signal_box_01.jpg",
+   "source": "stock",
+   "credit": "Photo: Collywolly, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=74526488",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Auburn railway signal box 01"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Auburn_railway_signal_box_04.jpg",
+   "source": "stock",
+   "credit": "Photo: Collywolly, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=74526489",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Auburn railway signal box 04"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Auburn_railway_signal_box_03.jpg",
+   "source": "stock",
+   "credit": "Photo: Collywolly, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=74526486",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Auburn railway signal box 03"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Auburn_railway_signal_box_02.jpg",
+   "source": "stock",
+   "credit": "Photo: Collywolly, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=74526487",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Auburn railway signal box 02"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Boness_%26_Kinneil_Railway_Signal_Box_%287748613012%29.jpg",
+   "source": "stock",
+   "credit": "Photo: nottsexminer, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=22380542",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "Boness & Kinneil Railway Signal Box (7748613012)"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Inoi_distant_railway_signals_%28south%29.jpg",
+   "source": "stock",
+   "credit": "Photo: © 2010 K. Krallis SV1XV, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=9009566",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "Inoi distant railway signals (south)"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/New_railway_signal_box_in_Tornio_20240921_001.jpg",
+   "source": "stock",
+   "credit": "Photo: Mikko J. Putkonen (Methem), CC BY 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=153387278",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "alt": "New railway signal box in Tornio 20240921 001"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Railway_station%2C_railway_signals_and_water_tower%2C_2019_Kunszentmikl%C3%B3s.jpg",
+   "source": "stock",
+   "credit": "Photo: Globetrotter19, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=83194010",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "Railway station, railway signals and water tower, 2019 Kunszentmiklós"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Train_station%2C_exit_railway_signals%2C_2019_Csorna.jpg",
+   "source": "stock",
+   "credit": "Photo: Globetrotter19, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=82061684",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "Train station, exit railway signals, 2019 Csorna"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ettelbruck_railway_signal_SFID_2026-04-22_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "stock",
+   "credit": "Photo: Entbert, CC BY 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=190908554",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "alt": "Ettelbruck railway signal SFID 2026-04-22 02"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/2025-12-05%2C_Dwarf_railway_signal%2C_Vratimov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "stock",
+   "credit": "Photo: Patrycja Rosa (ptrcnull), CC BY 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=182950392",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "alt": "2025-12-05, Dwarf railway signal, Vratimov"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/John_Saxby_1821-1913_pioneer_of_railway_signalling_was_born_and_lived_in_Brighton.JPG",
+   "source": "stock",
+   "credit": "Photo: Spudgun67, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=36626602",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "John Saxby 1821-1913 pioneer of railway signalling was born and lived in Brighton"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ettelbruck_railway_signal_SFID_2026-04-22_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "stock",
+   "credit": "Photo: Entbert, CC BY 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=190908557",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "alt": "Ettelbruck railway signal SFID 2026-04-22 01"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Bettembourg_railway_signal_SFVb_2026-04-18.jpg",
+   "source": "stock",
+   "credit": "Photo: Entbert, CC BY 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=191496647",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "alt": "Bettembourg railway signal SFVb 2026-04-18"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Dudelange_railway_signal_SFAv_2026-04-18.jpg",
+   "source": "stock",
+   "credit": "Photo: Entbert, CC BY 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=191500533",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "alt": "Dudelange railway signal SFAv 2026-04-18"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Lottstetten_railway_signal_FDV_271_2026-03-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "stock",
+   "credit": "Photo: Entbert, CC BY 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=187415150",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "alt": "Lottstetten railway signal FDV 271 2026-03-15"
+  }
+ ],
+ "railway track": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Wadi_Rum_railway_track%2C_Hejaz_railway%2C_Jordan.jpg",
+   "source": "stock",
+   "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=83485729",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "alt": "Wadi Rum railway track, Hejaz railway, Jordan"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Close-up_of_railway_track.jpg",
+   "source": "stock",
+   "credit": "Photo: Jules Grandgagnage, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=46585669",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "Close-up of railway track"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Pilatus_railway_track.jpg",
+   "source": "stock",
+   "credit": "Photo: Audrius Meskauskas, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=7340467",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "Pilatus railway track"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/3_women_walk_along_old_railway_tracks_carrying_spear_grass_to_the_market_in_Pakwach%2C_Northern_Uganda.jpg",
+   "source": "stock",
+   "credit": "Photo: Jim Joel, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=89164973",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "3 women walk along old railway tracks carrying spear grass to the market in Pakwach, Northern Uganda"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Excavators_clearing_railway_tracks_two_days_after_the_rail_accident_near_Bahanaga_Bazar_Railway_station.jpg",
+   "source": "stock",
+   "credit": "Photo: BMphoto, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=132771238",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Excavators clearing railway tracks two days after the rail accident near Bahanaga Bazar Railway station"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Schenker_truck_at_end_of_railway_track_0531.JPG",
+   "source": "stock",
+   "credit": "Photo: User:L.Willms, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=2814035",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "Schenker truck at end of railway track 0531"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cross-section_of_Australian_dual-gauge_railway_track.tif",
+   "source": "stock",
+   "credit": "Photo: SCHolar44, Public domain",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107856536",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+   "alt": "Cross-section of Australian dual-gauge railway track"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Former_Railway_track_Vyso%C4%8Dany_%E2%80%93_T%C4%9B%C5%A1nov%2C_part_with_ties.JPG",
+   "source": "stock",
+   "credit": "Photo: Oprendek, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=9899460",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Former Railway track Vysočany – Těšnov, part with ties"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Kunming_Hekou_Railway_tracks_east_of_Kunming_North_Station_-_P1340831.JPG",
+   "source": "stock",
+   "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=58655687",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "File:Kunming Hekou Railway tracks east of Kunming North Station - P1340831.JPG"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/01708jfSanta_Mesa_PNR_Station_Pandacan_Railway_tracks_Bridges_Manilafvf_10.jpg",
+   "source": "stock",
+   "credit": "Photo: Judgefloro, Public domain",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=58346869",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+   "alt": "01708jfSanta Mesa PNR Station Pandacan Railway tracks Bridges Manilafvf 10"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Usambara_Railway_tracks.jpg",
+   "source": "stock",
+   "credit": "Photo: Jarod Burns, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=42368077",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "Usambara Railway tracks"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Folkestone%2C_Leas_Cliff_Funicular_railway%2C_tracks_and_lifts.jpg",
+   "source": "stock",
+   "credit": "Photo: Paul Bissegger, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=65385514",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Folkestone, Leas Cliff Funicular railway, tracks and lifts"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
+   "source": "stock",
+   "credit": "Photo: Trocaire, CC BY 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Railway_track_in_Balarampur%2C_Purulia.jpg",
+   "source": "stock",
+   "credit": "Photo: Pinakpani, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=61533096",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Railway track in Balarampur, Purulia"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Australian_National_Railways_track_with_concrete_sleepers.jpg",
+   "source": "stock",
+   "credit": "Photo: Australian National Railways Commission employee, CC BY 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=157551071",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "alt": "Australian National Railways track with concrete sleepers"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Railway_tracks.jpg",
+   "source": "stock",
+   "credit": "Photo: Pöllö, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=3020185",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "Railway tracks"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Overview_of_railway_track_near_T%C5%99ebelovice_train_stop_near_T%C5%99ebelovice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+   "source": "stock",
+   "credit": "Photo: Jiří Sedláček, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=131337409",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Overview of railway track near Třebelovice train stop near Třebelovice, Třebíč District"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Probark_-_Railway_tracks_01.jpg",
+   "source": "stock",
+   "credit": "Photo: Yarl, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=27267853",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "Probark - Railway tracks 01"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jianshui_-_MengBao_Railway_tracks_-_P1370467.JPG",
+   "source": "stock",
+   "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57465323",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "Jianshui - MengBao Railway tracks - P1370467"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Victoria_Esplanade_playground_and_railway_track.jpg",
+   "source": "stock",
+   "credit": "Photo: Jonathan Harker, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=85393007",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Victoria Esplanade playground and railway track"
+  }
+ ],
+ "electric train overhead line": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Train_at_Vatican_City_Railway_Gate.jpg",
+   "source": "stock",
+   "credit": "Photo: Johannes Müller, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=40957642",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "File:Train at Vatican City Railway Gate.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Hutt_Park_railway_station_Gracefield_02.JPG",
+   "source": "stock",
+   "credit": "Photo: Matthew25187 at en.wikipedia, CC BY 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=17929937",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "alt": "Hutt Park railway station Gracefield 02"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Karasuyama_station.JPG",
+   "source": "stock",
+   "credit": "Photo: Toshinori baba, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=31641174",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "Karasuyama station"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/14.02.97_Knin_2_062.051_%2814993302225%29.jpg",
+   "source": "stock",
+   "credit": "Photo: Phil Richards from London, UK, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=35127920",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "14.02.97 Knin 2 062.051 (14993302225)"
+  },
+  {
+   "url": "https://pd.w.org/2024/10/75567139157af2706.49368562-2048x1542.jpg",
+   "source": "stock",
+   "credit": "Photo: Kang Aditya, Public domain",
+   "credit_url": "https://wordpress.org/photos/photo/7556713915/",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "A level railroad crossing with multiple parallel train tracks running beneath a network of overhead electrical lines. To the left, a no-entry sign is visible. The surroundings feature greenery and a few structures. The location is marked as Emplasemen Stasiun Lempuyangan Jogjakarta."
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Metra_Electric_Line%2C_Chicago%2C_Illinois_%289179520017%29.jpg",
+   "source": "stock",
+   "credit": "Photo: Ken Lund from Reno, Nevada, USA, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=56731205",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "File:Metra Electric Line, Chicago, Illinois (9179520017).jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Rail_track_and_overhead_line_in_FCGR_02.jpg",
+   "source": "stock",
+   "credit": "Photo: Metrónomo, CC BY-SA 2.5",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=31754756",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/ar/deed.en/",
+   "alt": "Rail track and overhead line in FCGR 02"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Metra_Electric_Line%2C_Chicago%2C_Illinois_%289181743434%29.jpg",
+   "source": "stock",
+   "credit": "Photo: Ken Lund from Reno, Nevada, USA, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=56731223",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "File:Metra Electric Line, Chicago, Illinois (9181743434).jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Rail_track_and_overhead_line_in_FCGR.JPG",
+   "source": "stock",
+   "credit": "Photo: Metrónomo, CC BY-SA 2.5",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=31658933",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/ar/deed.en",
+   "alt": "File:Rail track and overhead line in FCGR.JPG"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Rail_track_and_overhead_line_in_FCGR_01.jpg",
+   "source": "stock",
+   "credit": "Photo: Metrónomo, CC BY-SA 2.5",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=31754730",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/ar/deed.en/",
+   "alt": "Rail track and overhead line in FCGR 01"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Highbury_%26_Islington_electric_crossing.jpg",
+   "source": "stock",
+   "credit": "Photo: Smiley.toerist, CC BY-SA 3.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=14959878",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "File:Highbury & Islington electric crossing.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/BREL_Class_90_No_90046_%288184416935%29.jpg",
+   "source": "stock",
+   "credit": "Photo: Peter Broster, CC BY 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=31875591",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "alt": "File:BREL Class 90 No 90046 (8184416935).jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Train_racleur_hivernal_de_Maurienne_%C3%A0_Montm%C3%A9lian_%28janvier_2021%29.JPG",
+   "source": "stock",
+   "credit": "Photo: Florian Pépellin, CC BY-SA 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=99590528",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "Train racleur hivernal de Maurienne à Montmélian (janvier 2021)"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Uetlibergbahn_Zurich_Switzerland.jpg",
+   "source": "stock",
+   "credit": "Photo: hrs51, CC BY 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=175931493",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "alt": "Uetlibergbahn Zurich Switzerland"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Recently-erected_support_structures_over_Newport_railway_station_%28geograph_5890288%29.jpg",
+   "source": "stock",
+   "credit": "Photo: Jaggery, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=75912287",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "Recently-erected support structures over Newport railway station (geograph 5890288)"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/British_Rail_Class_90_No._90030_%22Crewe_Locomotive_Works%22_at_Heamies_Farm_-_July_2001.jpg",
+   "source": "stock",
+   "credit": "Photo: Steve Jones, CC BY 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=147876273",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "alt": "British Rail Class 90 No. 90030 'Crewe Locomotive Works' at Heamies Farm - July 2001"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/387123_DMOS_B_cab_in_424123_-_19086738102.jpg",
+   "source": "stock",
+   "credit": "Photo: train_photos, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=106722416",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "387123 DMOS B cab in 424123 - 19086738102"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/12.01.93_Buckow_%28Markische_Schweiz%29_479.602.jpg",
+   "source": "stock",
+   "credit": "Photo: Phil Richards, CC BY-SA 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=24985259",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "File:12.01.93 Buckow (Markische Schweiz) 479.602.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/British_Rail_Class_90_No._90005_%22Financial_Times%22_at_Nuneaton_railway_station_-_September_2002_-_01.jpg",
+   "source": "stock",
+   "credit": "Photo: Steve Jones, CC BY 2.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=148904370",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "alt": "British Rail Class 90 No. 90005 'Financial Times' at Nuneaton railway station - September 2002 - 01"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Rear_railyard_of_Z%C3%BCrich_Hauptbahnhof.jpg",
+   "source": "stock",
+   "credit": "Photo: David Kernan, CC BY 4.0",
+   "credit_url": "https://commons.wikimedia.org/w/index.php?curid=142993304",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "alt": "Rear railyard of Zürich Hauptbahnhof"
+  }
+ ]
+}
