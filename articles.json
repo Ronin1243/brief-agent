@@ -1,0 +1,71 @@
+{
+ "built_at": "2026-12-14T15:57:12+00:00",
+ "items": [
+  {
+   "id": "prorail-accelerates-sleeper-crack-inspection-with-ai-202612141556",
+   "slug": "prorail-accelerates-sleeper-crack-inspection-with-ai-202612141556",
+   "type": "ai_article",
+   "format": "digest",
+   "title": "ProRail Accelerates Sleeper Crack Inspection with AI",
+   "standfirst": "ProRail deployed a computer‑vision model on Azure to detect cracks in NS90 concrete sleepers [1]. The solution enabled a full national inspection in just 11 days [1].",
+   "body": "## The situation\nProRail records track condition every six months using inspection‑train imagery that generates hundreds of millions of photos [1]. Historically those photos were inspected manually, a process that could not keep pace with the growing image volume [1]. Specialists were unable to review the expanding dataset within normal working hours, and daytime track downtime for inspections had to be avoided [1]. The inspection‑train imagery delivers a comprehensive visual record of the railway network's condition [1]. Because daytime track shutdowns were not permissible, inspections had to be performed without disrupting regular service [1].\n\n## What they did\nProRail partnered with Valcon, KPMG and EURAILSCOUT to develop asset‑detection and crack‑detection models on Azure [1]. The models were integrated with a database and a mapping interface to visualise inspection results [1]. The complete solution was delivered through an MLOps pipeline that automated model deployment and data handling [1]. The computer‑vision system automatically identified potential cracks, reducing the need for manual image review [1]. Azure supplied the compute capacity needed for training and running the detection models [1]. The MLOps pipeline facilitated continuous integration and delivery, keeping the models up‑to‑date [1].\n\n## The result\nThe AI‑driven workflow inspected all NS90 sleepers across the Netherlands for cracks in 11 days [1]. More than 95 % of the detected cracks were confirmed as real cracks, indicating a high precision rate [1]. In November 2024 ProRail completed its first full‑nation crack inspection of NS90 sleepers within the 11‑day timeframe [1]. The rapid inspection eliminated the requirement for daytime track shutdowns, aligning with the operational constraint of avoiding downtime [1]. The high precision of the detection model ensured that maintenance actions could be targeted effectively, supporting proactive asset management [1]. The measured inspection time of 11 days validates the efficiency of the AI‑driven workflow [1]. A precision rate exceeding 95 % confirms the reliability of the crack‑detection model [1].",
+   "industry": "railways",
+   "region": "europe",
+   "country": "NL",
+   "year": 2026,
+   "published_at": null,
+   "topics": [],
+   "status": "in_review",
+   "evidence": null,
+   "publisher": "IMA Editorial",
+   "sources": [
+    {
+     "n": 1,
+     "title": "ProRail inspects all NS90 sleepers for cracks in 11 days",
+     "publisher": "Case-Studies.ai",
+     "url": "https://case-studies.ai/case-studies/operational-technology/OT-028-sleeper-crack-detection-prorail",
+     "published_at": "2026-11-21",
+     "accessed_at": "2026-12-13",
+     "evidence": "press",
+     "slug": "cs-2026-prorail-prorail-inspects-all-ns90-sleepers-for-c"
+    }
+   ],
+   "checks": {
+    "invalid_refs": [],
+    "unknown_numbers": [],
+    "uncited_paragraphs": 0,
+    "citations": 18,
+    "ok": true
+   },
+   "model": "groq:openai/gpt-oss-120b",
+   "created_at": "2026-12-14T15:56:01+00:00",
+   "image_query": "railway sleepers inspection",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Victoria_Esplanade_playground_and_railway_track.jpg",
+    "source": "stock",
+    "credit": "Photo: Jonathan Harker, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=85393007",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Victoria Esplanade playground and railway track",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Wadi_Rum_railway_track%2C_Hejaz_railway%2C_Jordan.jpg",
+      "source": "stock",
+      "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=83485729",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Wadi Rum railway track, Hejaz railway, Jordan"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Close-up_of_railway_track.jpg",
+      "source": "stock",
+      "credit": "Photo: Jules Grandgagnage, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=46585669",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Close-up of railway track"
+     }
+    ]
+   }
+  }
+ ]
+}
