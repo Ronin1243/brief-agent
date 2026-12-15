@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T12:45:15+00:00",
+ "built_at": "2026-12-15T12:46:09+00:00",
  "items": [
   {
    "id": "prorail-accelerates-sleeper-crack-inspection-with-ai-202612141556",
@@ -167,11 +167,11 @@
    "region": "europe",
    "country": "GB",
    "year": 2026,
-   "published_at": null,
+   "published_at": "2026-12-15",
    "topics": [
     "Maintenance Management"
    ],
-   "status": "in_review",
+   "status": "published",
    "evidence": null,
    "publisher": "IMA Editorial",
    "sources": [
@@ -197,13 +197,39 @@
    "created_at": "2026-12-15T12:44:18+00:00",
    "image_query": "railway track inspection",
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Overview_of_railway_track_near_T%C5%99ebelovice_train_stop_near_T%C5%99ebelovice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jianshui_-_MengBao_Railway_tracks_-_P1370467.JPG",
     "source": "stock",
-    "credit": "Photo: Jiří Sedláček, CC BY-SA 4.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=131337409",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "alt": "Overview of railway track near Třebelovice train stop near Třebelovice, Třebíč District",
+    "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57465323",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Jianshui - MengBao Railway tracks - P1370467",
     "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Overview_of_railway_track_near_T%C5%99ebelovice_train_stop_near_T%C5%99ebelovice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+      "source": "stock",
+      "credit": "Photo: Jiří Sedláček, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=131337409",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Overview of railway track near Třebelovice train stop near Třebelovice, Třebíč District",
+      "alternatives": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Probark_-_Railway_tracks_01.jpg",
+        "source": "stock",
+        "credit": "Photo: Yarl, CC BY-SA 3.0",
+        "credit_url": "https://commons.wikimedia.org/w/index.php?curid=27267853",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "alt": "Probark - Railway tracks 01"
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jianshui_-_MengBao_Railway_tracks_-_P1370467.JPG",
+        "source": "stock",
+        "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+        "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57465323",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "alt": "Jianshui - MengBao Railway tracks - P1370467"
+       }
+      ]
+     },
      {
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Probark_-_Railway_tracks_01.jpg",
       "source": "stock",
@@ -211,17 +237,10 @@
       "credit_url": "https://commons.wikimedia.org/w/index.php?curid=27267853",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "alt": "Probark - Railway tracks 01"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jianshui_-_MengBao_Railway_tracks_-_P1370467.JPG",
-      "source": "stock",
-      "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57465323",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "alt": "Jianshui - MengBao Railway tracks - P1370467"
      }
     ]
-   }
+   },
+   "approved_by": "MOHIDD"
   }
  ]
 }
