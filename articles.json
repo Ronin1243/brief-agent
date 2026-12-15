@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T13:00:04+00:00",
+ "built_at": "2026-12-15T13:27:34+00:00",
  "items": [
   {
    "id": "prorail-accelerates-sleeper-crack-inspection-with-ai-202612141556",
@@ -254,9 +254,9 @@
    "region": "europe",
    "country": "GB",
    "year": 2026,
-   "published_at": null,
+   "published_at": "2026-12-15",
    "topics": [],
-   "status": "in_review",
+   "status": "published",
    "evidence": null,
    "publisher": "IMA Editorial",
    "sources": [
@@ -306,7 +306,8 @@
       "alt": "Excavators clearing railway tracks two days after the rail accident near Bahanaga Bazar Railway station"
      }
     ]
-   }
+   },
+   "approved_by": "ZAIN"
   }
  ]
 }
