@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T17:06:28+00:00",
+ "built_at": "2026-12-15T11:56:58+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -523,6 +523,93 @@
    "score_reason": "Independent press | 4 verified result(s) | 2026 | topic 0.33"
   },
   {
+   "id": "cs-2026-pka-ai-sensors-and-digital-twins-catch-hidde",
+   "slug": "cs-2026-pka-ai-sensors-and-digital-twins-catch-hidde",
+   "type": "case_study",
+   "subtype": null,
+   "title": "AI sensors and digital twins catch hidden rail faults",
+   "standfirst": "Public transport operators in three European cities used AI‑driven sensors and digital‑twin simulations to detect hidden infrastructure faults and optimise electrification planning.",
+   "industry": "railways",
+   "region": null,
+   "country": null,
+   "year": 2026,
+   "published_at": "2026-11-06",
+   "topics": [],
+   "image": {
+    "url": "https://bioengineer.org/wp-content/uploads/2026/11/stackrss-featured-1130.jpg",
+    "source": "og",
+    "credit": "Image: bioengineer.org",
+    "credit_url": "https://bioengineer.org/ai-sensors-and-digital-twins-catch-hidden-rail-faults-and-cut-fleet-costs-in-three-european-transit-pilots",
+    "alt": "AI sensors and digital twins catch hidden rail faults"
+   },
+   "status": "published",
+   "organisation": "PKA",
+   "partners": [
+    "University of Gdańsk",
+    "KRUCH Railway Innovations",
+    "Interreg CE4CE project"
+   ],
+   "asset": null,
+   "technologies": [
+    "AI sensors",
+    "digital twins",
+    "onboard sensors",
+    "edge computing",
+    "MATLAB",
+    "Simulink"
+   ],
+   "context": "The pilots were carried out in Leipzig (Germany), Bergamo (Italy) and Gdynia (Poland) with tram and bus fleets equipped with high‑frequency monitoring equipment.",
+   "challenge": "Routine inspections missed critical faults in overhead contact lines and tracks, and planners lacked data to guide electrification investments before building infrastructure.",
+   "approach": "Vehicle‑based sensor suites streamed high‑resolution data to digital‑twin models, enabling real‑time condition monitoring, automated alerts and scenario‑based planning of electrification options.",
+   "lessons": null,
+   "outcome_quote": "Continuous monitoring identified eight critical overhead contact line hard points, and after automated digital alerts, technical teams conducted targeted field inspections that allowed two section insulators to be re-adjusted on-site before mechanical stress caused irreversible damage.",
+   "results": [
+    {
+     "value": "eight",
+     "label": "critical overhead contact line hard points identified in Leipzig",
+     "quote": "Continuous monitoring identified eight critical overhead contact line hard points, and after automated digital alerts, technical teams conducted targeted field inspections that allowed two section insulators to be re-adjusted on-site before mechanical stress caused irreversible damage.",
+     "source_n": 1
+    },
+    {
+     "value": "three",
+     "label": "previously undetected broken rails found in Leipzig",
+     "quote": "vehicle-mounted track monitoring detected eight critical fault areas, including three broken rails that had previously gone undetected, enabling immediate emergency repairs before catastrophic structural failure.",
+     "source_n": 1
+    },
+    {
+     "value": "more than 110",
+     "label": "electrification scenarios simulated for Gdynia corridor",
+     "quote": "More than 110 electrification scenarios were simulated, varying traffic conditions, service frequencies, charging strategies and infrastructure configurations, with validation data drawn from onboard monitoring systems on electric buses operating on line 190.",
+     "source_n": 1
+    },
+    {
+     "value": "9.43 millimetres",
+     "label": "recorded contact wire thickness",
+     "quote": "The system also enabled precise monitoring of material degradation: contact wire thickness was recorded at 9.43 millimetres, verifying that the asset remained safely above the critical 9.2-millimetre replacement threshold and thereby avoiding premature, resource-intensive replacement.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://bioengineer.org/ai-sensors-and-digital-twins-catch-hidden-rail-faults-and-cut-fleet-costs-in-three-european-transit-pilots",
+   "publisher": "bioengineer.org",
+   "sources": [
+    {
+     "n": 1,
+     "title": "AI sensors and digital twins catch hidden rail faults and cut fleet costs",
+     "publisher": "bioengineer.org",
+     "url": "https://bioengineer.org/ai-sensors-and-digital-twins-catch-hidden-rail-faults-and-cut-fleet-costs-in-three-european-transit-pilots",
+     "published_at": "2026-11-06",
+     "accessed_at": "2026-12-15",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.7,
+   "score_reason": "Independent press | 4 verified result(s) | 2026 | topic 0.33"
+  },
+  {
    "id": "cs-2026-union-pacific-ai-powered-machine-vision-advances-track",
    "slug": "cs-2026-union-pacific-ai-powered-machine-vision-advances-track",
    "type": "case_study",
@@ -850,30 +937,11 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Excavators_clearing_railway_tracks_two_days_after_the_rail_accident_near_Bahanaga_Bazar_Railway_station.jpg",
-    "source": "stock",
-    "credit": "Photo: BMphoto, CC BY-SA 4.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=132771238",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "alt": "Excavators clearing railway tracks two days after the rail accident near Bahanaga Bazar Railway station",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Schenker_truck_at_end_of_railway_track_0531.JPG",
-      "source": "stock",
-      "credit": "Photo: User:L.Willms, CC BY-SA 3.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=2814035",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "alt": "Schenker truck at end of railway track 0531"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cross-section_of_Australian_dual-gauge_railway_track.tif",
-      "source": "stock",
-      "credit": "Photo: SCHolar44, Public domain",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107856536",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
-      "alt": "Cross-section of Australian dual-gauge railway track"
-     }
-    ]
+    "url": "https://www.railwaygazette.com/wp-content/uploads/2026/12/PR-26-081-1a-scaled.jpg",
+    "source": "og",
+    "credit": "Image: Railway Gazette International",
+    "credit_url": "https://www.railwaygazette.com/china/2026/12/07/hong-kongs-mtr-corp-deploys-on-track-plant-to-maximise-golden-two-hours-maintenance-window",
+    "alt": "MTR Corp deploys on‑track plant to maximise ‘golden two hours’"
    },
    "status": "published",
    "organisation": "MTR Corp",
@@ -918,6 +986,76 @@
      "url": "https://www.railwaygazette.com/china/2026/12/07/hong-kongs-mtr-corp-deploys-on-track-plant-to-maximise-golden-two-hours-maintenance-window",
      "published_at": "2026-12-07",
      "accessed_at": "2026-12-12",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.617,
+   "score_reason": "Independent press | 2 verified result(s) | 2026 | topic 0.33"
+  },
+  {
+   "id": "cs-2026-one-big-circle-how-machine-learning-is-changing-the-way",
+   "slug": "cs-2026-one-big-circle-how-machine-learning-is-changing-the-way",
+   "type": "case_study",
+   "subtype": null,
+   "title": "How Machine Learning Is Changing the Way We Inspect the Railway",
+   "standfirst": "One Big Circle’s AIVR system uses machine‑learning models to automatically detect and assess railway assets, reducing the need for physical inspections.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2026,
+   "published_at": "2026-09-24",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://railway-news.com/wp-content/uploads/2026/09/obc-ml-inspection.webp",
+    "source": "og",
+    "credit": "Image: Railway-News",
+    "credit_url": "https://railway-news.com/how-machine-learning-is-changing-the-way-we-inspect-the-railway",
+    "alt": "How Machine Learning Is Changing the Way We Inspect the Railway"
+   },
+   "status": "published",
+   "organisation": "One Big Circle",
+   "partners": [],
+   "asset": null,
+   "technologies": [
+    "AIVR",
+    "machine learning",
+    "AI"
+   ],
+   "context": "Railway operators need efficient ways to monitor track, signalling and lineside infrastructure, traditionally relying on manual inspections.",
+   "challenge": "Detecting graffiti and other asset conditions across the network was time‑consuming and required extensive site visits.",
+   "approach": "One Big Circle developed the AIVR end‑to‑end monitoring system, training over 100 machine‑learning models on millions of miles of footage to automatically locate and assess assets.",
+   "lessons": null,
+   "outcome_quote": "To date, OBC has processed over seven petabytes of data and built more than 100 machine learning models to detect assets and conditions across the network.",
+   "results": [
+    {
+     "value": "seven petabytes",
+     "label": "data processed",
+     "quote": "To date, OBC has processed over seven petabytes of data and built more than 100 machine learning models to detect assets and conditions across the network.",
+     "source_n": 1
+    },
+    {
+     "value": "more than 100",
+     "label": "machine learning models built",
+     "quote": "To date, OBC has processed over seven petabytes of data and built more than 100 machine learning models to detect assets and conditions across the network.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "press",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://railway-news.com/how-machine-learning-is-changing-the-way-we-inspect-the-railway",
+   "publisher": "Railway-News",
+   "sources": [
+    {
+     "n": 1,
+     "title": "How Machine Learning Is Changing the Way We Inspect the Railway | Railway-News",
+     "publisher": "Railway-News",
+     "url": "https://railway-news.com/how-machine-learning-is-changing-the-way-we-inspect-the-railway",
+     "published_at": "2026-09-24",
+     "accessed_at": "2026-12-15",
      "evidence": "press"
     }
    ],
@@ -1157,6 +1295,200 @@
    "score_reason": "Peer-reviewed | 0 verified result(s) | year not stated | topic 0.67"
   },
   {
+   "id": "cs-nd-imaintain-case-study-extending-ai-predictive-maint",
+   "slug": "cs-nd-imaintain-case-study-extending-ai-predictive-maint",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Case Study: Extending AI Predictive Maintenance from Rail to Manufacturing Assets",
+   "standfirst": "The study shows how iMaintain adapted rail‑tested AI maintenance methods to a discrete manufacturing line, achieving a 30% cut in unplanned downtime, 40% fewer repeat failures and halving maintenance planning time.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "DE",
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Railway_tracks.jpg",
+    "source": "stock",
+    "credit": "Photo: Pöllö, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=3020185",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Railway tracks",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Overview_of_railway_track_near_T%C5%99ebelovice_train_stop_near_T%C5%99ebelovice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+      "source": "stock",
+      "credit": "Photo: Jiří Sedláček, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=131337409",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Overview of railway track near Třebelovice train stop near Třebelovice, Třebíč District"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Probark_-_Railway_tracks_01.jpg",
+      "source": "stock",
+      "credit": "Photo: Yarl, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=27267853",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Probark - Railway tracks 01"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "iMaintain",
+   "partners": [
+    "PANTOhealth"
+   ],
+   "asset": null,
+   "technologies": [
+    "AI",
+    "predictive maintenance",
+    "CMMS",
+    "sensor analytics"
+   ],
+   "context": "HGK managed 250 km of electrified rail in Germany using manual inspections and reactive repairs, while manufacturers face similar breakdowns, repeat faults and loss of engineering knowledge.",
+   "challenge": "Long outages, repeat failures and a looming skills gap drove the need for a proactive solution, and factories lacked comprehensive sensor coverage and suffered from scattered maintenance logs.",
+   "approach": "iMaintain was deployed to capture every fix, structure tribal knowledge into searchable insight, integrate with existing workflows and provide AI‑driven predictive rules without requiring extensive sensor deployment.",
+   "lessons": "You don’t need a full sensor overhaul. You need to make every repair count, share it, and let AI knit those threads into foresight.",
+   "outcome_quote": "30% reduction in unplanned downtime.",
+   "results": [
+    {
+     "value": "30%",
+     "label": "reduction in unplanned downtime",
+     "quote": "30% reduction in unplanned downtime.",
+     "source_n": 1
+    },
+    {
+     "value": "40%",
+     "label": "fewer repeat failures",
+     "quote": "40% fewer repeat failures.",
+     "source_n": 1
+    },
+    {
+     "value": "half",
+     "label": "maintenance planning time slashed",
+     "quote": "Maintenance planning time slashed by half.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://imaintain.uk/case-study-extending-ai-predictive-maintenance-from-rail-to-manufacturing-assets",
+   "publisher": "imaintain.uk",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Case Study: Extending AI Predictive Maintenance from Rail to Manufacturing Assets - iMaintain",
+     "publisher": "imaintain.uk",
+     "url": "https://imaintain.uk/case-study-extending-ai-predictive-maintenance-from-rail-to-manufacturing-assets",
+     "published_at": null,
+     "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.56,
+   "score_reason": "Vendor-reported | 3 verified result(s) | year not stated | topic 1.00"
+  },
+  {
+   "id": "cs-nd-imaintain-mid-sized-european-freight-operator-redu",
+   "slug": "cs-nd-imaintain-mid-sized-european-freight-operator-redu",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Mid-sized European freight operator reduces axle failures with iMaintain AI",
+   "standfirst": "A European freight operator struggled with repeated axle overheating and unplanned maintenance stops. Implementing iMaintain’s AI‑driven predictive analytics cut emergency repairs by 45%.",
+   "industry": "railways",
+   "region": null,
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMyMzUyNy1pbWFnZS1rd3lzNjduai5qcGc.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/5968428/train-railway-city",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Train Railway City",
+    "alternatives": [
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQ1OTIxMS1pbWFnZS1rd3Z4eHUyYy5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5923884/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     },
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NDUxMDc4LWltYWdlLWt3dnZoNno4LmpwZw.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5908673/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "iMaintain",
+   "partners": [],
+   "asset": null,
+   "technologies": [
+    "AI-powered predictive analytics",
+    "IoT sensors",
+    "cloud dashboards",
+    "machine learning"
+   ],
+   "context": "The operator experienced frequent axle overheating, leading to costly, unplanned maintenance stops.",
+   "challenge": "Repeated axle overheating caused unplanned, costly maintenance stops.",
+   "approach": "The operator deployed iMaintain’s AI‑powered predictive analytics, installing IoT sensors on critical components to generate real‑time alerts and enable pre‑emptive inspections.",
+   "lessons": null,
+   "outcome_quote": "Emergency repairs dropped by 45% in the first six months.",
+   "results": [
+    {
+     "value": "60%",
+     "label": "Increase in overheating alerts",
+     "quote": "Overheating alerts rose by 60%—allowing preemptive inspections.",
+     "source_n": 1
+    },
+    {
+     "value": "45%",
+     "label": "Reduction in emergency repairs",
+     "quote": "Emergency repairs dropped by 45% in the first six months.",
+     "source_n": 1
+    },
+    {
+     "value": "12 months",
+     "label": "Extension of component lifecycle",
+     "quote": "Lifecycle extension of key components added an extra 12 months before replacement.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://imaintain.uk/optimize-rail-infrastructure-maintenance-with-ai-powered-predictive-analytics",
+   "publisher": "imaintain.uk",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Optimize Rail Infrastructure Maintenance with AI-Powered Predictive Analytics - IMaintain",
+     "publisher": "imaintain.uk",
+     "url": "https://imaintain.uk/optimize-rail-infrastructure-maintenance-with-ai-powered-predictive-analytics",
+     "published_at": null,
+     "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.56,
+   "score_reason": "Vendor-reported | 3 verified result(s) | year not stated | topic 1.00"
+  },
+  {
    "id": "cs-2025-premium-power-suppli-case-study-the-solution-for-hvac-moderni",
    "slug": "cs-2025-premium-power-suppli-case-study-the-solution-for-hvac-moderni",
    "type": "case_study",
@@ -1307,11 +1639,30 @@
    "published_at": "2026-02-27",
    "topics": [],
    "image": {
-    "url": "https://grn.ams3.digitaloceanspaces.com/wp-content/uploads/2026/02/Managing-Cracks-and-Fractures-iStock.jpg",
-    "source": "og",
-    "credit": "Image: Rail Engineer",
-    "credit_url": "https://www.railengineer.co.uk?p=50835",
-    "alt": "Managing cracks and fractures on GWR Class 800 and 802 trains"
+    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTIxNTUwMTQwOTQtaW1hZ2UuanBn.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/11189273/train-railway-transportation-travelling",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Train railway transportation travelling",
+    "alternatives": [
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTEzODUwOTQ0NjMtaW1hZ2UuanBn.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/11189590/steam-engine-train-railway-transportation",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Steam engine train, railway transportation"
+     },
+     {
+      "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA2OTE5LXdpa2ltZWRpYS1pbWFnZS1rb3dqejd6My5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/3290784/free-photo-image-bus-cable-car-carriage",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "View front train railway tracks"
+     }
+    ]
    },
    "status": "published",
    "organisation": "Hitachi",
@@ -1339,7 +1690,7 @@
     }
    ],
    "evidence": "press",
-   "corroborated": false,
+   "corroborated": true,
    "project_year": null,
    "url": "https://www.railengineer.co.uk?p=50835",
    "publisher": "Rail Engineer",
@@ -1430,6 +1781,78 @@
      "url": "https://www.railwaypro.com/wp?p=137503",
      "published_at": "2026-04-06",
      "accessed_at": "2026-12-12",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.533,
+   "score_reason": "Independent press | 1 verified result(s) | 2026 | topic 0.33"
+  },
+  {
+   "id": "cs-2026-voestalpine-railway-new-urban-track-advances-tram-infrastruc",
+   "slug": "cs-2026-voestalpine-railway-new-urban-track-advances-tram-infrastruc",
+   "type": "case_study",
+   "subtype": null,
+   "title": "New Urban Track Advances Tram Infrastructure",
+   "standfirst": "voestalpine Railway Systems introduces a new embedded tram track system to cut wear, noise and maintenance.",
+   "industry": "railways",
+   "region": null,
+   "country": null,
+   "year": 2026,
+   "published_at": "2026-11-12",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://railway-news.com/wp-content/uploads/2026/11/voestalpine-new-urban-track-tram.jpg",
+    "source": "og",
+    "credit": "Image: Railway-News",
+    "credit_url": "https://railway-news.com/new-ways-for-tram-infrastructure-how-new-urban-track-advances-urban-track-construction",
+    "alt": "New Urban Track Advances Tram Infrastructure"
+   },
+   "status": "published",
+   "organisation": "voestalpine Railway Systems",
+   "partners": [
+    "KRAIBURG STRAIL",
+    "Graz University of Technology",
+    "Graz Linien",
+    "Holding Graz"
+   ],
+   "asset": "New Urban Track track superstructure system",
+   "technologies": [
+    "prefabrication",
+    "plastic components",
+    "rubber elements",
+    "track damping system",
+    "stray current insulation",
+    "vibration damping"
+   ],
+   "context": "Increasing rail wear, complex maintenance procedures, and growing demands for noise reduction and operational availability are characteristic challenges in the operation of tram and light rail systems.",
+   "challenge": "High forces on rails at tight curves cause wear, noise and costly maintenance, and embedded track offers very limited installation space for fastening systems.",
+   "approach": "voestalpine developed the New Urban Track system, redesigning the rail profile, incorporating plastic and rubber components, using a high degree of prefabrication and an elastic fastening system, and tested the components on real‑world sections in Graz and Vienna.",
+   "lessons": "Close cooperation forms a vital foundation for this.",
+   "outcome_quote": "we were able to reduce both wheel and rail wear by 30 percent",
+   "results": [
+    {
+     "value": "30 percent",
+     "label": "wheel and rail wear reduction",
+     "quote": "we were able to reduce both wheel and rail wear by 30 percent",
+     "source_n": 1
+    }
+   ],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://railway-news.com/new-ways-for-tram-infrastructure-how-new-urban-track-advances-urban-track-construction",
+   "publisher": "Railway-News",
+   "sources": [
+    {
+     "n": 1,
+     "title": "New Ways for Tram Infrastructure: How “New Urban Track” Advances Urban Track Construction | Railway-News",
+     "publisher": "Railway-News",
+     "url": "https://railway-news.com/new-ways-for-tram-infrastructure-how-new-urban-track-advances-urban-track-construction",
+     "published_at": "2026-11-12",
+     "accessed_at": "2026-12-15",
      "evidence": "press"
     }
    ],
@@ -1688,6 +2111,81 @@
    "score_reason": "Industry body | 2 verified result(s) | year not stated | topic 0.33"
   },
   {
+   "id": "cs-2025-infraestruturas-de-p-railway-cable-theft-detection-in-portuga",
+   "slug": "cs-2025-infraestruturas-de-p-railway-cable-theft-detection-in-portuga",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Railway Cable Theft Detection in Portugal",
+   "standfirst": "Sentrisense partnered with Infraestruturas de Portugal to test the SENTRI sensor for detecting theft and tampering in railway electrification systems.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "PT",
+   "year": 2025,
+   "published_at": "2025-09-30",
+   "topics": [],
+   "image": {
+    "url": "https://www.sentrisense.com/blog/sentri-railway-cable-theft-detection-portugal/sentri-railway-cable-theft-detection-portugal.webp",
+    "source": "og",
+    "credit": "Image: sentrisense.com",
+    "credit_url": "https://www.sentrisense.com/blog/sentri-railway-cable-theft-detection-portugal",
+    "alt": "Railway Cable Theft Detection in Portugal"
+   },
+   "status": "published",
+   "organisation": "Infraestruturas de Portugal",
+   "partners": [
+    "Sentrisense"
+   ],
+   "asset": "railway catenary system",
+   "technologies": [
+    "SENTRI sensor",
+    "4G mobile network"
+   ],
+   "context": "Cable theft on railway catenary lines is increasing in Europe, causing costly damage, service interruptions and safety risks.",
+   "challenge": "Adapting a sensor originally designed for overhead power lines to reliably detect cable theft and disturbances in railway environments.",
+   "approach": "A field test installed SENTRI on a support cable and a contact wire, applied controlled vibrations and tilt, and evaluated data transmission, alert generation and mechanical stability.",
+   "lessons": null,
+   "outcome_quote": "The setup did not require special tools or invasive procedures, and the installation took under five minutes from start to finish.",
+   "results": [
+    {
+     "value": "under five minutes",
+     "label": "Installation time",
+     "quote": "The setup did not require special tools or invasive procedures, and the installation took under five minutes from start to finish.",
+     "source_n": 1
+    },
+    {
+     "value": "about two minutes",
+     "label": "Data transmission interval",
+     "quote": "The SENTRI device communicated via a 4G mobile network, with data reaching the platform in intervals of about two minutes.",
+     "source_n": 1
+    },
+    {
+     "value": "No data packets were lost",
+     "label": "Data loss",
+     "quote": "No data packets were lost during the test, and the visualization on the dashboard remained stable and synchronized.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.sentrisense.com/blog/sentri-railway-cable-theft-detection-portugal",
+   "publisher": "sentrisense.com",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Railway Cable Theft Detection in Portugal | SENTRI Case Study",
+     "publisher": "sentrisense.com",
+     "url": "https://www.sentrisense.com/blog/sentri-railway-cable-theft-detection-portugal",
+     "published_at": "2025-09-30",
+     "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.52,
+   "score_reason": "Vendor-reported | 3 verified result(s) | 2025 | topic 0.33"
+  },
+  {
    "id": "cs-2025-network-rail-hotshot-the-train-helping-us-spot-faults",
    "slug": "cs-2025-network-rail-hotshot-the-train-helping-us-spot-faults",
    "type": "case_study",
@@ -1822,12 +2320,30 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": null,
-    "source": "placeholder",
-    "credit": null,
-    "credit_url": null,
-    "alt": "Network Rail Built Digital Twin to Modernize Tunnel Maintenance",
-    "label": "Maintenance Management"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Railway_Tunnel_in_Jiansan_Rd._Jianyang%2C_Chengdu-Chongqing_Intercity_Railway.jpg",
+    "source": "stock",
+    "credit": "Photo: Dingli35, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=48483220",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Railway Tunnel in Jiansan Rd. Jianyang, Chengdu-Chongqing Intercity Railway",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Pengalat-Besar_Sabah_Pengalat-Railway-Tunnel-05.jpg",
+      "source": "stock",
+      "credit": "Photo: CEphoto, Uwe Aranas, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=48254732",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Pengalat-Besar Sabah Pengalat-Railway-Tunnel-05"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Herceg-Novi-former-railway-tunnel.JPG",
+      "source": "stock",
+      "credit": "Photo: Kleeblatt187, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=32216871",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Herceg-Novi-former-railway-tunnel"
+     }
+    ]
    },
    "status": "published",
    "organisation": "Network Rail",
@@ -1973,6 +2489,269 @@
    "extracted_by": "models/gemini-3.5-flash",
    "score": 0.51,
    "score_reason": "Peer-reviewed | 0 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "cs-nd-chiltern-railways-wheel-slide-protection-trial-on-chiltern",
+   "slug": "cs-nd-chiltern-railways-wheel-slide-protection-trial-on-chiltern",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Wheel Slide Protection trial on Chiltern Class 165 unit",
+   "standfirst": "A year‑long trial using Knorr‑Bremse’s ESRA WSP system on Chiltern’s Class 165 unit collected real‑time adhesion data via 4G/5G to identify low‑adhesion hotspots.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": null,
+   "published_at": null,
+   "topics": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Train_Wheels_%28216430377%29.jpeg",
+    "source": "stock",
+    "credit": "Photo: Molly Des Jardin, CC BY 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=71412339",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "<div class='fn'> Train Wheels</div>",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Training_wheels_on_a_girl%27s_bicycle%2C_Oude_Pekela_%282019%29_04.jpg",
+      "source": "stock",
+      "credit": "Photo: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 19:41, 1 August 2019 (UTC), CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=80952627",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Training wheels on a girl's bicycle, Oude Pekela (2019) 04"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Little_girl_turning_wrench_for_training_wheel.jpg",
+      "source": "stock",
+      "credit": "Photo: Nathan Jones from Frankston North, Australia, CC BY 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=7210834",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Little girl turning wrench for training wheel"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Chiltern Railways",
+   "partners": [
+    "Knorr-Bremse Rail Systems UK",
+    "Angel Trains",
+    "Adhesion Research Group (ARG) / RSSB",
+    "University of Huddersfield"
+   ],
+   "asset": "Class 165 two‑car unit (unit 165004)",
+   "technologies": [
+    "Wheel Slide Protection (WSP) system",
+    "Electronic System for Railway Applications (ESRA)",
+    "4G/5G data transmission",
+    "cloud server",
+    "GPS",
+    "LiDAR"
+   ],
+   "context": "The Adhesion Research Group (ARG) runs the ADHERE programme to achieve adhesion conditions that are unaffected by weather and climate.",
+   "challenge": "Understanding where and when low adhesion occurs has been difficult, limiting effective mitigation measures.",
+   "approach": "A Class 165 unit was fitted with Knorr‑Bremse’s ESRA WSP system, transmitting brake demand, speed, GPS location and an adhesion calculation to a cloud server for analysis alongside other data sources.",
+   "lessons": "Based on your writer’s experience, if this much knowledge is gained from a single unit, enabling more units should enable a more complete picture to be obtained and, is likely to deliver further insights as engineers gain experience and discover they can learn even more.",
+   "outcome_quote": "Over 95% of brake applications were in step 1 which is in line with Chiltern’s professional driving policy especially in the autumn.",
+   "results": [
+    {
+     "value": "Over 95%",
+     "label": "Brake applications in step 1",
+     "quote": "Over 95% of brake applications were in step 1 which is in line with Chiltern’s professional driving policy especially in the autumn.",
+     "source_n": 1
+    },
+    {
+     "value": "99%",
+     "label": "Brake events without slide",
+     "quote": "99% of brake events did NOT result in a slide.",
+     "source_n": 1
+    },
+    {
+     "value": "midnight to 09:00",
+     "label": "Worst adhesion times of day",
+     "quote": "The worst adhesion times were between midnight and 09:00.",
+     "source_n": 1
+    },
+    {
+     "value": "October",
+     "label": "Worst month for adhesion",
+     "quote": "By far the worst month for adhesion was in October, but there were hotspots which mostly coincided with named storms.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.railengineer.co.uk/adhere-2026",
+   "publisher": "Rail Engineer",
+   "sources": [
+    {
+     "n": 1,
+     "title": "ADHERE 2026 - Rail Engineer",
+     "publisher": "Rail Engineer",
+     "url": "https://www.railengineer.co.uk/adhere-2026",
+     "published_at": null,
+     "accessed_at": "2026-12-15",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.51,
+   "score_reason": "Independent press | 4 verified result(s) | year not stated | topic 0.00"
+  },
+  {
+   "id": "cs-2026-mosdorfer-rail-ltd-tensorex-sense-installed-on-sheffield-su",
+   "slug": "cs-2026-mosdorfer-rail-ltd-tensorex-sense-installed-on-sheffield-su",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Tensorex Sense Installed on Sheffield Supertram Network",
+   "standfirst": "Mosdorfer Rail completed the installation of a Tensorex Sense monitoring unit on the Sheffield Supertram network, showcasing rapid, low‑impact deployment of intelligent overhead line monitoring.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2026,
+   "published_at": "2026-08-21",
+   "topics": [],
+   "image": {
+    "url": "https://railway-news.com/wp-content/uploads/2026/08/Tensorex-Sense-Side-View-450x600.jpeg",
+    "source": "og",
+    "credit": "Image: Railway-News",
+    "credit_url": "https://railway-news.com/mosdorfer-rail-tensorex-sense-installed-on-sheffield-supertram-network",
+    "alt": "Tensorex Sense Installed on Sheffield Supertram Network"
+   },
+   "status": "published",
+   "organisation": "Mosdorfer Rail Ltd",
+   "partners": [
+    "Supertram"
+   ],
+   "asset": "Sheffield Supertram network",
+   "technologies": [
+    "Tensorex Sense",
+    "Tensorex C+",
+    "remote monitoring"
+   ],
+   "context": "The project aimed to enhance the Sheffield Supertram’s overhead line infrastructure by adding intelligent, connected monitoring without major modifications.",
+   "challenge": "The need was to obtain real‑time condition data and predictive maintenance capability for overhead line equipment while minimising disruption.",
+   "approach": "Mosdorfer Rail fitted a Tensorex Sense unit and solar panel to an existing mast, configured it on‑site and brought it online in under one hour, enabling remote monitoring via a web dashboard.",
+   "lessons": null,
+   "outcome_quote": "With an installation time of under one hour, the unit was quickly fitted, configured and brought online, providing immediate access to remote monitoring capabilities.",
+   "results": [
+    {
+     "value": "under one hour",
+     "label": "installation time",
+     "quote": "With an installation time of under one hour, the unit was quickly fitted, configured and brought online, providing immediate access to remote monitoring capabilities.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://railway-news.com/mosdorfer-rail-tensorex-sense-installed-on-sheffield-supertram-network",
+   "publisher": "Railway-News",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Tensorex Sense Installed on Sheffield Supertram Network | Railway-News",
+     "publisher": "Railway-News",
+     "url": "https://railway-news.com/mosdorfer-rail-tensorex-sense-installed-on-sheffield-supertram-network",
+     "published_at": "2026-08-21",
+     "accessed_at": "2026-12-15",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.483,
+   "score_reason": "Independent press | 1 verified result(s) | 2026 | topic 0.00"
+  },
+  {
+   "id": "cs-nd-lner-lner-trains-use-ai-to-catch-overhead-lin",
+   "slug": "cs-nd-lner-lner-trains-use-ai-to-catch-overhead-lin",
+   "type": "case_study",
+   "subtype": null,
+   "title": "LNER trains use AI to catch overhead line and track faults",
+   "standfirst": "LNER and Network Rail fitted AI‑driven monitoring systems to passenger trains, enabling machine learning to flag overhead wire and track faults for engineers to fix before delays occur.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": null,
+   "published_at": null,
+   "topics": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Rear_railyard_of_Z%C3%BCrich_Hauptbahnhof.jpg",
+    "source": "stock",
+    "credit": "Photo: David Kernan, CC BY 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=142993304",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "Rear railyard of Zürich Hauptbahnhof",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Train_at_Vatican_City_Railway_Gate.jpg",
+      "source": "stock",
+      "credit": "Photo: Johannes Müller, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=40957642",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "File:Train at Vatican City Railway Gate.jpg"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Hutt_Park_railway_station_Gracefield_02.JPG",
+      "source": "stock",
+      "credit": "Photo: Matthew25187 at en.wikipedia, CC BY 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=17929937",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "alt": "Hutt Park railway station Gracefield 02"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "LNER",
+   "partners": [
+    "Network Rail",
+    "Transmission Dynamics",
+    "One Big Circle"
+   ],
+   "asset": "overhead line and track",
+   "technologies": [
+    "Machine learning",
+    "Computer vision",
+    "Pantograph Damage Assessment System (PANDAS)",
+    "Automated Intelligent Video Review (AIVR)"
+   ],
+   "context": "LNER’s network suffers from overhead line equipment failures and track defects that can cause significant delays, cancellations and service disruptions.",
+   "challenge": "Weak overhead wires can sag and pull down sections of line, while track defects lead to thousands of minutes of delay and cancellations.",
+   "approach": "LNER and Network Rail installed the Pantograph Damage Assessment System (PANDAS) on Azuma and Class 91 trains and the Automated Intelligent Video Review (AIVR) on bi‑mode Azuma units to monitor overhead lines and track in normal service, with reports sent to engineers for proactive repairs.",
+   "lessons": "It allows us to be more strategic and deliberate in deploying our engineers and helps us make sure that the areas most in need of attention receive it.",
+   "outcome_quote": "PANDAS led to the removal of 19 overhead line defects on LNER's network in 12 months.",
+   "results": [
+    {
+     "value": "19",
+     "label": "overhead line defects removed",
+     "quote": "PANDAS led to the removal of 19 overhead line defects on LNER's network in 12 months.",
+     "source_n": 1
+    },
+    {
+     "value": "at least four",
+     "label": "significant overhead wire issues prevented",
+     "quote": "Network Rail engineers estimated that these defects could have caused at least four significant issues with the overhead wires.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://case-studies.ai/case-studies/operational-technology/OT-082-overhead-line-track-monitoring-lner",
+   "publisher": "Case-Studies.ai",
+   "sources": [
+    {
+     "n": 1,
+     "title": "LNER trains use AI to catch overhead line and track faults",
+     "publisher": "Case-Studies.ai",
+     "url": "https://case-studies.ai/case-studies/operational-technology/OT-082-overhead-line-track-monitoring-lner",
+     "published_at": null,
+     "accessed_at": "2026-12-15",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.477,
+   "score_reason": "Independent press | 2 verified result(s) | year not stated | topic 0.33"
   },
   {
    "id": "cs-2026-nederlandse-spoorweg-ns-uses-ai-camera-portals-to-inspect-pan",
@@ -2334,6 +3113,82 @@
    "score_reason": "Other source | 3 verified result(s) | year not stated | topic 0.67"
   },
   {
+   "id": "cs-nd-alstom-alstom-healthhub-predictive-maintenance",
+   "slug": "cs-nd-alstom-alstom-healthhub-predictive-maintenance",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Alstom HealthHub Predictive Maintenance Case Study",
+   "standfirst": "Alstom’s HealthHub platform uses thousands of sensors, cloud analytics and AI to move rolling‑stock maintenance from reactive to predictive.",
+   "industry": "railways",
+   "region": null,
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://railwayacademy.org/api/media/file/digital-transformation-in-rolling-stock-maintenance-from-reactive-to-predictive-1-1024x600.png",
+    "source": "og",
+    "credit": "Image: railwayacademy.org",
+    "credit_url": "https://railwayacademy.org/digital-transformation-in-rolling-stock-maintenance-from-reactive-to-predictive",
+    "alt": "Alstom HealthHub Predictive Maintenance Case Study"
+   },
+   "status": "published",
+   "organisation": "Alstom",
+   "partners": [],
+   "asset": "rolling stock",
+   "technologies": [
+    "IoT sensors",
+    "cloud analytics",
+    "AI algorithms"
+   ],
+   "context": "Rail operators are shifting from reactive and preventive maintenance to data‑driven predictive approaches to cut downtime and costs.",
+   "challenge": "High levels of unplanned stoppages and rising operational expenses were limiting fleet reliability.",
+   "approach": "Alstom deployed HealthHub with 250+ sensors per train, cloud‑based real‑time diagnostics and AI models that predict component failure with 90% accuracy.",
+   "lessons": null,
+   "outcome_quote": "✔️ 30% reduction in unplanned stoppages",
+   "results": [
+    {
+     "value": "30%",
+     "label": "reduction in unplanned stoppages",
+     "quote": "✔️ 30% reduction in unplanned stoppages",
+     "source_n": 1
+    },
+    {
+     "value": "25%",
+     "label": "savings in operational costs",
+     "quote": "✔️ 25% savings in operational costs",
+     "source_n": 1
+    },
+    {
+     "value": "40%",
+     "label": "increase in component lifespan",
+     "quote": "✔️ 40% increase in component lifespan",
+     "source_n": 1
+    }
+   ],
+   "evidence": "other",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://railwayacademy.org/digital-transformation-in-rolling-stock-maintenance-from-reactive-to-predictive",
+   "publisher": "railwayacademy.org",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Digital Transformation in Rolling Stock Maintenance: From Reactive to Predictive - Railwayacademy",
+     "publisher": "railwayacademy.org",
+     "url": "https://railwayacademy.org/digital-transformation-in-rolling-stock-maintenance-from-reactive-to-predictive",
+     "published_at": null,
+     "accessed_at": "2026-12-15",
+     "evidence": "other"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.46,
+   "score_reason": "Other source | 3 verified result(s) | year not stated | topic 0.67"
+  },
+  {
    "id": "cs-2023-network-rail-infrastructure-asset-management-for-netw",
    "slug": "cs-2023-network-rail-infrastructure-asset-management-for-netw",
    "type": "case_study",
@@ -2424,6 +3279,87 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.457,
    "score_reason": "Consultant-reported | 2 verified result(s) | 2023 | topic 0.67"
+  },
+  {
+   "id": "cs-2026-atkinsrealis-atkinsrealis-supports-introduction-of-ne",
+   "slug": "cs-2026-atkinsrealis-atkinsrealis-supports-introduction-of-ne",
+   "type": "case_study",
+   "subtype": null,
+   "title": "AtkinsRéalis Supports Introduction of New Amtrak Cascades Airo Fleet",
+   "standfirst": "AtkinsRéalis helped Washington State Department of Transportation introduce eight new Amtrak Cascades Airo trainsets, providing procurement support, technical advisory, design review and testing evaluation.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": 2026,
+   "published_at": "2026-10-22",
+   "topics": [],
+   "image": {
+    "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxNjk1NS1pbWFnZS1rd3Z3dW9rOS5qcGc.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/5917206/free-train-railway-public-domain-cc0-photo",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Free train & railway",
+    "alternatives": [
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQyNzk1MS1pbWFnZS1rd3Z4d3dlay5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5923814/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     },
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTYzNjIzNy1pbWFnZS1rd3Z2azRvMC5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5909012/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "AtkinsRéalis",
+   "partners": [
+    "Washington State Department of Transportation (WSDOT)",
+    "Amtrak",
+    "Siemens"
+   ],
+   "asset": "Amtrak Cascades Airo trainsets",
+   "technologies": [],
+   "context": "Washington State sought to replace its aging passenger rail fleet to meet growing demand for sustainable intercity travel across Washington, Oregon and British Columbia.",
+   "challenge": "The need to replace the existing fleet and increase passenger capacity while ensuring accessibility and modern amenities.",
+   "approach": "AtkinsRéalis acted as WSDOT’s technical advisor, developing business cases, procurement recommendations, reviewing over 700 design submissions, and providing engineering expertise across vehicle systems.",
+   "lessons": null,
+   "outcome_quote": "The new fleet delivers a 40% increase in passenger capacity, enhanced accessibility features, modern passenger information systems and improved onboard amenities, helping meet growing demand for sustainable intercity transportation.",
+   "results": [
+    {
+     "value": "40%",
+     "label": "increase in passenger capacity",
+     "quote": "The new fleet delivers a 40% increase in passenger capacity, enhanced accessibility features, modern passenger information systems and improved onboard amenities, helping meet growing demand for sustainable intercity transportation.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "consultant",
+   "corroborated": false,
+   "project_year": 2026,
+   "url": "https://www.atkinsrealis.com/en/media/trade-releases/2026/2026-10-22-na",
+   "publisher": "AtkinsRéalis",
+   "sources": [
+    {
+     "n": 1,
+     "title": "AtkinsRéalis Supports Introduction of New Amtrak Cascades Airo Fleet in Washington State – AtkinsRéalis",
+     "publisher": "AtkinsRéalis",
+     "url": "https://www.atkinsrealis.com/en/media/trade-releases/2026/2026-10-22-na",
+     "published_at": "2026-10-22",
+     "accessed_at": "2026-12-15",
+     "evidence": "consultant"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.433,
+   "score_reason": "Consultant-reported | 1 verified result(s) | 2026 | topic 0.00"
   },
   {
    "id": "cs-nd-indian-railways-how-predictive-analytics-is-enhancing-ra",
@@ -2645,6 +3581,95 @@
    "score_reason": "Vendor-reported | 1 verified result(s) | 2025 | topic 0.67"
   },
   {
+   "id": "cs-nd-smrt-corporation-sin-smrt-s-jarvis-platform-predicts-faults-o",
+   "slug": "cs-nd-smrt-corporation-sin-smrt-s-jarvis-platform-predicts-faults-o",
+   "type": "case_study",
+   "subtype": null,
+   "title": "SMRT's JARVIS platform predicts faults on Singapore's MRT",
+   "standfirst": "SMRT's engineering arm built JARVIS with Oracle to pull decades of scattered rail maintenance data into one place, predict faults and answer engineers' questions in plain language.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Jankoy_local_train_railway_station.jpg",
+    "source": "stock",
+    "credit": "Photo: Visem, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=21004221",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Jankoy local train railway station",
+    "alternatives": [
+     {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/0FFHY0DL0E.jpg",
+      "source": "stock",
+      "credit": "Photo: charlotte Ljones, Public domain",
+      "credit_url": "https://stocksnap.io/photo/train-railway-0FFHY0DL0E",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Train Railway"
+     },
+     {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/18QM34ULI7.jpg",
+      "source": "stock",
+      "credit": "Photo: Tuur Tisseghem, Public domain",
+      "credit_url": "https://stocksnap.io/photo/train-railway-18QM34ULI7",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Train Railway"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "SMRT Corporation Singapore",
+   "partners": [
+    "Oracle",
+    "Oracle Consulting"
+   ],
+   "asset": null,
+   "technologies": [
+    "Generative AI",
+    "Conversational AI",
+    "Machine learning",
+    "Oracle Cloud Infrastructure",
+    "Oracle Autonomous AI Database",
+    "OCI Enterprise AI"
+   ],
+   "context": "SMRT’s rail network carries more than two million passenger journeys each day and maintenance teams have about three hours each night to inspect a network of over 200 kilometers.",
+   "challenge": "Scattered data across multiple standalone systems, manual diagnosis relying on individual experience, late detection of degradation patterns, fixed preventive maintenance schedules, and no prioritisation of urgent work within tight access windows.",
+   "approach": "STRIDES built JARVIS on Oracle Cloud, consolidating maintenance and condition‑monitoring data, applying machine‑learning predictive algorithms, codified operational rules and a large‑language‑model chatbot to detect emerging faults and rank maintenance by risk.",
+   "lessons": null,
+   "outcome_quote": "In August 2026, SMRT reported that JARVIS had helped to start more than 500 maintenance inspections of components that showed early signs of degradation.",
+   "results": [
+    {
+     "value": "500 maintenance inspections",
+     "label": "maintenance inspections started",
+     "quote": "In August 2026, SMRT reported that JARVIS had helped to start more than 500 maintenance inspections of components that showed early signs of degradation.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://case-studies.ai/case-studies/operational-technology/OT-023-metro-rail-predictive-maintenance-smrt",
+   "publisher": "Case-Studies.ai",
+   "sources": [
+    {
+     "n": 1,
+     "title": "SMRT's JARVIS platform predicts faults on Singapore's MRT",
+     "publisher": "Case-Studies.ai",
+     "url": "https://case-studies.ai/case-studies/operational-technology/OT-023-metro-rail-predictive-maintenance-smrt",
+     "published_at": null,
+     "accessed_at": "2026-12-15",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.393,
+   "score_reason": "Independent press | 1 verified result(s) | year not stated | topic 0.33"
+  },
+  {
    "id": "cs-2024-deutsche-bahn-deutsche-bahn-uses-ai-to-optimize-servic",
    "slug": "cs-2024-deutsche-bahn-deutsche-bahn-uses-ai-to-optimize-servic",
    "type": "case_study",
@@ -2745,6 +3770,68 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.39,
    "score_reason": "Other source | 4 verified result(s) | 2024 | topic 0.33"
+  },
+  {
+   "id": "cs-2026-hitachi-hitachi-uses-ai-to-detect-railway-overhe",
+   "slug": "cs-2026-hitachi-hitachi-uses-ai-to-detect-railway-overhe",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Hitachi uses AI to detect railway overhead line defects",
+   "standfirst": "Hitachi deployed the Databricks Lakehouse Platform to analyze video data from train‑mounted cameras, automatically detecting overhead line defects across 40,000 km of track.",
+   "industry": "railways",
+   "region": null,
+   "country": null,
+   "year": 2026,
+   "published_at": "2026-06-13",
+   "topics": [],
+   "image": {
+    "url": "https://theapplied.co/og.png?v=4",
+    "source": "og",
+    "credit": "Image: theapplied.co",
+    "credit_url": "https://theapplied.co/use-cases/how-hitachi-uses-ai-detect-railway-overhead-line-defects-near-real-time",
+    "alt": "Hitachi uses AI to detect railway overhead line defects"
+   },
+   "status": "published",
+   "organisation": "Hitachi",
+   "partners": [],
+   "asset": "overhead lines",
+   "technologies": [
+    "Delta Lake",
+    "MLflow",
+    "Databricks"
+   ],
+   "context": "Hitachi builds railway solutions and needed a way to monitor overhead lines that power electric trains over a large network.",
+   "challenge": "Monitoring 40,000 km of railway overhead lines for defects was a manual, reactive process—engineers walked tracks or watched from trains, measurement trains ran infrequently, and line breaks caused costly unplanned disruptions before any fault was detected.",
+   "approach": "Hitachi installed cameras on existing train fleets and built an ML pipeline on the Databricks Lakehouse using Delta Lake, MLflow and Databricks SQL to automatically detect defects in near real time and alert workers.",
+   "lessons": null,
+   "outcome_quote": "The result is predictive maintenance that has discovered thousands of equipment risks and saved Hitachi's customers an estimated millions of pounds in avoided disruption costs.",
+   "results": [
+    {
+     "value": "millions of pounds",
+     "label": "estimated savings in avoided disruption costs",
+     "quote": "The result is predictive maintenance that has discovered thousands of equipment risks and saved Hitachi's customers an estimated millions of pounds in avoided disruption costs.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://theapplied.co/use-cases/how-hitachi-uses-ai-detect-railway-overhead-line-defects-near-real-time",
+   "publisher": "theapplied.co",
+   "sources": [
+    {
+     "n": 1,
+     "title": "How Hitachi Uses AI for How Hitachi Uses AI to Detect Railway Overhead Line Defects in Near Real Time | Applied",
+     "publisher": "theapplied.co",
+     "url": "https://theapplied.co/use-cases/how-hitachi-uses-ai-detect-railway-overhead-line-defects-near-real-time",
+     "published_at": "2026-06-13",
+     "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.383,
+   "score_reason": "Vendor-reported | 1 verified result(s) | 2026 | topic 0.00"
   },
   {
    "id": "cs-nd-herzog-rail-l-b-foster-rockfall-monitoring",
@@ -2904,6 +3991,87 @@
    "score_reason": "Vendor-reported | 1 verified result(s) | 2025 | topic 0.33"
   },
   {
+   "id": "cs-2025-ktmb-railway-spare-parts-supplier-selection-u",
+   "slug": "cs-2025-ktmb-railway-spare-parts-supplier-selection-u",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Railway Spare Parts Supplier Selection Using Analytic Hierarchy Process",
+   "standfirst": "The study examines supplier selection for rolling stock spare parts of a major Malaysian railway operator using the Analytic Hierarchy Process.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": 2025,
+   "published_at": "2025-06-30",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Australian_National_Railways_track_with_concrete_sleepers.jpg",
+    "source": "stock",
+    "credit": "Photo: Australian National Railways Commission employee, CC BY 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=157551071",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "Australian National Railways track with concrete sleepers",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Railway_tracks.jpg",
+      "source": "stock",
+      "credit": "Photo: Pöllö, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=3020185",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Railway tracks"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Overview_of_railway_track_near_T%C5%99ebelovice_train_stop_near_T%C5%99ebelovice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+      "source": "stock",
+      "credit": "Photo: Jiří Sedláček, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=131337409",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Overview of railway track near Třebelovice train stop near Třebelovice, Třebíč District"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "KTMB",
+   "partners": [],
+   "asset": "electrified multiple unit type 93 version 2",
+   "technologies": [
+    "Analytic Hierarchy Process"
+   ],
+   "context": "Selection of rolling stock spare parts suppliers is vital for high train availability, cost‑effective maintenance and operational efficiency.",
+   "challenge": "KTMB is currently facing challenges related to the performance of suppliers for rolling stock railway spare parts.",
+   "approach": "The research employed the Analytic Hierarchy Process and pairwise comparison methods, based on an online survey of procurement and maintenance staff, to rank criteria and identify the optimal supplier alternative.",
+   "lessons": "In conclusion, rail operators can utilize the ranking criteria established in this study to select the most suitable spare parts suppliers, thereby mitigating risks and enhancing spare parts inventory.",
+   "outcome_quote": "The findings revealed a consistent comparison matrix between the two primary criteria: Inventory Aspect and Maintenance Aspect, with Alternative 1 identified as the optimal choice, thereby suggesting effective strategies for rail supplier selection.",
+   "results": [
+    {
+     "value": "Alternative 1",
+     "label": "optimal choice",
+     "quote": "The findings revealed a consistent comparison matrix between the two primary criteria: Inventory Aspect and Maintenance Aspect, with Alternative 1 identified as the optimal choice, thereby suggesting effective strategies for rail supplier selection.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "other",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://publisher.uthm.edu.my/periodicals/index.php/rmtb/article/download/18913/6241/116677",
+   "publisher": "publisher.uthm.edu.my",
+   "sources": [
+    {
+     "n": 1,
+     "title": "RESEARCH IN MANAGEMENT OF TECHNOLOGY AND",
+     "publisher": "publisher.uthm.edu.my",
+     "url": "https://publisher.uthm.edu.my/periodicals/index.php/rmtb/article/download/18913/6241/116677",
+     "published_at": "2025-06-30",
+     "accessed_at": "2026-12-15",
+     "evidence": "other"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.353,
+   "score_reason": "Other source | 1 verified result(s) | 2025 | topic 0.67"
+  },
+  {
    "id": "cs-2026-deutsche-bahn-ag-deutsche-bahn-reduces-onsite-visits-with",
    "slug": "cs-2026-deutsche-bahn-ag-deutsche-bahn-reduces-onsite-visits-with",
    "type": "case_study",
@@ -2964,6 +4132,153 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.35,
    "score_reason": "Vendor-reported | 0 verified result(s) | 2026 | topic 0.33"
+  },
+  {
+   "id": "cs-nd-mott-macdonald-transforming-the-elizabeth-line-by-prior",
+   "slug": "cs-nd-mott-macdonald-transforming-the-elizabeth-line-by-prior",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Transforming the Elizabeth Line by prioritising people skills",
+   "standfirst": "The Elizabeth line is the UK’s first digital railway and operating it efficiently called for a different way of working",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": null,
+   "published_at": null,
+   "topics": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Folkestone%2C_Leas_Cliff_Funicular_railway%2C_tracks_and_lifts.jpg",
+    "source": "stock",
+    "credit": "Photo: Paul Bissegger, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=65385514",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Folkestone, Leas Cliff Funicular railway, tracks and lifts",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
+      "source": "stock",
+      "credit": "Photo: Trocaire, CC BY 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Railway_track_in_Balarampur%2C_Purulia.jpg",
+      "source": "stock",
+      "credit": "Photo: Pinakpani, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=61533096",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Railway track in Balarampur, Purulia"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Mott MacDonald",
+   "partners": [
+    "Rail for London Infrastructure"
+   ],
+   "asset": "Elizabeth line",
+   "technologies": [
+    "ISO 55001",
+    "digital railway",
+    "data‑driven processes"
+   ],
+   "context": "Infrastructure, technology and processes were all key to taking London’s £19bn Elizabeth line from a construction project into operation, but people and their skills were essential to unlocking the full value of the asset.",
+   "challenge": "The line has a very high service performance target of 95% on‑time journeys, limited engineering windows and high passenger volumes, requiring new capabilities to use technology and data effectively.",
+   "approach": "Mott MacDonald worked with Rail for London Infrastructure to identify capability gaps, introduce ISO 55001 principles and deliver change management to build a high‑performing culture.",
+   "lessons": null,
+   "outcome_quote": "Creating the right working culture and capabilities on London’s Elizabeth line before, during and after it went into operation has been recognised with a prestigious new award from the Institute of Asset Management.",
+   "results": [
+    {
+     "value": "Organisational Transformation Award",
+     "label": "Award",
+     "quote": "Creating the right working culture and capabilities on London’s Elizabeth line before, during and after it went into operation has been recognised with a prestigious new award from the Institute of Asset Management.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "consultant",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.mottmac.com/en-au/insights/transforming-the-elizabeth-line-by-prioritising-people-skills",
+   "publisher": "Mott MacDonald",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Transforming the Elizabeth Line by prioritising people skills | Mott MacDonald",
+     "publisher": "Mott MacDonald",
+     "url": "https://www.mottmac.com/en-au/insights/transforming-the-elizabeth-line-by-prioritising-people-skills",
+     "published_at": null,
+     "accessed_at": "2026-12-15",
+     "evidence": "consultant"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.343,
+   "score_reason": "Consultant-reported | 1 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "cs-2025-chongqing-rail-trans-rolling-stock-shunt-operation-planning-i",
+   "slug": "cs-2025-chongqing-rail-trans-rolling-stock-shunt-operation-planning-i",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Rolling stock shunt operation planning in urban rail transit depots with maintenance consideration",
+   "standfirst": "This study investigates the daily rolling stock shunt operation planning in a rail depot.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": 2025,
+   "published_at": "2025-02-02",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://ideas.repec.org/cgi-bin/twimage.cgi?a&eee:transb:v:199:y:2025:i:c:s0191261525001018",
+    "source": "og",
+    "credit": "Image: ideas.repec.org",
+    "credit_url": "https://ideas.repec.org/a/eee/transb/v199y2025ics0191261525001018.html",
+    "alt": "Rolling stock shunt operation planning in urban rail transit depots with maintenance consideration"
+   },
+   "status": "published",
+   "organisation": "Chongqing Rail Transit Line 3",
+   "partners": [],
+   "asset": "rail depot",
+   "technologies": [
+    "mixed integer linear programming",
+    "logic-based Benders decomposition",
+    "multi-layer directed graphs"
+   ],
+   "context": "Given the layout of a depot and the rolling stocks that arrive and depart within an operation day, the problem is to determine parking positions and conflict‑free shunting plans.",
+   "challenge": "The studied problem lies in determining the position where each rolling stock is parked, outside washed, and/or maintained, and the conflict‑free shunting plan of rolling stocks to move within a depot.",
+   "approach": "We transform the track‑circuits into multi‑layer directed graphs and formulate a mixed integer linear programming model, solved with a two‑stage decomposition using a logic‑based Benders algorithm with acceleration mechanisms.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [
+    {
+     "value": "8 s",
+     "label": "solution time",
+     "quote": "Computational results demonstrate that our best algorithm solves a real-life instance to optimality in approximately 8 s that is considerably shorter than the time of rail staffs to solve this instance manually, thus our approach can provide strong automatical computer-aided decision supports.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "other",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://ideas.repec.org/a/eee/transb/v199y2025ics0191261525001018.html",
+   "publisher": "ideas.repec.org",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Rolling stock shunt operation planning in urban rail transit depots with maintenance consideration",
+     "publisher": "ideas.repec.org",
+     "url": "https://ideas.repec.org/a/eee/transb/v199y2025ics0191261525001018.html",
+     "published_at": "2025-02-02",
+     "accessed_at": "2026-12-15",
+     "evidence": "other"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.303,
+   "score_reason": "Other source | 1 verified result(s) | 2025 | topic 0.33"
   },
   {
    "id": "cs-nd-alstom-maintenance-beyond-borders-supporting-tr",
@@ -3078,7 +4393,7 @@
     }
    ],
    "evidence": "vendor",
-   "corroborated": false,
+   "corroborated": true,
    "project_year": null,
    "url": "https://onebigcircle.co.uk/news/how-machine-learning-is-changing-the-way-we-inspect-the-railway",
    "publisher": "onebigcircle.co.uk",
@@ -3352,6 +4667,72 @@
    "score_reason": "Vendor-reported | 0 verified result(s) | 2025 | topic 0.33"
   },
   {
+   "id": "cs-2025-csx-transportation-how-csx-enhances-rail-safety-with-autono",
+   "slug": "cs-2025-csx-transportation-how-csx-enhances-rail-safety-with-autono",
+   "type": "case_study",
+   "subtype": null,
+   "title": "How CSX Enhances Rail Safety with Autonomous Drone Inspections",
+   "standfirst": "CSX Transportation uses autonomous drones to inspect rail infrastructure, improving safety and efficiency.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": 2025,
+   "published_at": "2025-03-22",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://cdn.sanity.io/images/vjj9kuff/production/be801bd94108327db458db1db566dfa34b476aa2-512x217.png?rect=50,0,413,217&w=1200&h=630&fm=jpg&q=80&fit=crop",
+    "source": "og",
+    "credit": "Image: flytbase.com",
+    "credit_url": "https://flytbase.com/case-studies/csx-autonomous-drone-rail-inspection",
+    "alt": "How CSX Enhances Rail Safety with Autonomous Drone Inspections"
+   },
+   "status": "published",
+   "organisation": "CSX Transportation",
+   "partners": [
+    "FlytBase",
+    "DJI",
+    "Phase One",
+    "Hextronics",
+    "CASIA G"
+   ],
+   "asset": null,
+   "technologies": [
+    "autonomous drones",
+    "DJI Matrice 350 RTK",
+    "Phase One P3 IXM 100 camera",
+    "FlytBase autonomous software",
+    "CASIA G detect-and-avoid",
+    "machine learning"
+   ],
+   "context": "CSX Transportation is a premier freight railroad serving the Eastern United States with a 20,000 route‑mile network across 26 states, Washington D.C., and parts of Canada.",
+   "challenge": "CSX faced safety risks to personnel, needed sub‑inch inspection precision, wanted to avoid operational disruption, and sought consistent defect detection.",
+   "approach": "CSX deployed an autonomous drone system using a DJI Matrice 350 RTK, Phase One P3 IXM 100 camera, FlytBase software, and CASIA G detect‑and‑avoid, integrated with GIS data and edge machine‑learning for defect detection.",
+   "lessons": null,
+   "outcome_quote": "The autonomous drone inspection system has delivered substantial benefits across multiple dimensions of CSX's operations:",
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://flytbase.com/case-studies/csx-autonomous-drone-rail-inspection",
+   "publisher": "flytbase.com",
+   "sources": [
+    {
+     "n": 1,
+     "title": "How CSX Enhances Rail Safety with Autonomous Drone Inspections | FlytBase",
+     "publisher": "flytbase.com",
+     "url": "https://flytbase.com/case-studies/csx-autonomous-drone-rail-inspection",
+     "published_at": "2025-03-22",
+     "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.27,
+   "score_reason": "Vendor-reported | 0 verified result(s) | 2025 | topic 0.33"
+  },
+  {
    "id": "cs-nd-hitachi-rail-spain-predictive-maintenance-with-advanc",
    "slug": "cs-nd-hitachi-rail-spain-predictive-maintenance-with-advanc",
    "type": "case_study",
@@ -3580,6 +4961,84 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.223,
    "score_reason": "Other source | 1 verified result(s) | 2008 | topic 0.33"
+  },
+  {
+   "id": "cs-nd-australian-rail-trac-predicting-rail-breaks-with-ai-at-artc",
+   "slug": "cs-nd-australian-rail-trac-predicting-rail-breaks-with-ai-at-artc",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Predicting Rail Breaks with AI at ARTC",
+   "standfirst": "The Australian Rail Track Corporation (ARTC) manages one of the most extensive and heavily utilised rail networks in the country, where safety and reliability are paramount.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Reliability Engineering"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Usambara_Railway_tracks.jpg",
+    "source": "stock",
+    "credit": "Photo: Jarod Burns, CC BY-SA 2.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=42368077",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "Usambara Railway tracks",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Folkestone%2C_Leas_Cliff_Funicular_railway%2C_tracks_and_lifts.jpg",
+      "source": "stock",
+      "credit": "Photo: Paul Bissegger, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=65385514",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Folkestone, Leas Cliff Funicular railway, tracks and lifts"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
+      "source": "stock",
+      "credit": "Photo: Trocaire, CC BY 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Australian Rail Track Corporation (ARTC)",
+   "partners": [
+    "insightfactory.ai"
+   ],
+   "asset": null,
+   "technologies": [
+    "deep learning",
+    "machine learning",
+    "ML Ops"
+   ],
+   "context": "ARTC operates a large, heavily used rail network in Australia and faces safety risks from rail breaks.",
+   "challenge": "Moving research predictive models into production at scale and at the operational frequency required for day‑to‑day use.",
+   "approach": "ARTC worked with insightfactory.ai to run a pilot that ingested diverse datasets and wrapped the deep‑learning models with full ML Ops on the Insight Factory platform, enabling deployment at the required cadence.",
+   "lessons": null,
+   "outcome_quote": "The rail break prediction pilot successfully demonstrated how complex deep learning ensemble models could be operationalised at scale on the Insight Factory platform.",
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://insightfactory.ai/insights/case-studies/artc-ai-services",
+   "publisher": "insightfactory.ai",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Predicting Rail Breaks with AI at ARTC | Case Study",
+     "publisher": "insightfactory.ai",
+     "url": "https://insightfactory.ai/insights/case-studies/artc-ai-services",
+     "published_at": null,
+     "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.21,
+   "score_reason": "Vendor-reported | 0 verified result(s) | year not stated | topic 0.33"
   },
   {
    "id": "cs-nd-goldschmidt-ai-powered-precision-automating-railway",
@@ -4500,21 +5959,13 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cross-section_of_Australian_dual-gauge_railway_track.tif",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Former_Railway_track_Vyso%C4%8Dany_%E2%80%93_T%C4%9B%C5%A1nov%2C_part_with_ties.JPG",
     "source": "stock",
-    "credit": "Photo: SCHolar44, Public domain",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107856536",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
-    "alt": "Cross-section of Australian dual-gauge railway track",
+    "credit": "Photo: Oprendek, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=9899460",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Former Railway track Vysočany – Těšnov, part with ties",
     "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Former_Railway_track_Vyso%C4%8Dany_%E2%80%93_T%C4%9B%C5%A1nov%2C_part_with_ties.JPG",
-      "source": "stock",
-      "credit": "Photo: Oprendek, CC BY-SA 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=9899460",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "alt": "Former Railway track Vysočany – Těšnov, part with ties"
-     },
      {
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Kunming_Hekou_Railway_tracks_east_of_Kunming_North_Station_-_P1340831.JPG",
       "source": "stock",
@@ -4522,6 +5973,14 @@
       "credit_url": "https://commons.wikimedia.org/w/index.php?curid=58655687",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "alt": "File:Kunming Hekou Railway tracks east of Kunming North Station - P1340831.JPG"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/01708jfSanta_Mesa_PNR_Station_Pandacan_Railway_tracks_Bridges_Manilafvf_10.jpg",
+      "source": "stock",
+      "credit": "Photo: Judgefloro, Public domain",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=58346869",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+      "alt": "01708jfSanta Mesa PNR Station Pandacan Railway tracks Bridges Manilafvf 10"
      }
     ]
    },
@@ -4546,16 +6005,16 @@
    "evidence": "press",
    "corroborated": false,
    "project_year": null,
-   "url": "https://railwaygazette.com/infrastructure/2025/08/13/resilience-transforming-track-maintenance-in-the-face-of-climate-change",
+   "url": "https://www.railwaygazette.com/infrastructure/2025/08/13/resilience-transforming-track-maintenance-in-the-face-of-climate-change",
    "publisher": "Railway Gazette International",
    "sources": [
     {
      "n": 1,
      "title": "Resilience: Transforming track maintenance in the face of climate change - Railway Gazette International",
      "publisher": "Railway Gazette International",
-     "url": "https://railwaygazette.com/infrastructure/2025/08/13/resilience-transforming-track-maintenance-in-the-face-of-climate-change",
+     "url": "https://www.railwaygazette.com/infrastructure/2025/08/13/resilience-transforming-track-maintenance-in-the-face-of-climate-change",
      "published_at": "2025-08-13",
-     "accessed_at": "2026-12-12",
+     "accessed_at": "2026-12-15",
      "evidence": "press"
     }
    ],
@@ -5170,6 +6629,155 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.26,
    "score_reason": "Independent press | 0 verified result(s) | year not stated | topic 0.00"
+  },
+  {
+   "id": "pu-nd-london-st-pancras-hi-london-st-pancras-highspeed-appoints-mot",
+   "slug": "pu-nd-london-st-pancras-hi-london-st-pancras-highspeed-appoints-mot",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "London St. Pancras Highspeed appoints Mott MacDonald as strategic partner on sustainable asset management framework",
+   "standfirst": "London St. Pancras Highspeed, the operator of the UK’s only high‑speed railway connecting London to the Channel Tunnel, has appointed Mott MacDonald as its sole strategic partner under a new sustainable asset management framework.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Physical Asset Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Schenker_truck_at_end_of_railway_track_0531.JPG",
+    "source": "stock",
+    "credit": "Photo: User:L.Willms, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=2814035",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Schenker truck at end of railway track 0531",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cross-section_of_Australian_dual-gauge_railway_track.tif",
+      "source": "stock",
+      "credit": "Photo: SCHolar44, Public domain",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107856536",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+      "alt": "Cross-section of Australian dual-gauge railway track"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Former_Railway_track_Vyso%C4%8Dany_%E2%80%93_T%C4%9B%C5%A1nov%2C_part_with_ties.JPG",
+      "source": "stock",
+      "credit": "Photo: Oprendek, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=9899460",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Former Railway track Vysočany – Těšnov, part with ties"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "London St. Pancras Highspeed",
+   "partners": [
+    "Mott MacDonald"
+   ],
+   "asset": "high‑speed railway",
+   "technologies": [],
+   "context": "London St. Pancras Highspeed operates the UK's only high‑speed railway to the Channel Tunnel.",
+   "challenge": null,
+   "approach": "Appointed Mott MacDonald as its sole strategic partner under a new sustainable asset management framework.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "evidence": "consultant",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.mottmac.com/en-us/news/london-st-pancras-highspeed-appoints-mott-macdonald-as-strategic-partner-on-sustainable-asset-management-framework",
+   "publisher": "Mott MacDonald",
+   "sources": [
+    {
+     "n": 1,
+     "title": "London St. Pancras Highspeed selects Mott MacDonald | Mott MacDonald",
+     "publisher": "Mott MacDonald",
+     "url": "https://www.mottmac.com/en-us/news/london-st-pancras-highspeed-appoints-mott-macdonald-as-strategic-partner-on-sustainable-asset-management-framework",
+     "published_at": null,
+     "accessed_at": "2026-12-15",
+     "evidence": "consultant"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.26,
+   "score_reason": "Consultant-reported | 0 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "pu-nd-mott-macdonald-transforming-the-elizabeth-line-by-prior",
+   "slug": "pu-nd-mott-macdonald-transforming-the-elizabeth-line-by-prior",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "Transforming the Elizabeth Line by prioritising people skills",
+   "standfirst": "The Elizabeth line is the UK’s first digital railway and operating it efficiently called for a different way of working.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": null,
+   "published_at": null,
+   "topics": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Usambara_Railway_tracks.jpg",
+    "source": "stock",
+    "credit": "Photo: Jarod Burns, CC BY-SA 2.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=42368077",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "Usambara Railway tracks",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Folkestone%2C_Leas_Cliff_Funicular_railway%2C_tracks_and_lifts.jpg",
+      "source": "stock",
+      "credit": "Photo: Paul Bissegger, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=65385514",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Folkestone, Leas Cliff Funicular railway, tracks and lifts"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
+      "source": "stock",
+      "credit": "Photo: Trocaire, CC BY 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Mott MacDonald",
+   "partners": [
+    "Rail for London Infrastructure"
+   ],
+   "asset": "Elizabeth line",
+   "technologies": [
+    "ISO 55001",
+    "digital railway"
+   ],
+   "context": "The Elizabeth line is the UK’s first digital railway. Mott MacDonald collaborated with Rail for London Infrastructure to address the challenges of operating this new digital asset.",
+   "challenge": "Operating the digital railway efficiently required a different way of working and highlighted capability gaps within the organisation.",
+   "approach": "Mott MacDonald worked with Rail for London Infrastructure to identify capability gaps and deliver change management, introducing the principles of the asset management standard ISO 55001 to provide a systematic approach to leadership, planning and information management.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "evidence": "consultant",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.mottmac.com/en-us/insights/transforming-the-elizabeth-line-by-prioritising-people-skills",
+   "publisher": "Mott MacDonald",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Transforming the Elizabeth Line by prioritising people skills | Mott MacDonald",
+     "publisher": "Mott MacDonald",
+     "url": "https://www.mottmac.com/en-us/insights/transforming-the-elizabeth-line-by-prioritising-people-skills",
+     "published_at": null,
+     "accessed_at": "2026-12-15",
+     "evidence": "consultant"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.26,
+   "score_reason": "Consultant-reported | 0 verified result(s) | year not stated | topic 0.33"
   },
   {
    "id": "pu-2025-deutsche-bahn-digitizing-infrastructure-at-hamburg-and",
