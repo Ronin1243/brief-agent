@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T12:46:09+00:00",
+ "built_at": "2026-12-15T13:00:04+00:00",
  "items": [
   {
    "id": "prorail-accelerates-sleeper-crack-inspection-with-ai-202612141556",
@@ -241,6 +241,72 @@
     ]
    },
    "approved_by": "MOHIDD"
+  },
+  {
+   "id": "tackling-autumn-low-adhesion-on-rail-networks-using-artifici-202612151259",
+   "slug": "tackling-autumn-low-adhesion-on-rail-networks-using-artifici-202612151259",
+   "type": "blog",
+   "format": "linkedin",
+   "title": "Tackling Autumn Low Adhesion on Rail Networks Using Artificial Intelligence",
+   "standfirst": "Network Rail uses an AI-driven seasonal intelligence platform to monitor and treat low adhesion caused by fallen leaves.",
+   "body": "Low adhesion from fallen leaves in autumn makes train wheels slip, causing delays and safety concerns [1].\n\nTo address this challenge, treatment trains were fitted with a GPS/4G device that streams data directly to an online platform [1]. An artificial intelligence system compares actual track treatment to the plan and flags missed sites for rapid action [1].\n\nPreviously, identifying exactly which sections of track had been treated and which had been missed relied on crew reports compiled after the service finished [1]. Using this AI-driven seasonal intelligence platform allows operators to monitor and treat low adhesion caused by leaves far more effectively [1]. Tackling low adhesion in this targeted manner helps provide fewer train delays alongside smoother, more reliable journeys [1].\n\nHow is your organisation using real-time data streaming and artificial intelligence to tackle seasonal asset management challenges?",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2026,
+   "published_at": null,
+   "topics": [],
+   "status": "in_review",
+   "evidence": null,
+   "publisher": "IMA Editorial",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Tackling leaves on the line with artificial intelligence",
+     "publisher": "Network Rail",
+     "url": "https://www.networkrail.co.uk/stories/tackling-leaves-on-the-line-with-artificial-intelligence",
+     "published_at": "2026-10-30",
+     "accessed_at": "2026-12-14",
+     "evidence": "operator",
+     "slug": "cs-2026-network-rail-tackling-leaves-on-the-line-with-artific"
+    }
+   ],
+   "checks": {
+    "invalid_refs": [],
+    "unknown_numbers": [],
+    "uncited_paragraphs": 1,
+    "citations": 6,
+    "ok": false
+   },
+   "model": "models/gemini-3.5-flash",
+   "created_at": "2026-12-15T12:59:50+00:00",
+   "image_query": "railway track treatment",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Pilatus_railway_track.jpg",
+    "source": "stock",
+    "credit": "Photo: Audrius Meskauskas, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=7340467",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Pilatus railway track",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/3_women_walk_along_old_railway_tracks_carrying_spear_grass_to_the_market_in_Pakwach%2C_Northern_Uganda.jpg",
+      "source": "stock",
+      "credit": "Photo: Jim Joel, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=89164973",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "3 women walk along old railway tracks carrying spear grass to the market in Pakwach, Northern Uganda"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Excavators_clearing_railway_tracks_two_days_after_the_rail_accident_near_Bahanaga_Bazar_Railway_station.jpg",
+      "source": "stock",
+      "credit": "Photo: BMphoto, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=132771238",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Excavators clearing railway tracks two days after the rail accident near Bahanaga Bazar Railway station"
+     }
+    ]
+   }
   }
  ]
 }
