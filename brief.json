@@ -1,147 +1,154 @@
 {
- "built_at": "2026-12-14T17:06:30+00:00",
+ "built_at": "2026-12-15T11:57:01+00:00",
  "items": [
   {
    "type": "brief",
    "title": "Today's brief",
-   "published_at": "2026-12-14",
-   "built_at": "2026-12-14T17:06:27+00:00",
-   "markdown": "# IMA Daily Intelligence Brief  \n**14 December 2026**\n\n## At a glance  \nA 513‑day scheduled preventive overhaul has brought South Korea’s Wolsong Unit 4 back online, underscoring the scale and discipline required for long‑term asset reliability. Across the private sector, firms are leveraging AI‑driven IT/OT integration and rapid inventory tools to tighten preventive‑maintenance loops in hundreds of sites. Condition‑monitoring pilots continue to demonstrate tangible reductions in unplanned failures for food‑processing equipment.\n\n---\n\n## Maintenance Management  \n\n**Wolsong Unit 4 Resumes Power Generation After 513‑Day Scheduled Preventive Maintenance… Reaches Normal Operating Power at 1 p.m. on Dec. 14**  \n아시아경제 | 14 December 2026  \n\nThe nuclear plant completed a year‑plus preventive overhaul and returned to full output on schedule.  \n\n*Why it matters:* Demonstrates the operational payoff of extensive, planned maintenance windows for high‑risk, high‑value assets.  \n\n[Read the original](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0a0h6MzRmcVZNR1B4Vm1LdUxjc2VCeFpTMTJMbjBNQURHUmRXaThOOGRDb3dIQmxsNzViUVh6RXlpZkhtWngxZnZiMWtfNTNoeWYtOXAwRDExcVRXQlNrYW1CZHY?oc=5)  \n\n**Enabling Preventive Maintenance Across 470 Retail Locations with a Rapid HVAC and Refrigeration Inventory**  \nCBIZ | 12 December 2026  \n\nA retailer deployed a fast‑track inventory audit to schedule HVAC and refrigeration preventive work across nearly five hundred stores, cutting inspection lead times dramatically.  \n\n*Why it matters:* Shows how inventory visibility can accelerate preventive‑maintenance planning at scale.  \n\n[Read the original](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcHJXcU9RWEJpWnd6aGhVUEktUGhIOFRRT3RjNWt5LUZpcDBJMGVuNlRpdEZ2ZHpaMGhya3VGY3lEVTd5NGNEQTd6QzQ4cjg5eHdGaDFrd1NMTml6UzB1VEEzV2NIdlJEdnZVVkhLeVBCTUVKeE96RTJtMzBrLVoxNFhITFZtYmpRQW5Eak9RX2d6RDh4WXZwMS11NVotT1p6TTBtNjd6NkxLdVVjYWF2TXhZWTJPRFJ4WV9FZDc5NUhSR0JON19UTHdObWV4eWYwWV9TT09FOHBNdHdiRE1z?oc=5)  \n\n**Using Maintenance Data and Scheduling Tools to Stay Ahead of Failures**  \nTechTimes.com | 9 December 2026  \n\nThe article highlights how a CMMS can turn work‑order history into a learning system, revealing hidden failure patterns such as early‑life seal defects and consistently hot motors after rebuilds.  \n\n*Why it matters:* Reinforces the strategic value of data‑rich CMMS for moving from routine tasks to predictive insight.  \n\n[Read the original](https://www.techtimes.com/articles/332413/20261209/josh-autenrieth-discusses-how-preventative-maintenance-helps-industrial-facilities-reduce-equipment.htm)  \n\n**6 Strategies to Align Operations and Maintenance Teams Around Reliability**  \nPlant Services | date not stated  \n\nThe piece frames operations as “deciders” and maintenance as “technical advisors,” urging maintenance to avoid becoming a bottleneck in reliability decisions.  \n\n*Why it matters:* Provides a practical framework for improving cross‑functional collaboration on reliability.  \n\n[Read the original](https://www.plantservices.com/planned-maintenance/reliability-centered-maintenance/article/55419465/6-strategies-to-align-operations-and-maintenance-teams-around-reliability)  \n\n**A Review of Modern Predictive Maintenance Technologies Currently in Use for Industry 4.0 Ready Mechatronics Systems**  \nspringerprofessional.de | 10 December 2026  \n\nThe review surveys current predictive‑maintenance tools—vibration analysis, infrared thermography, and AI‑based anomaly detection—tailored for Industry 4.0‑compatible equipment.  \n\n*Why it matters:* Offers a concise reference of technologies that can be evaluated for integration into existing maintenance programs.  \n\n[Read the original](https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3VzSV9RM3hUZjZvSk9weFZXY2RYRlNObTZ2VnVaRC1lNTY5Nkt3UFA0NjJRZHBhTDBPTDhETHowMDdQYkJHMEkwMzFJYzlwaTlYUjV3SzhkTkN2c0tQeWFhdXZLZHM4aFhsSWRvZ01NVlBRaDU2R0VxY2c5RmtoLWpxLUpodEdUUkxjdElsMlJCNFFNNTFmYnVfSTBuZV9qcmRIUVFfSzRhd3NrRjRmVmpR?oc=5)  \n\n---\n\n## Physical Asset Management  \n\n**Reliabilityweb Strategic Technology Roadmaps, IT/OT Alignment, and AI in Corporate Real Estate**  \nReliabilityweb | date not stated  \n\nThe article discusses breaking down legacy silos, aligning enterprise IT with OT, consolidating overlapping applications, and leveraging AI for structured insights across complex portfolios.  \n\n*Why it matters:* Highlights a strategic pathway for organizations to modernize asset‑management data flows and analytics.  \n\n[Read the original](https://reliabilityweb.com/en/reliability-radio/ai-in-enterprise)  \n\n**Reliable Plant Conference & Exhibition | June 14–17, 2027 | Mobile, Alabama**  \nReliable Plant | date not stated  \n\nThe upcoming four‑day event will feature training, culture & leadership sessions, and workshops on asset‑strategy alignment, maintenance optimization, and reliability best practices.  \n\n*Why it matters:* Provides a calendar opportunity for professionals to deepen expertise and network on emerging asset‑management practices.  \n\n[Read the original](https://conference.reliableplant.com)  \n\n**Reliabilityweb Announces 2026 Uptime Award and Innovation Impact Award Winners**  \nReliabilityweb | date not stated | **Vendor announcement**  \n\nThe awards recognize companies that have delivered measurable reductions in total cost of ownership through holistic, sustainable asset‑lifecycle management.  \n\n*Why it matters:* Spotlights peer‑validated examples of high‑impact reliability programs worth studying.  \n\n[Read the original](https://reliabilityweb.com/reliabilityweb-announces-2026-uptime-award-and-innovation-impact-award-winners)  \n\n**From Descriptive to Predictive: Evolving Your Asset Maintenance Strategy**  \nReliable Plant | date not stated  \n\nThe article argues that extending the life of aging assets without replacement pushes maintenance costs into operational budgets, creating a reactive cycle that is more expensive than strategic renewal.  \n\n*Why it matters:* Encourages a shift toward predictive strategies to break the costly “maintenance‑only” loop.  \n\n[Read the original](https://www.reliableplant.com/Read/33208/from-descriptive-to-predictive-evolving-your-asset-maintenance-strategy)  \n\n**Reliability Radio EP 385: Kyle Harding – Getting More Out of IBM Maximo with AppPoints, AI, and User Groups**  \nReliabilityweb | date not stated  \n\nThe podcast discusses how organizations often underutilize Maximo’s broader capabilities, such as AI‑driven work‑execution and spare‑parts management, by focusing only on immediate pain points.  \n\n*Why it matters:* Suggests practical ways to extract additional value from existing asset‑management platforms.  \n\n[Read the original](https://reliabilityweb.com/en/reliability-radio/inventory-optimization)  \n\n**This Key Measure of a Company’s Value Often Goes Overlooked**  \nMorningstar | 11 December 2026  \n\nThe piece warns investors against relying solely on book‑to‑market ratios, noting that physical plant assets remain a core component of corporate capital that is often undervalued.  \n\n*Why it matters:* Reminds asset managers that accurate valuation of physical assets influences financing and investment decisions.  \n\n[Read the original](https://www.morningstar.com/financial-advisors/this-key-measure-companys-value-often-goes-overlooked)  \n\n---\n\n## Facilities Management  \n\n**A Smarter Approach To HVAC Efficiency And Asset Life**  \nFacility Executive | date not stated  \n\nThe article compares three paths—maintenance, retrofit, or replacement—showing that targeted retrofits can restore performance and extend life without the cost of full replacement.  \n\n*Why it matters:* Provides a decision framework to evaluate HVAC interventions based on cost, efficiency, and sustainability.  \n\n[Read the original](https://www.facilityexecutive.com/magazine/columnists/hvac-factor/article/16580694/a-smarter-approach-to-hvac-efficiency-and-asset-life)  \n\n**Shalfa Facilities Management Awarded Contract For Porterage Support Services At All Ports Of Entry**  \nTradingView | 14 December 2026 | **Vendor announcement**  \n\nShalfa secured a contract to provide porterage services across all national ports of entry.  \n\n[Read the original](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNHFWb2w2cjZDam12NGdnSzZfYzI3U3BFQXUtYXlPTHpWWXVIMld0V3hiU3lqYWR6UDBlcXhDNERoQUtESmlEakFJMG1VSUlkTjJVTmtKMUhHX2k5M2YydnFnUl9jWkprb3BHMkszd09Wa3ZsR1E1cjFLWVl3eHZXbVZ1eFBKTjZqekdjREdnazUzSEc3VXJkV2JfWGhlbDYxWlBxcVlGb2NiMGxDOFJTeTRuVUFOek1seXdrMkR6dnpBOUdpUUIwQmM5NE1VYl82cnRqRXJtNWVJNXZFSkFVSkpoT2lybEdWMmtNS0FrV1U4d2tNWmo0UjlLdTA?oc=5)  \n\n**The Facility Manager's Role in Preventing Workplace Violence**  \nFacilitiesNet | date not stated  \n\nSummary not available from source.  \n\n[Read the original](https://www.facilitiesnet.com/emergencypreparedness/article/The-Facility-Managers-Role-in-Preventing-Workplace-Violence--21206)  \n\n---\n\n## Reliability Engineering  \n\n**Food Processing Company Benefits from Condition Monitoring Solution**  \nEngineering News | 10 December 2026  \n\nA food‑processing plant implemented a condition‑monitoring system that reduced unplanned downtime and extended equipment life.  \n\n*Why it matters:* Demonstrates tangible ROI from condition‑monitoring technologies in a high‑hygiene environment.  \n\n[Read the original](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUtjbWp2QUo5NUFiMHl3ZlFoS0d4UUVuYmdRVEVBVWVWcXNUSnVTT3RBcTNnSDE2UFppZXE3OWJuZHEtWWxBckxYWGhvMENWT0lEYVg4em4yWlU4QkhlTWRVdXYzRmlVcFUwZzRLUzdhWEo4MmRCbnZhU3BBZ29Cd0tEUi1jNjdhQWh0VnBrT0Q2SWFOT1RFMFRlSjhaZy1YSExRa0c0NkVkWHRIOGczdWhPcjZzZC1RckM0Vg?oc=5)  \n\n---\n\n## Themes  \n\n**Interpretation:** Items 1, 3, 6, 8, 9, 16 collectively illustrate a clear industry movement toward data‑driven preventive and predictive maintenance—leveraging CMMS analytics, rapid inventory, AI/IT‑OT integration, and condition‑monitoring hardware to shift from reactive to proactive reliability strategies.  \n\n---\n\n## Thin coverage  \n\n*Facilities Management* – limited new developments beyond HVAC decision guidance and a contract award.  \n\n---\n\n## Excluded  \n\n- **2** – Photo of sailors performing preventive maintenance; not a news development.  \n- **13** – Headline without substantive extract; insufficient information to report.  \n- **14** – Certification announcement; staff profile, not industry development.  \n- **15** – Vendor‑focused transformation story; promotional rather than independent news.",
+   "published_at": "2026-12-15",
+   "built_at": "2026-12-15T11:56:57+00:00",
+   "markdown": "# IMA Daily Intelligence Brief  \n**15 December 2026**\n\n## At a glance  \nPreventive and predictive maintenance are front‑and‑center across multiple sectors, from fleet operators to airlines and heavy industry. At the same time, sizable capital programmes are reshaping facilities—from a $9 M agriculture complex in Durham to a new aircraft bonding centre in Duluth—while sustainability drives solar installations and green manufacturing upgrades.\n\n---\n\n## Maintenance Management  \n\n**Reducing Fleet Operating Costs Through Preventive Maintenance**  \nGlobal Trade Magazine | 15 Dec 2026  \nSummary not available from source.  \n[Read the original](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHpPWFlsc3dxbFk2Rlh1TU1pMEgtcEFaSWFjT1N3YWJBcWZ2cUdDd0lhYXdmZFJScW83YlhBb3BoWklkZXlxVlhrTkM2cF92bWczXzRVNFp6Q1d5Y201WUhUcXVWQnJmby1KSTZxaExpQnJnck1yUWRxLXRNX2lLN1ZtRmVhT1VvNkYydmVCaWpuRWZLMVZxMg?oc=5)  \n\n**Marine Corps CBM+ Demo Shows Predictive Maintenance Gains for Ground Fleet**  \nExecutiveGov | 14 Dec 2026  \nSummary not available from source.  \n[Read the original](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGptWlgyN0JkekE5eE5aSjRhT2s0di1YUmlKWTFtWngteV9GekR5dW9SLXhXUEhsMl9BeEVXNmNQeGN1YnpBZE5XbkE2WENlRFN4NnFkX3Bwb0NWY0p4ZFBHd1ctY0NLVzYzVjllV3J4dHUyeUtMa0ZXaU1CejR2S2ZOTFJuV0xiUEE?oc=5)  \n\n**China’s GEM to cut Indonesian nickel output by 70% for maintenance**  \nMining.com | 14 Dec 2026  \nGEM will lower production at its Indonesian nickel project by roughly 70 % for 25 days starting 15 Dec to carry out preventive maintenance during the rainy season.  \n*Why it matters:* Extended shutdowns for maintenance can sharply reduce output, underscoring the need for careful production planning.  \n[Read the original](https://www.mining.com/web/chinas-gem-to-cut-indonesian-nickel-output-by-70-for-maintenance/)  \n\n**Emirates airline digitises onboard maintenance reporting process**  \nDeveloping Telecoms | 15 Dec 2026  \nEmirates has rolled out its in‑house eTechlog system, a handheld electronic technical log that enables real‑time maintenance reporting and faster issue resolution across its fleet.  \n*Why it matters:* Real‑time digital logs cut paperwork and accelerate fault handling, improving aircraft availability.  \n[Read the original](https://developingtelecoms.com/telecom-technology/telecom-devices-platforms/21281-emirates-airline-digitises-onboard-maintenance-reporting-process.html)  \n\n**Transportes crea una unidad para reforzar el mantenimiento preventivo en Rodalies y anticipar la reacción a las posibles incidencias en la red**  \nMinisterio de Transportes y Movilidad Sostenible | 15 Dec 2026  \nSummary not available from source.  \n[Read the original](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUUpXOGlmTk1xWEZZZmxCQmJwWUw0azdnYURRRXN6T0J0ZWZyYVItb05XTllLbE43azNYc1FBWTlBWmtrY1U5eldvVWF5Mm5fM3B3a29SZmo1Q1ZCSEU5TXkxRHJqeFZmZE9ocWtYS3l5bHlUbHgxQ2RJNDBrVFZaZG9Qc0lVYVVja3NOeTVGY0Y?oc=5)  \n\n**Banner Engineering's New Condition Monitoring Tech Enables Improved Predictive Maintenance**  \nIndustrial Equipment News | 09 Dec 2026  \nSummary not available from source.  \n[Read the original](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdzh6dmlmaVBZMEJ0T0JIQUFHcmxDQ29KaDVvWG9FZnpER0VBeDFXeEtFNW9iRjJoVUN3X0VjeHhwTWJxbjhFYXpraUFZMHF0SlZjRmhvaHZWQl9DdHhMQU5oWU5PUHFQbm1UelNpZGJvSGsxaDdVUGIyb2xhRU04TDFHZlRmMnlFX2ZRY1MwNUFCNzFqdS1mNDh2UHZQQVF4OVRnOWwyY0dEOEhwaTFDSFpxLU1tTHhzSlo5MnRQNkhwNG40Y3Nkc3hOUkRyRENXbmItZW5Fb3ZfYTdGMUJuZFFYZFZ0RzdyWFQ0UzB1aw?oc=5)  \n\n---\n\n## Facilities Management  \n\n**New $9M investment to transform Durham agriculture facilities**  \nAction News Now | 14 Dec 2026  \nDurham High School will receive $9 million to renovate its classroom building, add a state‑of‑the‑art mechanics shop, and construct a brand‑new livestock facility.  \n*Why it matters:* Modernised agricultural labs and workshops improve training outcomes and equipment reliability.  \n[Read the original](https://www.actionnewsnow.com/video/new-9m-investment-to-transform-durham-agriculture-facilities/video_56de5910-eed5-556d-af7e-3c2634c2cc35.html)  \n\n**Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility**  \nConstruction Dive | 11 Dec 2026  \nThe new Terrell State Hospital in North Texas is more than halfway complete, while Jacobs secured a design‑build‑operate‑maintain contract for a $372 million water‑treatment project in Oregon.  \n*Why it matters:* Large‑scale public‑sector projects drive demand for integrated FM and O&M services.  \n[Read the original](https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/)  \n\n**Top 80 Science and Technology Facility Construction Firms for 2026**  \nBuilding Design+Construction | 11 Dec 2026  \nThe 2026 Giants 400 Report lists Fluor, Turner Construction, Austin Industries, Skanska USA, Whiting‑Turner, Hensel Phelps, Gilbane, and Suffolk among the leading contractors for science and technology facilities.  \n*Why it matters:* Knowing the top S+T builders helps FM professionals target experienced partners for complex labs and research sites.  \n[Read the original](https://www.bdcnetwork.com/giants-400/article/55424722/top-80-science-and-technology-facility-construction-firms-for-2026)  \n\n**Visionstate Corp. Records an Advance with Facility Management Technology in the Spotlight**  \nkalkine.ca | 15 Dec 2026  \nSummary not available from source.  \n[Read the original](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQmJzSFpVRkFKTHNtaEM1aWhVOVRBQW94WHZyd0RucnVxNE9hYkZTcXBXZnpudEFzVWFWc3lMbHozTDV6bk1hTWd0VmdvTGVyRGtzd3AyTEk0Nzg5ZVNPRUU4MGZEaEl2dW9lZV9jVE4tcGp1aTlJX0FDODh5RnkyVmVUeEt1c3FseG93ZGNmekdJaTBJaXBkaVFyWDY5RXhOaFdjQ2RNSHcyX1FpTWt5UndKSjV0SzRDYWdfNnBrOEQ?oc=5)  \n\n**\"How to Prevent Voice Phishing\"... Seo‑gu Facilities Management Corporation Posts Safety Posters**  \n아시아경제 | 15 Dec 2026  \nSummary not available from source.  \n[Read the original](https://news.google.com/rss/articles/CBMibEFVX3lxTFB3Ymp2RVUyMlJOd1NzQXpwYmRwTmo4b3ZNaEQ0QWNoelprRTFqOENYcDdXbmN4RUd0aV9IZTM1WWNrRFBNUEJkR3NJclBoN1lwYjhtN3A4Z3E3bXFDeWh3RmFsR3Rpa1h4TEhTdQ?oc=5)  \n\n---\n\n## Operations Management  \n\n**Cirrus Opens Aircraft Bonding Center in Duluth – Company Announcement**  \nFinancial Times (markets.ft.com) | 14 Dec 2026  \nCirrus invested over $3 million in a 25,000‑sq‑ft Bonding Center at its Duluth headquarters, centralising composite sub‑assembly for multiple aircraft lines and streamlining production flow.  \n*Why it matters:* Consolidated bonding operations boost throughput and reduce handling errors in aerospace manufacturing.  \n[Read the original](https://markets.ft.com/data/announce/detail?dockey=600-202612141227BIZWIRE_USPRX____20261214_BW297458-1)  \n\n**People‑first culture drives operational excellence in complex chemical manufacturing**  \nIndian Chemical News | 15 Dec 2026  \nHarendra Singh Dagur, EVP of SRF Dahej, attributes the plant’s operational excellence to a people‑first culture that fosters engagement and continuous improvement.  \n*Why it matters:* Culture‑focused leadership can translate into higher reliability and lower downtime in high‑risk processes.  \n[Read the original](https://news.google.com/rss/articles/CBMitwJBVV95cUxOY3VXYVJVQlVGaVhaQ3RsSzRYM2tBa3hrUGdRNUNMNjQzaksySllxVjhQS2JNRVE4SGJ0SWc5TllJcktlNGs3VzZnYUZFb2NnWGRCbjYyZWlLeVRzejI1QUprYVEyMThKLVgxa1NBeENmYmFwNWFKS0dLdmVjZmY2UGU0emZaZmJKMEFaekRQZEVNVFFkSkZSTzFNZ0VGQmRxQzNJQV9yQnE5NzMzd190cExYS3hseDdnM1VPWEhPS3FzbXNyZmdhd2owemgxTkJWVVprYm1aOTJheEpzWUR1MXhYYUo1Q3JyV1JnWEpYaVVyY1p0cXRCeWxCeXVldVB4T2hESHU1ZnZKbUVqU252cXNsUWN3aGlZT01COGpKX3pIOVkxOFJsS2FTcmhZWTFwTld5cTREVdIBvgJBVV95cUxNY1M3eUtFSUdIUExZSmdHc0hJbVFnS1pqZU0wS04zNDliaW5EVmtIZ0M2eVF5WXdRTHBkZGFsd1NKdmZ3VHFwdjduQ0lKb3pDSExJNTFLZGxiOW5fX0psZHJRZ0Jld05jMWtRbHJaYlJfeUNtWXhCM2tBQWl2TGFUelhhZUZ1OUFKZXJEcEdCQVNGV2x6aW5WbG14cHlSbWtkOHJtRGdCUnNnS0p3Rzc5WUc0WWdKSERia1ZjOHdXTjB6aTU5aEcyTUlfWFN1Y29CMFpCVG5CVlN1bHcwRGs1TzVPUXJIV2ZkdU4yUTRCRjdMUHN2N01uUUpxRk9vZHdNMUZIVEdVVVgzbExzc1Q4VHd0UFhzU3lfV1hOVUF4MmwtQ1R4QUdNWE5EdUVlSktCMjBKVE1IMEd1QVd5Vmc?oc=5)  \n\n**Anondita Medicare Advances Green Manufacturing with Captive Solar Power Installation, Targeting 35 % Reduction in Energy Costs**  \nANI News | 15 Dec 2026  \nAnondita Medicare is installing a 743 kWp solar system at its Noida plant, expected to cut energy costs by about 35 % and improve overall operational efficiency.  \n*Why it matters:* On‑site renewable energy can significantly lower operating expenses and carbon footprints for manufacturers.  \n[Read the original](https://www.aninews.in/news/business/anondita-medicare-advances-green-manufacturing-with-captive-solar-power-installation-targeting-35-percent-reduction-in-energy-costs20261215144330/)  \n\n**PPG Appoints Jose Luis Josan as Vice President, Global Manufacturing – Company Announcement**  \nFinancial Times (markets.ft.com) | 14 Dec 2026 | Vendor announcement  \nPPG announced Jose Luis Josan will lead its global manufacturing organization from 31 Dec, focusing on accelerating operational excellence and strengthening capabilities.  \n[Read the original](https://markets.ft.com/data/announce/detail?dockey=600-202612140900BIZWIRE_USPRX____20261214_BW092250-1)  \n\n**KSP Inc. Expands Manufacturing Footprint from 250,000 sq ft. to 350,000 sq ft., Strengthening Its Manufacturing Capabilities in India**  \nANI News | 11 Dec 2026  \nKSP is increasing its Greater Noida facility by 100,000 sq ft to boost production capacity and operational efficiency.  \n*Why it matters:* Facility expansion can alleviate bottlenecks and support scaling of product lines.  \n[Read the original](https://www.aninews.in/news/business/ksp-inc-expands-manufacturing-footprint-from-250000-sq-ft-to-350000-sq-ft-strengthening-its-manufacturing-capabilities-in-india20261211140106/)  \n\n**Adrad Holdings (ASX:AHL): What Role Does Thailand Manufacturing Play in Its Expansion Plans?**  \nKalkine | 14 Dec 2026  \nSummary not available from source.  \n[Read the original](https://kalkine.com.au/news/industrials/adrad-holdings-asxahl-what-role-does-thailand-manufacturing-play-in-its-expansion-plans)  \n\n---\n\n## Reliability Engineering  \n\n**The Northeast is well‑prepared for expected winter electricity demand, NPCC finds**  \nPower‑Eng.com | 09 Dec 2026  \nThe NPCC’s assessment aligns with NERC’s 2026‑27 Winter Reliability Assessment, noting reduced spare operable capacity due to scheduled maintenance and deratings, but outlining procedures to mitigate risk.  \n*Why it matters:* Reliability planners must account for tighter capacity margins during winter peaks and schedule maintenance accordingly.  \n[Read the original](https://www.power-eng.com/gas/the-northeast-is-well-prepared-for-expected-winter-electricity-demand-npcc-finds)  \n\n---\n\n## Physical Asset Management  \n\n**GCAC Signs Memorandum of Understanding for Proposed Acquisition of Altavane Cybersecurity Intellectual Property and Technology**  \nTradingView News | 09 Dec 2026 | Vendor announcement  \nGCAC intends to acquire Altavane’s cybersecurity and digital‑trust technologies, encompassing AI‑driven predictive intelligence, blockchain‑based asset records, and robotics automation support.  \n[Read the original](https://www.tradingview.com/news/tmx_newsfile:e04dcd8bb094b:0-gcac-signs-memorandum-of-understanding-for-proposed-acquisition-of-altavane-cybersecurity-intellectual-property-and-technology)  \n\n---\n\n## Themes  \n\n**Interpretation:**  \n- *Predictive & preventive maintenance focus* – Items 1, 3, 6, 13, 15, 16 all highlight initiatives to shift maintenance from reactive to scheduled or condition‑based approaches, indicating a sector‑wide push for reliability gains.  \n- *Capital investment in facilities and sustainability* – Items 2, 5, 7, 12, 17 demonstrate significant spending on facility upgrades, new manufacturing spaces, and renewable energy, reflecting a broader trend toward modern, efficient, and greener asset bases.\n\n---\n\n## Excluded  \n\n- **The job isn’t finished at occupancy…** (Item 4) – The extract consists solely of privacy‑policy text; no substantive industry news.",
    "model": "groq:openai/gpt-oss-120b",
    "citations_ok": true,
    "sources": [
     {
      "n": 1,
-     "title": "Wolsong Unit 4 Resumes Power Generation After 513-Day Scheduled Preventive Maintenance... Reaches Normal Operating Power at 1 p.m. on Dec. 14 - 아시아경제",
+     "title": "Reducing Fleet Operating Costs Through Preventive Maintenance - Global Trade Magazine",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0a0h6MzRmcVZNR1B4Vm1LdUxjc2VCeFpTMTJMbjBNQURHUmRXaThOOGRDb3dIQmxsNzViUVh6RXlpZkhtWngxZnZiMWtfNTNoeWYtOXAwRDExcVRXQlNrYW1CZHY?oc=5",
-     "published_at": "2026-12-14"
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHpPWFlsc3dxbFk2Rlh1TU1pMEgtcEFaSWFjT1N3YWJBcWZ2cUdDd0lhYXdmZFJScW83YlhBb3BoWklkZXlxVlhrTkM2cF92bWczXzRVNFp6Q1d5Y201WUhUcXVWQnJmby1KSTZxaExpQnJnck1yUWRxLXRNX2lLN1ZtRmVhT1VvNkYydmVCaWpuRWZLMVZxMg?oc=5",
+     "published_at": "2026-12-15"
     },
     {
      "n": 2,
-     "title": "Delbert D. Black Sailors conduct preventive maintenance [Image 5 of 5] - DVIDS",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTIwU0NPWnFQbFlIRnJfSXhPM3ZtUFBkaWpvVDNuOF9HN2Z2aTlwclMyUzBWT2lOdnNibzN3VzB4ZzYtSUFtOUJXcURaZXBKeXNteVJ0Sks2U1Fvbm9mQWtfUXY2aXZUYnJtTUhsOVZZLW1fUVp1XzVZemZPV285NVNzTVR1cVdHY2xEcVVILUhwSUwwMDdPZjh3?oc=5",
-     "published_at": "2026-12-12"
-    },
-    {
-     "n": 3,
-     "title": "Enabling Preventive Maintenance Across 470 Retail Locations with a Rapid HVAC and Refrigeration Inventory - CBIZ",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcHJXcU9RWEJpWnd6aGhVUEktUGhIOFRRT3RjNWt5LUZpcDBJMGVuNlRpdEZ2ZHpaMGhya3VGY3lEVTd5NGNEQTd6QzQ4cjg5eHdGaDFrd1NMTml6UzB1VEEzV2NIdlJEdnZVVkhLeVBCTUVKeE96RTJtMzBrLVoxNFhITFZtYmpRQW5Eak9RX2d6RDh4WXZwMS11NVotT1p6TTBtNjd6NkxLdVVjYWF2TXhZWTJPRFJ4WV9FZDc5NUhSR0JON19UTHdObWV4eWYwWV9TT09FOHBNdHdiRE1z?oc=5",
-     "published_at": "2026-12-12"
-    },
-    {
-     "n": 4,
-     "title": "Reliabilityweb Strategic Technology Roadmaps, IT/OT Alignment, and AI in Corporate Real Estate",
-     "publisher": "Reliabilityweb",
-     "url": "https://reliabilityweb.com/en/reliability-radio/ai-in-enterprise",
-     "published_at": null
-    },
-    {
-     "n": 5,
-     "title": "Reliable Plant Conference & Exhibition | June 14–17, 2027 | Mobile, Alabama",
-     "publisher": "Reliable Plant",
-     "url": "https://conference.reliableplant.com",
-     "published_at": null
-    },
-    {
-     "n": 6,
-     "title": "Josh Autenrieth Discusses How Preventative Maintenance Helps Industrial Facilities Reduce Equipment Failures",
-     "publisher": "techtimes.com",
-     "url": "https://www.techtimes.com/articles/332413/20261209/josh-autenrieth-discusses-how-preventative-maintenance-helps-industrial-facilities-reduce-equipment.htm",
-     "published_at": "2026-12-09"
-    },
-    {
-     "n": 7,
-     "title": "A Smarter Approach To HVAC Efficiency And Asset Life | Facility Executive",
-     "publisher": "Facility Executive",
-     "url": "https://www.facilityexecutive.com/magazine/columnists/hvac-factor/article/16580694/a-smarter-approach-to-hvac-efficiency-and-asset-life",
-     "published_at": null
-    },
-    {
-     "n": 8,
-     "title": "6 strategies to align operations and maintenance teams around reliability | Plant Services",
-     "publisher": "Plant Services",
-     "url": "https://www.plantservices.com/planned-maintenance/reliability-centered-maintenance/article/55419465/6-strategies-to-align-operations-and-maintenance-teams-around-reliability",
-     "published_at": null
-    },
-    {
-     "n": 9,
-     "title": "A Review of Modern Predictive Maintenance Technologies Currently in Use for Industry 4.0 Ready Mechatronics Systems - springerprofessional.de",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3VzSV9RM3hUZjZvSk9weFZXY2RYRlNObTZ2VnVaRC1lNTY5Nkt3UFA0NjJRZHBhTDBPTDhETHowMDdQYkJHMEkwMzFJYzlwaTlYUjV3SzhkTkN2c0tQeWFhdXZLZHM4aFhsSWRvZ01NVlBRaDU2R0VxY2c5RmtoLWpxLUpodEdUUkxjdElsMlJCNFFNNTFmYnVfSTBuZV9qcmRIUVFfSzRhd3NrRjRmVmpR?oc=5",
-     "published_at": "2026-12-10"
-    },
-    {
-     "n": 10,
-     "title": "Reliabilityweb Announces 2026 Uptime Award and Innovation Impact Award Winners | Reliabilityweb.com",
-     "publisher": "Reliabilityweb",
-     "url": "https://reliabilityweb.com/reliabilityweb-announces-2026-uptime-award-and-innovation-impact-award-winners",
-     "published_at": null
-    },
-    {
-     "n": 11,
-     "title": "Shalfa Facilities Management Awarded Contract For Porterage Support Services At All Ports Of Entry - TradingView",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNHFWb2w2cjZDam12NGdnSzZfYzI3U3BFQXUtYXlPTHpWWXVIMld0V3hiU3lqYWR6UDBlcXhDNERoQUtESmlEakFJMG1VSUlkTjJVTmtKMUhHX2k5M2YydnFnUl9jWkprb3BHMkszd09Wa3ZsR1E1cjFLWVl3eHZXbVZ1eFBKTjZqekdjREdnazUzSEc3VXJkV2JfWGhlbDYxWlBxcVlGb2NiMGxDOFJTeTRuVUFOek1seXdrMkR6dnpBOUdpUUIwQmM5NE1VYl82cnRqRXJtNWVJNXZFSkFVSkpoT2lybEdWMmtNS0FrV1U4d2tNWmo0UjlLdTA?oc=5",
+     "title": "New $9M investment to transform Durham agriculture facilities - Action News Now",
+     "publisher": "actionnewsnow.com",
+     "url": "https://www.actionnewsnow.com/video/new-9m-investment-to-transform-durham-agriculture-facilities/video_56de5910-eed5-556d-af7e-3c2634c2cc35.html",
      "published_at": "2026-12-14"
     },
     {
+     "n": 3,
+     "title": "Marine Corps CBM+ Demo Shows Predictive Maintenance Gains for Ground Fleet - ExecutiveGov",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGptWlgyN0JkekE5eE5aSjRhT2s0di1YUmlKWTFtWngteV9GekR5dW9SLXhXUEhsMl9BeEVXNmNQeGN1YnpBZE5XbkE2WENlRFN4NnFkX3Bwb0NWY0p4ZFBHd1ctY0NLVzYzVjllV3J4dHUyeUtMa0ZXaU1CejR2S2ZOTFJuV0xiUEE?oc=5",
+     "published_at": "2026-12-14"
+    },
+    {
+     "n": 4,
+     "title": "The job isn’t finished at occupancy. What happens after handover matters. - Construction Dive",
+     "publisher": "Construction Dive",
+     "url": "https://www.constructiondive.com/spons/the-job-isnt-finished-at-occupancy-what-happens-after-handover-matters/875434/",
+     "published_at": "2026-12-14"
+    },
+    {
+     "n": 5,
+     "title": "Cirrus Opens Aircraft Bonding Center in Duluth – Company Announcement - Financial Times",
+     "publisher": "markets.ft.com",
+     "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612141227BIZWIRE_USPRX____20261214_BW297458-1",
+     "published_at": "2026-12-14"
+    },
+    {
+     "n": 6,
+     "title": "China’s GEM to cut Indonesian nickel output by 70% for maintenance - Mining.com",
+     "publisher": "mining.com",
+     "url": "https://www.mining.com/web/chinas-gem-to-cut-indonesian-nickel-output-by-70-for-maintenance/",
+     "published_at": "2026-12-14"
+    },
+    {
+     "n": 7,
+     "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility - Construction Dive",
+     "publisher": "Construction Dive",
+     "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
+     "published_at": "2026-12-11"
+    },
+    {
+     "n": 8,
+     "title": "Top 80 Science and Technology Facility Construction Firms for 2026 - Building Design + Construction",
+     "publisher": "Building Design+Construction",
+     "url": "https://www.bdcnetwork.com/giants-400/article/55424722/top-80-science-and-technology-facility-construction-firms-for-2026",
+     "published_at": "2026-12-11"
+    },
+    {
+     "n": 9,
+     "title": "Visionstate Corp. Records an Advance with Facility Management Technology in the Spotlight - kalkine.ca",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQmJzSFpVRkFKTHNtaEM1aWhVOVRBQW94WHZyd0RucnVxNE9hYkZTcXBXZnpudEFzVWFWc3lMbHozTDV6bk1hTWd0VmdvTGVyRGtzd3AyTEk0Nzg5ZVNPRUU4MGZEaEl2dW9lZV9jVE4tcGp1aTlJX0FDODh5RnkyVmVUeEt1c3FseG93ZGNmekdJaTBJaXBkaVFyWDY5RXhOaFdjQ2RNSHcyX1FpTWt5UndKSjV0SzRDYWdfNnBrOEQ?oc=5",
+     "published_at": "2026-12-15"
+    },
+    {
+     "n": 10,
+     "title": "\"How to Prevent Voice Phishing\"... Seo-gu Facilities Management Corporation Posts Safety Posters - 아시아경제",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3Ymp2RVUyMlJOd1NzQXpwYmRwTmo4b3ZNaEQ0QWNoelprRTFqOENYcDdXbmN4RUd0aV9IZTM1WWNrRFBNUEJkR3NJclBoN1lwYjhtN3A4Z3E3bXFDeWh3RmFsR3Rpa1h4TEhTdQ?oc=5",
+     "published_at": "2026-12-15"
+    },
+    {
+     "n": 11,
+     "title": "People-first culture drives operational excellence in complex chemical manufacturing: Harendra Singh Dagur, Executive VP, Site Head & Business Sustainability, SRF Dahej - Indian Chemical News",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOY3VXYVJVQlVGaVhaQ3RsSzRYM2tBa3hrUGdRNUNMNjQzaksySllxVjhQS2JNRVE4SGJ0SWc5TllJcktlNGs3VzZnYUZFb2NnWGRCbjYyZWlLeVRzejI1QUprYVEyMThKLVgxa1NBeENmYmFwNWFKS0dLdmVjZmY2UGU0emZaZmJKMEFaekRQZEVNVFFkSkZSTzFNZ0VGQmRxQzNJQV9yQnE5NzMzd190cExYS3hseDdnM1VPWEhPS3FzbXNyZmdhd2owemgxTkJWVVprYm1aOTJheEpzWUR1MXhYYUo1Q3JyV1JnWEpYaVVyY1p0cXRCeWxCeXVldVB4T2hESHU1ZnZKbUVqU252cXNsUWN3aGlZT01COGpKX3pIOVkxOFJsS2FTcmhZWTFwTld5cTREVdIBvgJBVV95cUxNY1M3eUtFSUdIUExZSmdHc0hJbVFnS1pqZU0wS04zNDliaW5EVmtIZ0M2eVF5WXdRTHBkZGFsd1NKdmZ3VHFwdjduQ0lKb3pDSExJNTFLZGxiOW5fX0psZHJRZ0Jld05jMWtRbHJaYlJfeUNtWXhCM2tBQWl2TGFUelhhZUZ1OUFKZXJEcEdCQVNGV2x6aW5WbG14cHlSbWtkOHJtRGdCUnNnS0p3Rzc5WUc0WWdKSERia1ZjOHdXTjB6aTU5aEcyTUlfWFN1Y29CMFpCVG5CVlN1bHcwRGs1TzVPUXJIV2ZkdU4yUTRCRjdMUHN2N01uUUpxRk9vZHdNMUZIVEdVVVgzbExzc1Q4VHd0UFhzU3lfV1hOVUF4MmwtQ1R4QUdNWE5EdUVlSktCMjBKVE1IMEd1QVd5Vmc?oc=5",
+     "published_at": "2026-12-15"
+    },
+    {
      "n": 12,
-     "title": "The Facility Manager's Role in Preventing Workplace Violence",
-     "publisher": "FacilitiesNet",
-     "url": "https://www.facilitiesnet.com/emergencypreparedness/article/The-Facility-Managers-Role-in-Preventing-Workplace-Violence--21206",
-     "published_at": "2026-12-08"
+     "title": "Anondita Medicare Advances Green Manufacturing with Captive Solar Power Installation, Targeting 35 Percent Reduction in Energy Costs - ANI News",
+     "publisher": "aninews.in",
+     "url": "https://www.aninews.in/news/business/anondita-medicare-advances-green-manufacturing-with-captive-solar-power-installation-targeting-35-percent-reduction-in-energy-costs20261215144330/",
+     "published_at": "2026-12-15"
     },
     {
      "n": 13,
-     "title": "Static or Compounding: How the Facilities Management Decision Has Changed Shape - Cushman & Wakefield",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTUhlNzg0SlNSX09LZ0xFUl85cTFYSDRrWG1YeXJHaFhrUGIyY0REVmstQTdjWnNpb01ORUpiMG1CNEZZNTJtWUtjZjBHQ1pHVHRDREVwcGdyNVRySTVOdzBBZ1VETG9PeDVyTEhoRHFIbDRkZlJ2WUxpa1FUZFV5VlhBa3JOYVo1R0JFUlFEb2NIUDVWLUJVZGlmcDdJNTYyX0w4WElEamE3YVU?oc=5",
-     "published_at": "2026-12-10"
+     "title": "Emirates airline digitises onboard maintenance reporting process - Developing Telecoms",
+     "publisher": "developingtelecoms.com",
+     "url": "https://developingtelecoms.com/telecom-technology/telecom-devices-platforms/21281-emirates-airline-digitises-onboard-maintenance-reporting-process.html",
+     "published_at": "2026-12-15"
     },
     {
      "n": 14,
-     "title": "Cary Hester of Carolina Classic Fair Earns Institute of Fair Management Facilities Management Certification - YES! Weekly",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaEpodHVSZnN0VXhyWkN2ck8tRjF3T09laDhMU19YT1lkdnhERE9tZDFPUTBQWGg0Y1o4OXRaTEpDdkZneTlYRVpqaHFkemNfYlA5anBIbmthVlV4UnAyaXBVSlo2LUIySmw1U1c3bVYyRU1tU1RHVkVUcENyOTVON1IwS2tXSnJhNE4yTXdNeFBXQ3NFOHNsLXVkOXhQTTlFd3EwejJqVzlzZ3lMc0N2U2RPYWlvLV80Z2diQ1c4OWd6REhPRnNfQ0RnSzNYY3d5bWNpQ2E3ZW1LUkRnRFJGTlJYVkIyN2RPR0lGdUkycW9IUldMcE9Ic25lS0xaODB4cVl2ckJlMkdmb2UtVDFBbFFqWkJKVHM?oc=5",
-     "published_at": "2026-12-10"
+     "title": "PPG Appoints Jose Luis Josan as Vice President, Global Manufacturing – Company Announcement - Financial Times",
+     "publisher": "markets.ft.com",
+     "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612140900BIZWIRE_USPRX____20261214_BW092250-1",
+     "published_at": "2026-12-14"
     },
     {
      "n": 15,
-     "title": "Interarch transforms pre-engineered steel building operations with SAP S/4HANA - DXC Technology",
+     "title": "Transportes crea una unidad para reforzar el mantenimiento preventivo en Rodalies y anticipar la reacción a las posibles incidencias en la red - Ministerio de Transportes y Movilidad Sostenible",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbnNiQnJRcWJ5U1VhVU1heFZheVpGT2VqVWx3akNNTURnRFVkZXZJcHlLckFNODZwSHpndnNaQTFsazBrV1dKWTNlV1JnTEtNODlja3RxN2ZDcjFVSU1QdGJEaEszSkJiN3hQY1luVFRIdmlKZllJT09EYnpVMW9iUDdfNA?oc=5",
-     "published_at": "2026-12-10"
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUUpXOGlmTk1xWEZZZmxCQmJwWUw0azdnYURRRXN6T0J0ZWZyYVItb05XTllLbE43azNYc1FBWTlBWmtrY1U5eldvVWF5Mm5fM3B3a29SZmo1Q1ZCSEU5TXkxRHJqeFZmZE9ocWtYS3l5bHlUbHgxQ2RJNDBrVFZaZG9Qc0lVYVVja3NOeTVGY0Y?oc=5",
+     "published_at": "2026-12-15"
     },
     {
      "n": 16,
-     "title": "Food processing company benefits from condition monitoring solution - Engineering News",
+     "title": "Banner Engineering's New Condition Monitoring Tech Enables Improved Predictive Maintenance - Industrial Equipment News",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUtjbWp2QUo5NUFiMHl3ZlFoS0d4UUVuYmdRVEVBVWVWcXNUSnVTT3RBcTNnSDE2UFppZXE3OWJuZHEtWWxBckxYWGhvMENWT0lEYVg4em4yWlU4QkhlTWRVdXYzRmlVcFUwZzRLUzdhWEo4MmRCbnZhU3BBZ29Cd0tEUi1jNjdhQWh0VnBrT0Q2SWFOT1RFMFRlSjhaZy1YSExRa0c0NkVkWHRIOGczdWhPcjZzZC1RckM0Vg?oc=5",
-     "published_at": "2026-12-10"
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdzh6dmlmaVBZMEJ0T0JIQUFHcmxDQ29KaDVvWG9FZnpER0VBeDFXeEtFNW9iRjJoVUN3X0VjeHhwTWJxbjhFYXpraUFZMHF0SlZjRmhvaHZWQl9DdHhMQU5oWU5PUHFQbm1UelNpZGJvSGsxaDdVUGIyb2xhRU04TDFHZlRmMnlFX2ZRY1MwNUFCNzFqdS1mNDh2UHZQQVF4OVRnOWwyY0dEOEhwaTFDSFpxLU1tTHhzSlo5MnRQNkhwNG40Y3Nkc3hOUkRyRENXbmItZW5Fb3ZfYTdGMUJuZFFYZFZ0RzdyWFQ0UzB1aw?oc=5",
+     "published_at": "2026-12-09"
     },
     {
      "n": 17,
-     "title": "From descriptive to predictive: Evolving your asset maintenance strategy | Reliable Plant",
-     "publisher": "Reliable Plant",
-     "url": "https://www.reliableplant.com/Read/33208/from-descriptive-to-predictive-evolving-your-asset-maintenance-strategy",
-     "published_at": null
+     "title": "KSP Inc. Expands Manufacturing Footprint from 250,000 Sq. Ft. to 350,000 Sq. Ft., Strengthening Its Manufacturing Capabilities in India - ANI News",
+     "publisher": "aninews.in",
+     "url": "https://www.aninews.in/news/business/ksp-inc-expands-manufacturing-footprint-from-250000-sq-ft-to-350000-sq-ft-strengthening-its-manufacturing-capabilities-in-india20261211140106/",
+     "published_at": "2026-12-11"
     },
     {
      "n": 18,
-     "title": "Reliability Radio EP 385: Kyle Harding | Reliabilityweb.com",
-     "publisher": "Reliabilityweb",
-     "url": "https://reliabilityweb.com/en/reliability-radio/inventory-optimization",
-     "published_at": null
+     "title": "Adrad Holdings (ASX:AHL): What Role Does Thailand Manufacturing Play in Its Expansion Plans? - Kalkine",
+     "publisher": "kalkine.com.au",
+     "url": "https://kalkine.com.au/news/industrials/adrad-holdings-asxahl-what-role-does-thailand-manufacturing-play-in-its-expansion-plans",
+     "published_at": "2026-12-14"
     },
     {
      "n": 19,
-     "title": "This Key Measure of a Company’s Value Often Goes Overlooked | Morningstar",
-     "publisher": "morningstar.com",
-     "url": "https://www.morningstar.com/financial-advisors/this-key-measure-companys-value-often-goes-overlooked",
-     "published_at": "2026-12-11"
+     "title": "The Northeast is well-prepared for expected winter electricity demand, NPCC finds",
+     "publisher": "power-eng.com",
+     "url": "https://www.power-eng.com/gas/the-northeast-is-well-prepared-for-expected-winter-electricity-demand-npcc-finds",
+     "published_at": "2026-12-09"
+    },
+    {
+     "n": 20,
+     "title": "GCAC Signs Memorandum of Understanding for Proposed Acquisition of Altavane Cybersecurity Intellectual Property and Technology — TradingView News",
+     "publisher": "tradingview.com",
+     "url": "https://www.tradingview.com/news/tmx_newsfile:e04dcd8bb094b:0-gcac-signs-memorandum-of-understanding-for-proposed-acquisition-of-altavane-cybersecurity-intellectual-property-and-technology",
+     "published_at": "2026-12-09"
     }
    ]
   }
