@@ -8059,5 +8059,352 @@
   },
   "model": "groq:openai/gpt-oss-120b",
   "at": "2026-12-15T11:53:32+00:00"
+ },
+ "blog.bentley.com/software/yii-winner-pt-kereta-api-achieves-new-levels-of-efficiency-with-data-driven-rail-maintenance": {
+  "data": {
+   "kind": "case_study",
+   "reason": "",
+   "organisation": "PT Kereta Api Indonesia (Persero)",
+   "partners": [
+    "Bentley Systems"
+   ],
+   "country": "Indonesia",
+   "asset": "rail network",
+   "technologies": [
+    "AssetWise Linear Analytics",
+    "iTwin Experience",
+    "OpenRail Designer",
+    "ProjectWise"
+   ],
+   "title": "PT Kereta Api Indonesia Achieves New Levels of Efficiency",
+   "standfirst": "PT KAI modernizes 7,000 kilometers of rail with AI‑powered predictive maintenance, cutting maintenance time and improving efficiency by up to 40%.",
+   "context": "PT Kereta Api Indonesia operates a 7,000‑kilometer national railway network and relied on manual, siloed asset management processes.",
+   "challenge": "The organization faced inefficient manual processes and third‑party solutions that created data silos, limiting reliability, safety and cost efficiency.",
+   "approach": "PT KAI implemented Bentley’s AssetWise Linear Analytics together with iTwin Experience, OpenRail Designer and ProjectWise to centralize data from IoT sensors, inspections and maintenance systems, enabling AI‑driven predictive maintenance.",
+   "lessons": null,
+   "outcome_quote": "Real-time monitoring and AI-powered failure prediction have reduced track maintenance time by 2-4 hours per segment, resulting in an efficiency improvement of up to 40%.",
+   "results": [
+    {
+     "value": "up to 40%",
+     "label": "efficiency improvement",
+     "quote": "resulting in an efficiency improvement of up to 40%."
+    },
+    {
+     "value": "2-4 hours per segment",
+     "label": "maintenance time reduction",
+     "quote": "reduced track maintenance time by 2-4 hours per segment"
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-15T11:58:45+00:00",
+  "html_date": ""
+ },
+ "ibm.com/case-studies/dutch-railways": {
+  "data": {
+   "kind": "case_study",
+   "reason": "Meets all four case‑study criteria (named organisation, problem, action, measured outcome)",
+   "organisation": "Dutch Railways",
+   "partners": [
+    "IBM",
+    "Microsoft",
+    "Red Hat"
+   ],
+   "country": "Netherlands",
+   "asset": "IBM Maximo Application Suite",
+   "technologies": [
+    "IBM Maximo Application Suite",
+    "Microsoft Azure",
+    "Azure SQL Managed Instance",
+    "API‑first architecture"
+   ],
+   "title": "Dutch Railways modernizes maintenance with IBM Maximo",
+   "standfirst": "Dutch Railways upgraded from Maximo 7.6 to Maximo Application Suite 9.0, migrated to Microsoft Azure and redesigned integrations, achieving a 50% reduction in total run cost.",
+   "context": "Dutch Railways runs a business‑critical maintenance operation for 700+ trains and around one million passengers daily, requiring reliable, regulated rolling‑stock upkeep.",
+   "challenge": "The challenge was to move from Maximo 7.6 to IBM Maximo Application Suite 9.0 while modernizing the broader IT foundation without disrupting daily rail operations.",
+   "approach": "They executed a four‑in‑one transformation: upgrade to Maximo Application Suite, migrate on‑premises infrastructure to Microsoft Azure, shift from Oracle to Azure SQL Managed Instance, and redesign integrations using an API‑first architecture.",
+   "lessons": null,
+   "outcome_quote": "By moving Maximo to Microsoft Azure, Dutch Railways reduced total run cost by 50% while improving the scalability and resilience of its IT foundation.",
+   "results": [
+    {
+     "value": "50% lower total run cost",
+     "label": "total run cost reduction",
+     "quote": "50% lower total run cost with a more scalable and resilient IT foundation"
+    },
+    {
+     "value": "30+ integrations",
+     "label": "integrations",
+     "quote": "30+ integrations to connect planning, operations, and enterprise systems"
+    },
+    {
+     "value": "5-hour production cutover",
+     "label": "cutover time",
+     "quote": "5-hour production cutover of the maintenance platform with minimal disruption"
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-15T11:58:51+00:00",
+  "html_date": "2026-07-15"
+ },
+ "press.siemens.com/global/en/pressrelease/siemens-complete-first-milestone-modernizing-taiwans-railway-system": {
+  "data": {
+   "kind": "case_study",
+   "reason": "",
+   "organisation": "Taiwan Railways Corporation",
+   "partners": [
+    "Siemens Mobility"
+   ],
+   "country": "Taiwan",
+   "asset": "electronic interlocking",
+   "technologies": [
+    "Trackguard Westrace Mk II microprocessor‑based interlocking system",
+    "digital services",
+    "predictive maintenance"
+   ],
+   "title": "Siemens completes first milestone in modernizing Taiwan’s railway system",
+   "standfirst": "Siemens and Taiwan Railways Corporation commissioned the first electronic interlocking at Hukou Station, marking the first of 68 stations upgraded.",
+   "context": "Taiwan Railways Corporation is modernising 450 km of its rail network, replacing relay interlocking with electronic interlocking across 68 stations.",
+   "challenge": "The existing relay‑based interlocking systems needed replacement to improve punctuality, capacity and maintenance efficiency.",
+   "approach": "Siemens supplied its Trackguard Westrace Mk II electronic interlocking, performed extensive functional and safety testing, and commissioned the system at Hukou Station as the technical blueprint for the remaining stations.",
+   "lessons": null,
+   "outcome_quote": "Following the successful commissioning of Hukou Station, the first of a total of 68 stations has now been migrated from existing relay interlocking systems to modern electronic interlocking (EI) technology.",
+   "results": [
+    {
+     "value": "1",
+     "label": "stations migrated",
+     "quote": "Following the successful commissioning of Hukou Station, the first of a total of 68 stations has now been migrated from existing relay interlocking systems to modern electronic interlocking (EI) technology."
+    }
+   ],
+   "published_date": "2026-11-27",
+   "published_date_quote": "27 November 2026",
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-15T11:58:57+00:00"
+ },
+ "news.hitachirail.com/hitachi-awarded-contract-extension-to-maintain-scotlands-best-performing-fleet-3380437": {
+  "data": {
+   "kind": "case_study",
+   "reason": "Contains a named organisation (Hitachi Rail), a starting point (need to maintain and improve performance of the Class 385 fleet), description of what was done (maintenance contract extension with service improvements and digital solutions), and measured outcomes (reliability, journey numbers, carbon reduction).",
+   "organisation": "Hitachi Rail",
+   "partners": [
+    "ScotRail",
+    "Transport Scotland",
+    "Network Rail"
+   ],
+   "country": "Scotland",
+   "asset": "Class 385 electric commuter fleet",
+   "technologies": [
+    "HMAX"
+   ],
+   "title": "Hitachi awarded contract extension to maintain Scotland’s best performing fleet",
+   "standfirst": "Hitachi secured a seven‑year contract extension from ScotRail to maintain the 100 % electric Class 385 fleet, reinforcing its role as a strategic partner on Scotland’s railway.",
+   "context": "ScotRail’s Class 385 fleet is the most reliable in the UK, delivering over 7.5 million journeys annually and cutting carbon emissions on the Glasgow‑Edinburgh line by 82 % each year.",
+   "challenge": "ScotRail needed to keep its growing electric commuter fleet operating at peak performance while supporting rising passenger demand and environmental targets.",
+   "approach": "Hitachi will provide heavy and light maintenance, introduce an improved service‑quality regime, invest in depot upgrades and digital solutions such as the HMAX asset‑monitoring platform.",
+   "lessons": null,
+   "outcome_quote": "The ScotRail Express fleet is currently 4.5 times more reliable than the UK industry average, making it the most reliable fleet with over 50 units.",
+   "results": [
+    {
+     "value": "4.5 times",
+     "label": "Reliability vs UK industry average",
+     "quote": "The ScotRail Express fleet is currently 4.5 times more reliable than the UK industry average, making it the most reliable fleet with over 50 units."
+    },
+    {
+     "value": "more than 7.5 million",
+     "label": "Customer journeys in 2024/25",
+     "quote": "During 2024/25, more than 7.5 million customer journeys have been made on class 385 trains between Edinburgh and Glasgow – an increase of five per cent on 2023/24."
+    },
+    {
+     "value": "82 %",
+     "label": "Annual carbon‑emission reduction on Glasgow‑Edinburgh line",
+     "quote": "ScotRail estimates that the Class 385s have reduced carbon emissions on the mainline between Glasgow and Edinburgh by 82 per cent each year, or 25,208,20 kgCO2e, compared to the diesel trains they replaced."
+    }
+   ],
+   "published_date": "2025-04-10",
+   "published_date_quote": "London, April 10, 2025:",
+   "project_year": "2025",
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-15T11:59:04+00:00"
+ },
+ "nttdata.com/en-ca/insights/case-studies/gysev-transforms-rail-maintenance-with-ai": {
+  "data": {
+   "kind": "case_study",
+   "reason": "",
+   "organisation": "GYSEV",
+   "partners": [
+    "NTT DATA",
+    "Dell Technologies",
+    "NVIDIA"
+   ],
+   "country": "Hungary",
+   "asset": null,
+   "technologies": [
+    "video",
+    "LiDAR",
+    "AI",
+    "cameras",
+    "3D scanners",
+    "digital twin",
+    "Dell Technologies",
+    "NVIDIA",
+    "VMware"
+   ],
+   "title": "GYSEV transforms rail maintenance with AI",
+   "standfirst": "GYSEV uses video, LiDAR and AI to optimize track maintenance operations",
+   "context": "Rail companies need regular maintenance of tracks and surrounding areas, requiring precise identification of objects and prediction of potential shifts to avoid hazards and service disruptions.",
+   "challenge": "Manual inspections, disconnected AI systems and high data transfer costs were limiting GYSEV’s ability to maintain its rail network efficiently.",
+   "approach": "Standardized AI infrastructure using Dell Technologies, NVIDIA and VMware hardware, processed high‑speed sensor data on‑premises to create digital twins and consolidate AI initiatives.",
+   "lessons": null,
+   "outcome_quote": "The new infrastructure cut costs, reduced maintenance time, prevented delays, improved safety and strengthened long-term planning.",
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-15T11:59:33+00:00",
+  "html_date": ""
+ },
+ "konux.com/driving-cultural-and-operational-change-in-rail-through-digital-transformation": {
+  "data": {
+   "kind": "case_study",
+   "reason": "Contains a named organisation (Network Rail), a clear problem (trust and governance in adopting AI‑driven condition monitoring), description of what was done (KONUX Customer Success team worked with route teams to translate analytics and establish processes), and stated outcomes (improved asset availability, fewer unplanned interventions, etc.).",
+   "organisation": "Network Rail",
+   "partners": [
+    "KONUX"
+   ],
+   "country": null,
+   "asset": null,
+   "technologies": [
+    "AI-driven solutions",
+    "condition monitoring",
+    "IoT-enabled condition monitoring",
+    "KONUX Switch"
+   ],
+   "title": "Driving Cultural and Operational Change in Rail Through Digital Transformation",
+   "standfirst": "Network Rail partnered with KONUX to shift from time‑based, reactive maintenance to AI‑driven, condition‑based operations, focusing on cultural and organisational change.",
+   "context": "Railways have traditionally relied on scheduled maintenance and reactive fixes, making digital transformation challenging.",
+   "challenge": "The main challenge was building trust in AI‑generated alerts and establishing governance for data‑driven decision‑making.",
+   "approach": "KONUX’s Customer Success team worked alongside route teams to translate analytics into understandable, actionable insights and to define escalation paths and decision rights.",
+   "lessons": "The broader lesson is clear. Successful digital transformation in rail is driven as much by people and process as by technology.",
+   "outcome_quote": "Improved asset availability, fewer unplanned interventions, and more informed investment decisions are not the result of deployment alone.",
+   "results": [
+    {
+     "value": null,
+     "label": null,
+     "quote": "Improved asset availability, fewer unplanned interventions, and more informed investment decisions are not the result of deployment alone."
+    },
+    {
+     "value": null,
+     "label": null,
+     "quote": "Routes are moving away from purely time-based or reactive maintenance approaches and introducing clearer decision rules, more proactive intervention planning, and greater consistency in how assets are assessed and prioritised."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-15T11:59:46+00:00",
+  "html_date": ""
+ },
+ "skf.com/us/news-and-events/news/2017/2017-Jun-19-deutsche-bahns-new-trains-run-more-efficiently-and-longer-with-advanced-technologies-from-skf": {
+  "data": {
+   "kind": "case_study",
+   "reason": "",
+   "organisation": "SKF",
+   "partners": [
+    "Siemens",
+    "Bombardier"
+   ],
+   "country": "Germany",
+   "asset": "ICE-4 passenger train",
+   "technologies": [
+    "tapered roller bearing unit with integrated sensors",
+    "low‑friction taper roller bearings",
+    "specially modified deep groove ball bearing"
+   ],
+   "title": "SKF Enables Deutsche Bahn ICE-4 Trains to Run More Efficiently",
+   "standfirst": "SKF supplied advanced bearing and sensor technologies for Deutsche Bahn’s new ICE‑4 high‑speed trains, improving efficiency and extending maintenance intervals.",
+   "context": "Deutsche Bahn commissioned a new generation of ICE‑4 passenger trains to serve its long‑distance network, requiring high speed, reliability and low operating costs.",
+   "challenge": "The trains needed to operate at 250 kph while meeting strict safety criteria, maximizing energy efficiency and achieving long maintenance intervals, with bearing life targets of millions of kilometres.",
+   "approach": "SKF developed specialised tapered roller bearing units with integrated dual sensors, low‑friction bearings for gearboxes, and conducted extensive virtual and physical testing, including 800,000 km prototype runs.",
+   "lessons": null,
+   "outcome_quote": "During the customer’s test cycle, we could show that our low‑friction bearing operated at a temperature almost 30 degrees lower than a conventional bearing.",
+   "results": [
+    {
+     "value": "3,3 million km",
+     "label": "calculated bearing life",
+     "quote": "The customer specifications required a calculated bearing life of 3,3 million km."
+    },
+    {
+     "value": "30 degrees lower",
+     "label": "temperature reduction",
+     "quote": "During the customer’s test cycle, we could show that our low‑friction bearing operated at a temperature almost 30 degrees lower than a conventional bearing."
+    },
+    {
+     "value": "800,000 km",
+     "label": "prototype test run distance",
+     "quote": "Prototype bearing units were mounted in real ICE-4 axleboxes and ran for the equivalent of 800,000 km, during which the bearing temperature and performance was closely monitored."
+    },
+    {
+     "value": "1.65 million km",
+     "label": "motor bogie bearing service interval",
+     "quote": "the motor bogies had even more stringent durability requirements, with customer specifying 1.65 million km before bearing service."
+    }
+   ],
+   "published_date": "2017-06-19",
+   "published_date_quote": "Date 19 June 2017 • 12:10 CET",
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-15T12:00:27+00:00"
+ },
+ "stadlerrail.com/api/docs/9a48da5edc/2018_0615_media_release_annual_media_conference_en_without_link.pdf": {
+  "data": {
+   "kind": "news",
+   "reason": "The page is a corporate media release announcing headcount growth and financial results; it does not describe a specific problem, intervention and measured result for a project, so it does not meet the case‑study criteria.",
+   "organisation": "Stadler",
+   "partners": [],
+   "country": "Switzerland",
+   "asset": null,
+   "technologies": [],
+   "title": "Headcount at Stadler grows to over 7,600",
+   "standfirst": "Stadler reports that its employee count rose to more than 7,600 in the 2017 financial year, the highest in its history.",
+   "context": "After the 2015 Swiss franc shock, Stadler emerged strengthened and recorded a successful 2017 with high order intake and no redundancies.",
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": "The number of employees rose to more than 7,600 in the 2017 financial year.",
+   "results": [
+    {
+     "value": "more than 7,600",
+     "label": "headcount",
+     "quote": "The number of employees rose to more than 7,600 in the 2017 financial year."
+    }
+   ],
+   "published_date": "2018-06-15",
+   "published_date_quote": "15 June 2018",
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-15T12:00:37+00:00"
  }
 }
