@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T17:15:11+00:00",
+ "built_at": "2026-12-15T12:45:15+00:00",
  "items": [
   {
    "id": "prorail-accelerates-sleeper-crack-inspection-with-ai-202612141556",
@@ -154,6 +154,74 @@
     ]
    },
    "approved_by": "MOHIDD"
+  },
+  {
+   "id": "automated-machine-learning-system-for-railway-asset-monitori-202612151244",
+   "slug": "automated-machine-learning-system-for-railway-asset-monitori-202612151244",
+   "type": "ai_article",
+   "format": "digest",
+   "title": "Automated machine learning system for railway asset monitoring in the UK",
+   "standfirst": "One Big Circle developed the AIVR end-to-end monitoring system to automatically detect and assess railway assets, reducing the need for physical inspections.",
+   "body": "## The situation\nRailway operators in the United Kingdom face an ongoing requirement to establish efficient ways to monitor track, signalling and lineside infrastructure [1]. Network monitoring traditionally relied upon manual inspections [1]. However, relying on manual inspections to detect graffiti and to assess other asset conditions across the rail network was time‑consuming [1]. In addition, carrying out these manual inspection tasks required extensive physical site visits across the infrastructure [1].\n\n## What they did\nTo provide railway operators with more efficient ways to monitor infrastructure, organisation One Big Circle developed the AIVR end‑to‑end monitoring system [1]. Details of this monitoring system were published on 2026-09-24 in an article titled \"How Machine Learning Is Changing the Way We Inspect the Railway\" [1]. The AIVR system uses machine‑learning models to automatically locate, detect and assess railway assets across the network [1]. By implementing this automated detection capability, the system reduces the need for physical inspections [1]. To train the system, One Big Circle used millions of miles of footage to train over 100 machine‑learning models to automatically locate and assess assets [1].\n\n## The result\nThe results achieved by the project were published by independent press source Railway-News [1]. To date, organisation One Big Circle (OBC) has processed over seven petabytes of data during its asset monitoring operations [1]. In addition to processing over seven petabytes of data, OBC has built more than 100 machine learning models to detect assets and conditions across the rail network [1]. These machine-learning models enable the automatic detection and assessment of track, signalling, lineside infrastructure, graffiti and other asset conditions [1]. Consequently, the system provides railway operators with efficient ways to monitor assets while reducing the requirement for time‑consuming manual inspections and extensive physical site visits [1].",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2026,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "status": "in_review",
+   "evidence": null,
+   "publisher": "IMA Editorial",
+   "sources": [
+    {
+     "n": 1,
+     "title": "How Machine Learning Is Changing the Way We Inspect the Railway",
+     "publisher": "Railway-News",
+     "url": "https://railway-news.com/how-machine-learning-is-changing-the-way-we-inspect-the-railway",
+     "published_at": "2026-09-24",
+     "accessed_at": "2026-12-15",
+     "evidence": "press",
+     "slug": "cs-2026-one-big-circle-how-machine-learning-is-changing-the-way"
+    }
+   ],
+   "checks": {
+    "invalid_refs": [],
+    "unknown_numbers": [],
+    "uncited_paragraphs": 0,
+    "citations": 14,
+    "ok": true
+   },
+   "model": "models/gemini-3.5-flash",
+   "created_at": "2026-12-15T12:44:18+00:00",
+   "image_query": "railway track inspection",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Overview_of_railway_track_near_T%C5%99ebelovice_train_stop_near_T%C5%99ebelovice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+    "source": "stock",
+    "credit": "Photo: Jiří Sedláček, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=131337409",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Overview of railway track near Třebelovice train stop near Třebelovice, Třebíč District",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Probark_-_Railway_tracks_01.jpg",
+      "source": "stock",
+      "credit": "Photo: Yarl, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=27267853",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Probark - Railway tracks 01"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jianshui_-_MengBao_Railway_tracks_-_P1370467.JPG",
+      "source": "stock",
+      "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57465323",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Jianshui - MengBao Railway tracks - P1370467"
+     }
+    ]
+   }
   }
  ]
 }
