@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T11:56:58+00:00",
+ "built_at": "2026-12-15T12:02:35+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -937,11 +937,30 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://www.railwaygazette.com/wp-content/uploads/2026/12/PR-26-081-1a-scaled.jpg",
-    "source": "og",
-    "credit": "Image: Railway Gazette International",
-    "credit_url": "https://www.railwaygazette.com/china/2026/12/07/hong-kongs-mtr-corp-deploys-on-track-plant-to-maximise-golden-two-hours-maintenance-window",
-    "alt": "MTR Corp deploys on‑track plant to maximise ‘golden two hours’"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Excavators_clearing_railway_tracks_two_days_after_the_rail_accident_near_Bahanaga_Bazar_Railway_station.jpg",
+    "source": "stock",
+    "credit": "Photo: BMphoto, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=132771238",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Excavators clearing railway tracks two days after the rail accident near Bahanaga Bazar Railway station",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Schenker_truck_at_end_of_railway_track_0531.JPG",
+      "source": "stock",
+      "credit": "Photo: User:L.Willms, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=2814035",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Schenker truck at end of railway track 0531"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cross-section_of_Australian_dual-gauge_railway_track.tif",
+      "source": "stock",
+      "credit": "Photo: SCHolar44, Public domain",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107856536",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+      "alt": "Cross-section of Australian dual-gauge railway track"
+     }
+    ]
    },
    "status": "published",
    "organisation": "MTR Corp",
@@ -1120,6 +1139,87 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.6,
    "score_reason": "Operator-published | 0 verified result(s) | 2026 | topic 0.33"
+  },
+  {
+   "id": "cs-2026-dutch-railways-dutch-railways-modernizes-maintenance-wi",
+   "slug": "cs-2026-dutch-railways-dutch-railways-modernizes-maintenance-wi",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Dutch Railways modernizes maintenance with IBM Maximo",
+   "standfirst": "Dutch Railways upgraded from Maximo 7.6 to Maximo Application Suite 9.0, migrated to Microsoft Azure and redesigned integrations, achieving a 50% reduction in total run cost.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "NL",
+   "year": 2026,
+   "published_at": "2026-07-15",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://www.ibm.com/content/dam/worldwide-content/creative-assets/client-story-images/ul/image/2026-jul/HighRes_NS00006973_Trein_langs_windmolen_01-03-2030_Martijn%20Martens.jpg/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+    "source": "og",
+    "credit": "Image: IBM",
+    "credit_url": "https://www.ibm.com/case-studies/dutch-railways",
+    "alt": "Dutch Railways modernizes maintenance with IBM Maximo"
+   },
+   "status": "published",
+   "organisation": "Dutch Railways",
+   "partners": [
+    "IBM",
+    "Microsoft",
+    "Red Hat"
+   ],
+   "asset": "IBM Maximo Application Suite",
+   "technologies": [
+    "IBM Maximo Application Suite",
+    "Microsoft Azure",
+    "Azure SQL Managed Instance",
+    "API‑first architecture"
+   ],
+   "context": "Dutch Railways runs a business‑critical maintenance operation for 700+ trains and around one million passengers daily, requiring reliable, regulated rolling‑stock upkeep.",
+   "challenge": "The challenge was to move from Maximo 7.6 to IBM Maximo Application Suite 9.0 while modernizing the broader IT foundation without disrupting daily rail operations.",
+   "approach": "They executed a four‑in‑one transformation: upgrade to Maximo Application Suite, migrate on‑premises infrastructure to Microsoft Azure, shift from Oracle to Azure SQL Managed Instance, and redesign integrations using an API‑first architecture.",
+   "lessons": null,
+   "outcome_quote": "By moving Maximo to Microsoft Azure, Dutch Railways reduced total run cost by 50% while improving the scalability and resilience of its IT foundation.",
+   "results": [
+    {
+     "value": "50% lower total run cost",
+     "label": "total run cost reduction",
+     "quote": "50% lower total run cost with a more scalable and resilient IT foundation",
+     "source_n": 1
+    },
+    {
+     "value": "30+ integrations",
+     "label": "integrations",
+     "quote": "30+ integrations to connect planning, operations, and enterprise systems",
+     "source_n": 1
+    },
+    {
+     "value": "5-hour production cutover",
+     "label": "cutover time",
+     "quote": "5-hour production cutover of the maintenance platform with minimal disruption",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.ibm.com/case-studies/dutch-railways",
+   "publisher": "IBM",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Dutch Railways modernizes maintenance with IBM Maximo",
+     "publisher": "IBM",
+     "url": "https://www.ibm.com/case-studies/dutch-railways",
+     "published_at": "2026-07-15",
+     "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.6,
+   "score_reason": "Vendor-reported | 3 verified result(s) | 2026 | topic 0.33"
   },
   {
    "id": "cs-2026-prorail-prorail-inspects-all-ns90-sleepers-for-c",
@@ -1310,30 +1410,11 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Railway_tracks.jpg",
-    "source": "stock",
-    "credit": "Photo: Pöllö, CC BY-SA 3.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=3020185",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "alt": "Railway tracks",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Overview_of_railway_track_near_T%C5%99ebelovice_train_stop_near_T%C5%99ebelovice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
-      "source": "stock",
-      "credit": "Photo: Jiří Sedláček, CC BY-SA 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=131337409",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "alt": "Overview of railway track near Třebelovice train stop near Třebelovice, Třebíč District"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Probark_-_Railway_tracks_01.jpg",
-      "source": "stock",
-      "credit": "Photo: Yarl, CC BY-SA 3.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=27267853",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "alt": "Probark - Railway tracks 01"
-     }
-    ]
+    "url": "https://imaintain.uk/wp-content/uploads/2026/01/case-study-extending-ai-predictive-maintenance-from-rail-to-manufacturing-assets-1.jpg",
+    "source": "og",
+    "credit": "Image: imaintain.uk",
+    "credit_url": "https://imaintain.uk/case-study-extending-ai-predictive-maintenance-from-rail-to-manufacturing-assets",
+    "alt": "Case Study: Extending AI Predictive Maintenance from Rail to Manufacturing Assets"
    },
    "status": "published",
    "organisation": "iMaintain",
@@ -1408,30 +1489,11 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMyMzUyNy1pbWFnZS1rd3lzNjduai5qcGc.jpg",
-    "source": "stock",
-    "credit": "Photo: unknown, Public domain",
-    "credit_url": "https://www.rawpixel.com/image/5968428/train-railway-city",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "alt": "Train Railway City",
-    "alternatives": [
-     {
-      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQ1OTIxMS1pbWFnZS1rd3Z4eHUyYy5qcGc.jpg",
-      "source": "stock",
-      "credit": "Photo: unknown, Public domain",
-      "credit_url": "https://www.rawpixel.com/image/5923884/free-train-railway-public-domain-cc0-photo",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "alt": "Free train & railway"
-     },
-     {
-      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NDUxMDc4LWltYWdlLWt3dnZoNno4LmpwZw.jpg",
-      "source": "stock",
-      "credit": "Photo: unknown, Public domain",
-      "credit_url": "https://www.rawpixel.com/image/5908673/free-train-railway-public-domain-cc0-photo",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "alt": "Free train & railway"
-     }
-    ]
+    "url": "https://imaintain.uk/wp-content/uploads/2025/11/forklift-moving-shipping-containers-logistics-maintenance-solutions-1.jpg",
+    "source": "og",
+    "credit": "Image: imaintain.uk",
+    "credit_url": "https://imaintain.uk/optimize-rail-infrastructure-maintenance-with-ai-powered-predictive-analytics",
+    "alt": "Mid-sized European freight operator reduces axle failures with iMaintain AI"
    },
    "status": "published",
    "organisation": "iMaintain",
@@ -1639,30 +1701,11 @@
    "published_at": "2026-02-27",
    "topics": [],
    "image": {
-    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTIxNTUwMTQwOTQtaW1hZ2UuanBn.jpg",
-    "source": "stock",
-    "credit": "Photo: unknown, Public domain",
-    "credit_url": "https://www.rawpixel.com/image/11189273/train-railway-transportation-travelling",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "alt": "Train railway transportation travelling",
-    "alternatives": [
-     {
-      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTEzODUwOTQ0NjMtaW1hZ2UuanBn.jpg",
-      "source": "stock",
-      "credit": "Photo: unknown, Public domain",
-      "credit_url": "https://www.rawpixel.com/image/11189590/steam-engine-train-railway-transportation",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "alt": "Steam engine train, railway transportation"
-     },
-     {
-      "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA2OTE5LXdpa2ltZWRpYS1pbWFnZS1rb3dqejd6My5qcGc.jpg",
-      "source": "stock",
-      "credit": "Photo: unknown, Public domain",
-      "credit_url": "https://www.rawpixel.com/image/3290784/free-photo-image-bus-cable-car-carriage",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "alt": "View front train railway tracks"
-     }
-    ]
+    "url": "https://grn.ams3.digitaloceanspaces.com/wp-content/uploads/2026/02/Managing-Cracks-and-Fractures-iStock.jpg",
+    "source": "og",
+    "credit": "Image: Rail Engineer",
+    "credit_url": "https://www.railengineer.co.uk?p=50835",
+    "alt": "Managing cracks and fractures on GWR Class 800 and 802 trains"
    },
    "status": "published",
    "organisation": "Hitachi",
@@ -2411,6 +2454,82 @@
    "score_reason": "Vendor-reported | 4 verified result(s) | 2025 | topic 0.33"
   },
   {
+   "id": "cs-2025-hitachi-rail-hitachi-awarded-contract-extension-to-ma",
+   "slug": "cs-2025-hitachi-rail-hitachi-awarded-contract-extension-to-ma",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Hitachi awarded contract extension to maintain Scotland’s best performing fleet",
+   "standfirst": "Hitachi secured a seven‑year contract extension from ScotRail to maintain the 100 % electric Class 385 fleet, reinforcing its role as a strategic partner on Scotland’s railway.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2025,
+   "published_at": "2025-04-10",
+   "topics": [],
+   "image": {
+    "url": "https://cdn.uc.assets.prezly.com/50d13795-a63f-43ea-9a78-8c881ec34f9e/-/preview/600x600/",
+    "source": "og",
+    "credit": "Image: Hitachi Rail",
+    "credit_url": "https://news.hitachirail.com/hitachi-awarded-contract-extension-to-maintain-scotlands-best-performing-fleet-3380437",
+    "alt": "Hitachi awarded contract extension to maintain Scotland’s best performing fleet"
+   },
+   "status": "published",
+   "organisation": "Hitachi Rail",
+   "partners": [
+    "ScotRail",
+    "Transport Scotland",
+    "Network Rail"
+   ],
+   "asset": "Class 385 electric commuter fleet",
+   "technologies": [
+    "HMAX"
+   ],
+   "context": "ScotRail’s Class 385 fleet is the most reliable in the UK, delivering over 7.5 million journeys annually and cutting carbon emissions on the Glasgow‑Edinburgh line by 82 % each year.",
+   "challenge": "ScotRail needed to keep its growing electric commuter fleet operating at peak performance while supporting rising passenger demand and environmental targets.",
+   "approach": "Hitachi will provide heavy and light maintenance, introduce an improved service‑quality regime, invest in depot upgrades and digital solutions such as the HMAX asset‑monitoring platform.",
+   "lessons": null,
+   "outcome_quote": "The ScotRail Express fleet is currently 4.5 times more reliable than the UK industry average, making it the most reliable fleet with over 50 units.",
+   "results": [
+    {
+     "value": "4.5 times",
+     "label": "Reliability vs UK industry average",
+     "quote": "The ScotRail Express fleet is currently 4.5 times more reliable than the UK industry average, making it the most reliable fleet with over 50 units.",
+     "source_n": 1
+    },
+    {
+     "value": "more than 7.5 million",
+     "label": "Customer journeys in 2024/25",
+     "quote": "During 2024/25, more than 7.5 million customer journeys have been made on class 385 trains between Edinburgh and Glasgow – an increase of five per cent on 2023/24.",
+     "source_n": 1
+    },
+    {
+     "value": "82 %",
+     "label": "Annual carbon‑emission reduction on Glasgow‑Edinburgh line",
+     "quote": "ScotRail estimates that the Class 385s have reduced carbon emissions on the mainline between Glasgow and Edinburgh by 82 per cent each year, or 25,208,20 kgCO2e, compared to the diesel trains they replaced.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://news.hitachirail.com/hitachi-awarded-contract-extension-to-maintain-scotlands-best-performing-fleet-3380437",
+   "publisher": "Hitachi Rail",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Hitachi awarded contract extension to maintain Scotland’s best performing fleet",
+     "publisher": "Hitachi Rail",
+     "url": "https://news.hitachirail.com/hitachi-awarded-contract-extension-to-maintain-scotlands-best-performing-fleet-3380437",
+     "published_at": "2025-04-10",
+     "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.52,
+   "score_reason": "Vendor-reported | 3 verified result(s) | 2025 | topic 0.33"
+  },
+  {
    "id": "cs-nd-trafikverket-life-cycle-management-at-swedish-iron-or",
    "slug": "cs-nd-trafikverket-life-cycle-management-at-swedish-iron-or",
    "type": "case_study",
@@ -2504,30 +2623,11 @@
    "published_at": null,
    "topics": [],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Train_Wheels_%28216430377%29.jpeg",
-    "source": "stock",
-    "credit": "Photo: Molly Des Jardin, CC BY 3.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=71412339",
-    "license_url": "https://creativecommons.org/licenses/by/3.0/",
-    "alt": "<div class='fn'> Train Wheels</div>",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Training_wheels_on_a_girl%27s_bicycle%2C_Oude_Pekela_%282019%29_04.jpg",
-      "source": "stock",
-      "credit": "Photo: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 19:41, 1 August 2019 (UTC), CC BY-SA 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=80952627",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "alt": "Training wheels on a girl's bicycle, Oude Pekela (2019) 04"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Little_girl_turning_wrench_for_training_wheel.jpg",
-      "source": "stock",
-      "credit": "Photo: Nathan Jones from Frankston North, Australia, CC BY 2.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=7210834",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "alt": "Little girl turning wrench for training wheel"
-     }
-    ]
+    "url": "https://grn.ams3.digitaloceanspaces.com/wp-content/uploads/2026/06/Class-165-Chiltern-Railways.jpg",
+    "source": "og",
+    "credit": "Image: Rail Engineer",
+    "credit_url": "https://www.railengineer.co.uk/adhere-2026",
+    "alt": "Wheel Slide Protection trial on Chiltern Class 165 unit"
    },
    "status": "published",
    "organisation": "Chiltern Railways",
@@ -2752,6 +2852,98 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.477,
    "score_reason": "Independent press | 2 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "cs-nd-pt-kereta-api-indone-pt-kereta-api-indonesia-achieves-new-lev",
+   "slug": "cs-nd-pt-kereta-api-indone-pt-kereta-api-indonesia-achieves-new-lev",
+   "type": "case_study",
+   "subtype": null,
+   "title": "PT Kereta Api Indonesia Achieves New Levels of Efficiency",
+   "standfirst": "PT KAI modernizes 7,000 kilometers of rail with AI‑powered predictive maintenance, cutting maintenance time and improving efficiency by up to 40%.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Close-up_of_railway_track.jpg",
+    "source": "stock",
+    "credit": "Photo: Jules Grandgagnage, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=46585669",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Close-up of railway track",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Pilatus_railway_track.jpg",
+      "source": "stock",
+      "credit": "Photo: Audrius Meskauskas, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=7340467",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Pilatus railway track"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/3_women_walk_along_old_railway_tracks_carrying_spear_grass_to_the_market_in_Pakwach%2C_Northern_Uganda.jpg",
+      "source": "stock",
+      "credit": "Photo: Jim Joel, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=89164973",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "3 women walk along old railway tracks carrying spear grass to the market in Pakwach, Northern Uganda"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "PT Kereta Api Indonesia (Persero)",
+   "partners": [
+    "Bentley Systems"
+   ],
+   "asset": "rail network",
+   "technologies": [
+    "AssetWise Linear Analytics",
+    "iTwin Experience",
+    "OpenRail Designer",
+    "ProjectWise"
+   ],
+   "context": "PT Kereta Api Indonesia operates a 7,000‑kilometer national railway network and relied on manual, siloed asset management processes.",
+   "challenge": "The organization faced inefficient manual processes and third‑party solutions that created data silos, limiting reliability, safety and cost efficiency.",
+   "approach": "PT KAI implemented Bentley’s AssetWise Linear Analytics together with iTwin Experience, OpenRail Designer and ProjectWise to centralize data from IoT sensors, inspections and maintenance systems, enabling AI‑driven predictive maintenance.",
+   "lessons": null,
+   "outcome_quote": "Real-time monitoring and AI-powered failure prediction have reduced track maintenance time by 2-4 hours per segment, resulting in an efficiency improvement of up to 40%.",
+   "results": [
+    {
+     "value": "up to 40%",
+     "label": "efficiency improvement",
+     "quote": "resulting in an efficiency improvement of up to 40%.",
+     "source_n": 1
+    },
+    {
+     "value": "2-4 hours per segment",
+     "label": "maintenance time reduction",
+     "quote": "reduced track maintenance time by 2-4 hours per segment",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://blog.bentley.com/software/yii-winner-pt-kereta-api-achieves-new-levels-of-efficiency-with-data-driven-rail-maintenance",
+   "publisher": "Bentley Systems",
+   "sources": [
+    {
+     "n": 1,
+     "title": "AI-Powered Predictive Maintenance Transforms Rail Network",
+     "publisher": "Bentley Systems",
+     "url": "https://blog.bentley.com/software/yii-winner-pt-kereta-api-achieves-new-levels-of-efficiency-with-data-driven-rail-maintenance",
+     "published_at": null,
+     "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.477,
+   "score_reason": "Vendor-reported | 2 verified result(s) | year not stated | topic 1.00"
   },
   {
    "id": "cs-2026-nederlandse-spoorweg-ns-uses-ai-camera-portals-to-inspect-pan",
@@ -3279,6 +3471,110 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.457,
    "score_reason": "Consultant-reported | 2 verified result(s) | 2023 | topic 0.67"
+  },
+  {
+   "id": "cs-2017-skf-skf-enables-deutsche-bahn-ice-4-trains-t",
+   "slug": "cs-2017-skf-skf-enables-deutsche-bahn-ice-4-trains-t",
+   "type": "case_study",
+   "subtype": null,
+   "title": "SKF Enables Deutsche Bahn ICE-4 Trains to Run More Efficiently",
+   "standfirst": "SKF supplied advanced bearing and sensor technologies for Deutsche Bahn’s new ICE‑4 high‑speed trains, improving efficiency and extending maintenance intervals.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "DE",
+   "year": 2017,
+   "published_at": "2017-06-19",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxNjk1NS1pbWFnZS1rd3Z3dW9rOS5qcGc.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/5917206/free-train-railway-public-domain-cc0-photo",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Free train & railway",
+    "alternatives": [
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQyNzk1MS1pbWFnZS1rd3Z4d3dlay5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5923814/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     },
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTYzNjIzNy1pbWFnZS1rd3Z2azRvMC5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5909012/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "SKF",
+   "partners": [
+    "Siemens",
+    "Bombardier"
+   ],
+   "asset": "ICE-4 passenger train",
+   "technologies": [
+    "tapered roller bearing unit with integrated sensors",
+    "low‑friction taper roller bearings",
+    "specially modified deep groove ball bearing"
+   ],
+   "context": "Deutsche Bahn commissioned a new generation of ICE‑4 passenger trains to serve its long‑distance network, requiring high speed, reliability and low operating costs.",
+   "challenge": "The trains needed to operate at 250 kph while meeting strict safety criteria, maximizing energy efficiency and achieving long maintenance intervals, with bearing life targets of millions of kilometres.",
+   "approach": "SKF developed specialised tapered roller bearing units with integrated dual sensors, low‑friction bearings for gearboxes, and conducted extensive virtual and physical testing, including 800,000 km prototype runs.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [
+    {
+     "value": "3,3 million km",
+     "label": "calculated bearing life",
+     "quote": "The customer specifications required a calculated bearing life of 3,3 million km.",
+     "source_n": 1
+    },
+    {
+     "value": "30 degrees lower",
+     "label": "temperature reduction",
+     "quote": "During the customer’s test cycle, we could show that our low-friction bearing operated at a temperature almost 30 degrees lower than a conventional bearing.",
+     "source_n": 1
+    },
+    {
+     "value": "800,000 km",
+     "label": "prototype test run distance",
+     "quote": "Prototype bearing units were mounted in real ICE-4 axleboxes and ran for the equivalent of 800,000 km, during which the bearing temperature and performance was closely monitored.",
+     "source_n": 1
+    },
+    {
+     "value": "1.65 million km",
+     "label": "motor bogie bearing service interval",
+     "quote": "the motor bogies had even more stringent durability requirements, with customer specifying 1.65 million km before bearing service.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.skf.com/us/news-and-events/news/2017/2017-Jun-19-deutsche-bahns-new-trains-run-more-efficiently-and-longer-with-advanced-technologies-from-skf",
+   "publisher": "SKF",
+   "sources": [
+    {
+     "n": 1,
+     "title": "SKF",
+     "publisher": "SKF",
+     "url": "https://www.skf.com/us/news-and-events/news/2017/2017-Jun-19-deutsche-bahns-new-trains-run-more-efficiently-and-longer-with-advanced-technologies-from-skf",
+     "published_at": "2017-06-19",
+     "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.44,
+   "score_reason": "Vendor-reported | 4 verified result(s) | 2017 | topic 0.33"
   },
   {
    "id": "cs-2026-atkinsrealis-atkinsrealis-supports-introduction-of-ne",
@@ -4281,6 +4577,63 @@
    "score_reason": "Other source | 1 verified result(s) | 2025 | topic 0.33"
   },
   {
+   "id": "cs-2026-taiwan-railways-corp-siemens-completes-first-milestone-in-mod",
+   "slug": "cs-2026-taiwan-railways-corp-siemens-completes-first-milestone-in-mod",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Siemens completes first milestone in modernizing Taiwan’s railway system",
+   "standfirst": "Siemens and Taiwan Railways Corporation commissioned the first electronic interlocking at Hukou Station, marking the first of 68 stations upgraded.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": 2026,
+   "published_at": "2026-11-27",
+   "topics": [],
+   "image": {
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:8ecb91a3-d346-474d-a234-c722bee352d5/width:1024/Siemens-Mobility-Taiwan-skyline.png",
+    "source": "og",
+    "credit": "Image: Siemens Mobility",
+    "credit_url": "https://press.siemens.com/global/en/pressrelease/siemens-complete-first-milestone-modernizing-taiwans-railway-system",
+    "alt": "Siemens completes first milestone in modernizing Taiwan’s railway system"
+   },
+   "status": "published",
+   "organisation": "Taiwan Railways Corporation",
+   "partners": [
+    "Siemens Mobility"
+   ],
+   "asset": "electronic interlocking",
+   "technologies": [
+    "Trackguard Westrace Mk II microprocessor‑based interlocking system",
+    "digital services",
+    "predictive maintenance"
+   ],
+   "context": "Taiwan Railways Corporation is modernising 450 km of its rail network, replacing relay interlocking with electronic interlocking across 68 stations.",
+   "challenge": "The existing relay‑based interlocking systems needed replacement to improve punctuality, capacity and maintenance efficiency.",
+   "approach": "Siemens supplied its Trackguard Westrace Mk II electronic interlocking, performed extensive functional and safety testing, and commissioned the system at Hukou Station as the technical blueprint for the remaining stations.",
+   "lessons": null,
+   "outcome_quote": "Following the successful commissioning of Hukou Station, the first of a total of 68 stations has now been migrated from existing relay interlocking systems to modern electronic interlocking (EI) technology.",
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://press.siemens.com/global/en/pressrelease/siemens-complete-first-milestone-modernizing-taiwans-railway-system",
+   "publisher": "Siemens Mobility",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Siemens to complete first Milestone in modernizing Taiwan’s railway system | Press | Company | Siemens",
+     "publisher": "Siemens Mobility",
+     "url": "https://press.siemens.com/global/en/pressrelease/siemens-complete-first-milestone-modernizing-taiwans-railway-system",
+     "published_at": "2026-11-27",
+     "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.3,
+   "score_reason": "Vendor-reported | 0 verified result(s) | 2026 | topic 0.00"
+  },
+  {
    "id": "cs-nd-alstom-maintenance-beyond-borders-supporting-tr",
    "slug": "cs-nd-alstom-maintenance-beyond-borders-supporting-tr",
    "type": "case_study",
@@ -4978,30 +5331,11 @@
     "Reliability Engineering"
    ],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Usambara_Railway_tracks.jpg",
-    "source": "stock",
-    "credit": "Photo: Jarod Burns, CC BY-SA 2.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=42368077",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "alt": "Usambara Railway tracks",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Folkestone%2C_Leas_Cliff_Funicular_railway%2C_tracks_and_lifts.jpg",
-      "source": "stock",
-      "credit": "Photo: Paul Bissegger, CC BY-SA 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=65385514",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "alt": "Folkestone, Leas Cliff Funicular railway, tracks and lifts"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
-      "source": "stock",
-      "credit": "Photo: Trocaire, CC BY 2.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012"
-     }
-    ]
+    "url": "https://insightfactory.ai/wp-content/uploads/2025/08/Rail_Stock-1024x683.jpeg",
+    "source": "og",
+    "credit": "Image: insightfactory.ai",
+    "credit_url": "https://insightfactory.ai/insights/case-studies/artc-ai-services",
+    "alt": "Predicting Rail Breaks with AI at ARTC"
    },
    "status": "published",
    "organisation": "Australian Rail Track Corporation (ARTC)",
@@ -5031,6 +5365,149 @@
      "title": "Predicting Rail Breaks with AI at ARTC | Case Study",
      "publisher": "insightfactory.ai",
      "url": "https://insightfactory.ai/insights/case-studies/artc-ai-services",
+     "published_at": null,
+     "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.21,
+   "score_reason": "Vendor-reported | 0 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "cs-nd-gysev-gysev-transforms-rail-maintenance-with-a",
+   "slug": "cs-nd-gysev-gysev-transforms-rail-maintenance-with-a",
+   "type": "case_study",
+   "subtype": null,
+   "title": "GYSEV transforms rail maintenance with AI",
+   "standfirst": "GYSEV uses video, LiDAR and AI to optimize track maintenance operations",
+   "industry": "railways",
+   "region": "europe",
+   "country": "HU",
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://dam.nttdata.com/api/public/content/2560x1440_GettyImages-640182040_5dc4c0?v=37267858",
+    "source": "og",
+    "credit": "Image: NTT DATA",
+    "credit_url": "https://www.nttdata.com/en-ca/insights/case-studies/gysev-transforms-rail-maintenance-with-ai",
+    "alt": "GYSEV transforms rail maintenance with AI"
+   },
+   "status": "published",
+   "organisation": "GYSEV",
+   "partners": [
+    "NTT DATA",
+    "Dell Technologies",
+    "NVIDIA"
+   ],
+   "asset": null,
+   "technologies": [
+    "video",
+    "LiDAR",
+    "AI",
+    "cameras",
+    "3D scanners",
+    "digital twin"
+   ],
+   "context": "Rail companies need regular maintenance of tracks and surrounding areas, requiring precise identification of objects and prediction of potential shifts to avoid hazards and service disruptions.",
+   "challenge": "Manual inspections, disconnected AI systems and high data transfer costs were limiting GYSEV’s ability to maintain its rail network efficiently.",
+   "approach": "Standardized AI infrastructure using Dell Technologies, NVIDIA and VMware hardware, processed high‑speed sensor data on‑premises to create digital twins and consolidate AI initiatives.",
+   "lessons": null,
+   "outcome_quote": "The new infrastructure cut costs, reduced maintenance time, prevented delays, improved safety and strengthened long-term planning.",
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.nttdata.com/en-ca/insights/case-studies/gysev-transforms-rail-maintenance-with-ai",
+   "publisher": "NTT DATA",
+   "sources": [
+    {
+     "n": 1,
+     "title": "GYSEV transforms rail maintenance with AI | NTT DATA",
+     "publisher": "NTT DATA",
+     "url": "https://www.nttdata.com/en-ca/insights/case-studies/gysev-transforms-rail-maintenance-with-ai",
+     "published_at": null,
+     "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.21,
+   "score_reason": "Vendor-reported | 0 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "cs-nd-network-rail-driving-cultural-and-operational-change",
+   "slug": "cs-nd-network-rail-driving-cultural-and-operational-change",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Driving Cultural and Operational Change in Rail Through Digital Transformation",
+   "standfirst": "Network Rail partnered with KONUX to shift from time‑based, reactive maintenance to AI‑driven, condition‑based operations, focusing on cultural and organisational change.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
+    "source": "stock",
+    "credit": "Photo: Trocaire, CC BY 2.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Railway_track_in_Balarampur%2C_Purulia.jpg",
+      "source": "stock",
+      "credit": "Photo: Pinakpani, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=61533096",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Railway track in Balarampur, Purulia"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Australian_National_Railways_track_with_concrete_sleepers.jpg",
+      "source": "stock",
+      "credit": "Photo: Australian National Railways Commission employee, CC BY 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=157551071",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Australian National Railways track with concrete sleepers"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Network Rail",
+   "partners": [
+    "KONUX"
+   ],
+   "asset": null,
+   "technologies": [
+    "AI-driven solutions",
+    "condition monitoring",
+    "IoT-enabled condition monitoring",
+    "KONUX Switch"
+   ],
+   "context": "Railways have traditionally relied on scheduled maintenance and reactive fixes, making digital transformation challenging.",
+   "challenge": "The main challenge was building trust in AI‑generated alerts and establishing governance for data‑driven decision‑making.",
+   "approach": "KONUX’s Customer Success team worked alongside route teams to translate analytics into understandable, actionable insights and to define escalation paths and decision rights.",
+   "lessons": "The broader lesson is clear. Successful digital transformation in rail is driven as much by people and process as by technology.",
+   "outcome_quote": "Improved asset availability, fewer unplanned interventions, and more informed investment decisions are not the result of deployment alone.",
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://konux.com/driving-cultural-and-operational-change-in-rail-through-digital-transformation",
+   "publisher": "KONUX",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Customer Success: Driving Cultural and Operational Change in Rail Through Digital Transformation « KONUX",
+     "publisher": "KONUX",
+     "url": "https://konux.com/driving-cultural-and-operational-change-in-rail-through-digital-transformation",
      "published_at": null,
      "accessed_at": "2026-12-15",
      "evidence": "vendor"
