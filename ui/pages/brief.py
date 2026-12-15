@@ -172,7 +172,7 @@ def _notes(brief: dict, sections: dict) -> str:
 def render(brief: dict | None, params=None) -> None:
     if not brief:
         st.html(c.page(c.masthead("brief"),
-                       c.empty("No brief yet", "The brief is written every morning at 06:00 and appears here."),
+                       c.empty("No brief yet", "The brief is written early every morning and appears here."),
                        c.footer()))
         return
     params = params or {}

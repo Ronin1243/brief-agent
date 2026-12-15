@@ -122,6 +122,16 @@ def _headers() -> dict:
     return h
 
 
+def fetch_payload(name: str) -> dict | None:
+    """The whole saved file (built_at + items) from the data branch, or None."""
+    raw = fetch_file(name)
+    try:
+        data = json.loads(raw.decode("utf-8")) if raw else None
+    except (UnicodeDecodeError, json.JSONDecodeError):
+        return None
+    return data if isinstance(data, dict) and isinstance(data.get("items"), list) else None
+
+
 def fetch_remote(name: str) -> list[dict] | None:
     """Items from <name> on the data branch, or None if it can't be read.
 
@@ -312,13 +322,13 @@ def save_brief(brief: dict, path: str | None = None) -> None:
 def load_brief(path: str | None = None) -> dict | None:
     """Today's brief: this computer's copy, else the data branch."""
     path = path or BRIEF_PATH
-    try:
-        with open(path, encoding="utf-8") as fh:
-            items = json.load(fh).get("items") or []
-    except (OSError, json.JSONDecodeError, AttributeError):
-        items = fetch_remote("brief.json") or []
-    good = [b for b in items if isinstance(b, dict) and b.get("markdown")]
-    return good[0] if good else None
+
+    def first(items) -> dict | None:
+        good = [b for b in items or [] if isinstance(b, dict) and b.get("markdown")]
+        return good[0] if good else None
+
+    local = first((_read_payload(path) or {}).get("items"))
+    return _newer(local, first(fetch_remote("brief.json")))
 
 
 def check_github() -> list[str]:
@@ -386,15 +396,32 @@ def save_articles(items: list[dict], message: str, path: str | None = None) -> t
     return False, "Could not save: no GITHUB_TOKEN and the disk is read-only."
 
 
+def _newer(a: dict | None, b: dict | None) -> dict | None:
+    """Of two saved copies, the one built later (missing dates count as oldest)."""
+    if not a or not b:
+        return a or b
+    return a if (a.get("built_at") or "") >= (b.get("built_at") or "") else b
+
+
+def _read_payload(path: str) -> dict | None:
+    try:
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+        return data if isinstance(data, dict) and isinstance(data.get("items"), list) else None
+    except (OSError, json.JSONDecodeError):
+        return None
+
+
 def load_site_items() -> list[dict]:
     """Everything the site shows: library plus articles.
 
-    Local file first (when you run the site on your laptop), else the data
-    branch (the deployed site).
+    On the laptop there are two copies: the one this computer last built,
+    and the one the morning job published. The newer one wins, so the
+    laptop shows the morning's work without anyone copying files. On the
+    deployed site there is only the online copy.
     """
-    items = load_library()
-    if not items:
-        items = fetch_remote("library.json") or []
+    best = _newer(_read_payload(LIBRARY_PATH), fetch_payload("library.json"))
+    items = [i for i in (best or {}).get("items", []) if isinstance(i, dict)]
     return items + load_articles()
 
 

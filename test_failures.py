@@ -558,6 +558,18 @@ check((library.load_brief(os.path.join(tmp, "b.json")) or {}).get("markdown") ==
 library.fetch_remote = _fr
 shutil.rmtree(tmp)
 
+library.fetch_remote = lambda name: [{"markdown": "online", "built_at": "2026-12-15T00:30:00+00:00"}]
+_tmpb = tempfile.mkdtemp()
+library.save_brief({"markdown": "laptop", "built_at": "2026-12-14T16:00:00+00:00"}, os.path.join(_tmpb, "b.json"))
+check(library.load_brief(os.path.join(_tmpb, "b.json"))["markdown"] == "online",
+      "laptop copy older than the morning job's: the newer online brief is shown")
+library.save_brief({"markdown": "laptop", "built_at": "2026-12-16T09:00:00+00:00"}, os.path.join(_tmpb, "b.json"))
+check(library.load_brief(os.path.join(_tmpb, "b.json"))["markdown"] == "laptop",
+      "laptop copy newer (you just rebuilt): the laptop's brief is shown")
+library.fetch_remote = _fr
+shutil.rmtree(_tmpb)
+
+
 html_ = _c.md_to_html("<script>x</script> [ok](https://a.org/x?a=1&b=2) [bad](javascript:alert(1))")
 check("<script>" not in html_ and 'href="https://a.org' in html_ and 'href="javascript' not in html_,
       "brief text: HTML escaped, web links clickable, javascript links not")

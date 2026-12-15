@@ -52,7 +52,7 @@ def render(items: list[dict]) -> None:
     figures = (f'<div class="mi-glance"><h3>The library today</h3>'
                f'{c.fact("Case studies", str(len(cases)))}'
                f'{c.fact("Countries", str(len({i.get("country") for i in cases if i.get("country")})))}'
-               f'{c.fact("Updated", "Every morning at 06:00")}'
+               f'{c.fact("Updated", "Every morning")}'
                '</div>')
     st.html(c.page(
         c.masthead("method"),

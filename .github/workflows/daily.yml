@@ -2,7 +2,9 @@
 # today's brief, and publishes everything to the "data" branch.
 # The site reads that branch, so it updates without restarting.
 #
-# Runs at 06:00 Pakistan time (01:00 UTC). Run it by hand any time:
+# Runs at about 05:17 Pakistan time (00:17 UTC). Not on the hour on purpose:
+# GitHub is busiest at :00 and may delay or skip scheduled runs then.
+# Run it by hand any time:
 # GitHub -> Actions -> Daily library build -> Run workflow.
 #
 # Secrets needed (Settings -> Secrets and variables -> Actions):
@@ -13,7 +15,7 @@ name: Daily library build
 
 on:
   schedule:
-    - cron: "0 1 * * *"
+    - cron: "17 0 * * *"
   workflow_dispatch:
 
 permissions:
