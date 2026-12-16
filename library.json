@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T12:02:35+00:00",
+ "built_at": "2026-12-16T12:04:13+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -349,7 +349,7 @@
      "publisher": "Transport for London",
      "url": "https://tfl.gov.uk/cdn/static/cms/documents/part-1-item07-london-underground-reliability.pdf",
      "published_at": "2013-02-06",
-     "accessed_at": "2026-12-14",
+     "accessed_at": "2026-12-16",
      "evidence": "operator"
     }
    ],
@@ -1074,7 +1074,7 @@
      "publisher": "Railway-News",
      "url": "https://railway-news.com/how-machine-learning-is-changing-the-way-we-inspect-the-railway",
      "published_at": "2026-09-24",
-     "accessed_at": "2026-12-15",
+     "accessed_at": "2026-12-16",
      "evidence": "press"
     }
    ],
@@ -1222,6 +1222,91 @@
    "score_reason": "Vendor-reported | 3 verified result(s) | 2026 | topic 0.33"
   },
   {
+   "id": "cs-nd-prorail-influence-of-railway-track-degradation-o",
+   "slug": "cs-nd-prorail-influence-of-railway-track-degradation-o",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Influence of railway track degradation on vibration generation",
+   "standfirst": "The report analyses how degradation of railway track affects vibration generation, focusing on transition zones and rail joints under realistic traffic over one year.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "NL",
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Reliability Engineering"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Kunming_Hekou_Railway_tracks_east_of_Kunming_North_Station_-_P1340831.JPG",
+    "source": "stock",
+    "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=58655687",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "File:Kunming Hekou Railway tracks east of Kunming North Station - P1340831.JPG",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/01708jfSanta_Mesa_PNR_Station_Pandacan_Railway_tracks_Bridges_Manilafvf_10.jpg",
+      "source": "stock",
+      "credit": "Photo: Judgefloro, Public domain",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=58346869",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+      "alt": "01708jfSanta Mesa PNR Station Pandacan Railway tracks Bridges Manilafvf 10"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Usambara_Railway_tracks.jpg",
+      "source": "stock",
+      "credit": "Photo: Jarod Burns, CC BY-SA 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=42368077",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt": "Usambara Railway tracks"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "ProRail",
+   "partners": [
+    "Level Acoustics & Vibration"
+   ],
+   "asset": "railway track",
+   "technologies": [
+    "track geometry monitoring",
+    "BBMS",
+    "train‑track dynamic analysis"
+   ],
+   "context": "ProRail, within its Innovatieagenda Bronaanpak Spoortrillingen (IBS), seeks to develop monitoring techniques for track vibrations.",
+   "challenge": "ProRail needs to understand the relationship between track degradation and vibration nuisance and to define suitable vibration‑quality parameters (Hmax, Hrms).",
+   "approach": "ProRail commissioned Level Acoustics & Vibration to analyse historical track‑geometry data, model track deformation for two subsoil conditions, and compute the new vibration‑quality parameters.",
+   "lessons": "The parameters Hmax and Hrms should be expanded to encompass lower and higher wavelengths, allowing for the consideration of spatial variability, railway irregularities, and discontinuities.",
+   "outcome_quote": "The parameters Hmax and Hrms were observed to remain constant over different time periods for a given railway track object.",
+   "results": [
+    {
+     "value": "constant",
+     "label": "Hmax and Hrms stability",
+     "quote": "The parameters Hmax and Hrms were observed to remain constant over different time periods for a given railway track object.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "operator",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://www.prorail.nl/siteassets/homepage/programmas/innovatieagenda-bronaanpak-spoortrillingen/kennisdocumenten/2a-obo/influence-of-railway-track-degradation-on-vibration-generation.pdf",
+   "publisher": "ProRail",
+   "sources": [
+    {
+     "n": 1,
+     "title": "[PDF] Influence of railway track degradation on vibration generation - ProRail",
+     "publisher": "ProRail",
+     "url": "https://www.prorail.nl/siteassets/homepage/programmas/innovatieagenda-bronaanpak-spoortrillingen/kennisdocumenten/2a-obo/influence-of-railway-track-degradation-on-vibration-generation.pdf",
+     "published_at": null,
+     "accessed_at": "2026-12-16",
+     "evidence": "operator"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.593,
+   "score_reason": "Operator-published | 1 verified result(s) | year not stated | topic 0.67"
+  },
+  {
    "id": "cs-2026-prorail-prorail-inspects-all-ns90-sleepers-for-c",
    "slug": "cs-2026-prorail-prorail-inspects-all-ns90-sleepers-for-c",
    "type": "case_study",
@@ -1295,7 +1380,7 @@
     }
    ],
    "evidence": "press",
-   "corroborated": false,
+   "corroborated": true,
    "project_year": null,
    "url": "https://case-studies.ai/case-studies/operational-technology/OT-028-sleeper-crack-detection-prorail",
    "publisher": "Case-Studies.ai",
@@ -1474,6 +1559,116 @@
    "score_reason": "Vendor-reported | 3 verified result(s) | year not stated | topic 1.00"
   },
   {
+   "id": "cs-nd-norfolk-southern-norfolk-southern-s-ai-portals-catch-rail",
+   "slug": "cs-nd-norfolk-southern-norfolk-southern-s-ai-portals-catch-rail",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Norfolk Southern's AI portals catch railcar defects",
+   "standfirst": "Norfolk Southern uses AI‑driven Digital Train Inspection portals to automatically detect railcar defects while trains move at speed.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Usambara_Railway_tracks.jpg",
+    "source": "stock",
+    "credit": "Photo: Jarod Burns, CC BY-SA 2.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=42368077",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "Usambara Railway tracks",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Folkestone%2C_Leas_Cliff_Funicular_railway%2C_tracks_and_lifts.jpg",
+      "source": "stock",
+      "credit": "Photo: Paul Bissegger, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=65385514",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Folkestone, Leas Cliff Funicular railway, tracks and lifts"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
+      "source": "stock",
+      "credit": "Photo: Trocaire, CC BY 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Norfolk Southern",
+   "partners": [
+    "Georgia Tech Research Institute"
+   ],
+   "asset": "Digital Train Inspection Portals",
+   "technologies": [
+    "24-megapixel cameras",
+    "deep learning algorithms",
+    "stadium lighting",
+    "automated notifications"
+   ],
+   "context": "Norfolk Southern delivers more than 7 million carloads a year across a 22‑state network and previously relied on stationary inspections and limited wayside detectors, which left gaps in defect coverage.",
+   "challenge": "After the February 2023 East Palestine derailment, the railroad needed a faster, more comprehensive way to detect mechanical defects that existing hot‑bearing and acoustic detectors could miss.",
+   "approach": "Partnering with Georgia Tech Research Institute, Norfolk Southern built trackside portals with 38 synchronized 24‑megapixel cameras, stadium lighting and deep‑learning models, while human experts review and act on the findings in near real time.",
+   "lessons": "The AI augments—not replaces—human inspectors.",
+   "outcome_quote": "more than 25,000 Measured mechanical defects found that required work by the mechanical team",
+   "results": [
+    {
+     "value": "more than 25,000",
+     "label": "mechanical defects requiring work",
+     "quote": "more than 25,000 Measured mechanical defects found that required work by the mechanical team",
+     "source_n": 1
+    },
+    {
+     "value": "87",
+     "label": "defects needing immediate stop or speed reduction",
+     "quote": "87 Measured defects severe enough to need an immediate train stop and repair or a speed reduction",
+     "source_n": 1
+    },
+    {
+     "value": "85",
+     "label": "Tier 1 critical defects handled near real time",
+     "quote": "85 Measured Tier 1 critical defects handled in near real time",
+     "source_n": 1
+    },
+    {
+     "value": "10",
+     "label": "digital portals inspecting >75% of traffic (2025)",
+     "quote": "10 Digital Train Inspection portals inspecting more than 75% of train traffic on Norfolk Southern lines, as of the 2025 safety report",
+     "source_n": 1
+    },
+    {
+     "value": "over 50",
+     "label": "wheels removed from service since Jan 2025",
+     "quote": "over 50 wheels with issues since January 2025",
+     "source_n": 1
+    }
+   ],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://case-studies.ai/use-cases/operational-technology/OT-006-railway-predictive-maintenance/evaluation",
+   "publisher": "Case-Studies.ai",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Norfolk Southern's AI portals catch railcar defects",
+     "publisher": "Case-Studies.ai",
+     "url": "https://case-studies.ai/use-cases/operational-technology/OT-006-railway-predictive-maintenance/evaluation",
+     "published_at": null,
+     "accessed_at": "2026-12-16",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.56,
+   "score_reason": "Independent press | 5 verified result(s) | year not stated | topic 0.33"
+  },
+  {
    "id": "cs-nd-imaintain-mid-sized-european-freight-operator-redu",
    "slug": "cs-nd-imaintain-mid-sized-european-freight-operator-redu",
    "type": "case_study",
@@ -1549,6 +1744,100 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.56,
    "score_reason": "Vendor-reported | 3 verified result(s) | year not stated | topic 1.00"
+  },
+  {
+   "id": "cs-2026-siemens-mobility-finland-s-rail-network-maximum-availabil",
+   "slug": "cs-2026-siemens-mobility-finland-s-rail-network-maximum-availabil",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Finland's rail network: maximum availability under extreme conditions",
+   "standfirst": "How Siemens Mobility supports Finland's critical rail infrastructure with OEM quality overhaul services, proactive obsolescence management, and long-term partnership.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "FI",
+   "year": 2026,
+   "published_at": "2026-07-30",
+   "topics": [],
+   "image": {
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d16be948-0c88-4859-b21b-870ab1dcee4e/width:1036/Siemens-0242.jpeg",
+    "source": "og",
+    "credit": "Image: Siemens Mobility",
+    "credit_url": "https://www.mobility.siemens.com/global/en/portfolio/references/finlands-rail-network.html",
+    "alt": "Finland's rail network: maximum availability under extreme conditions"
+   },
+   "status": "published",
+   "organisation": "Siemens Mobility",
+   "partners": [
+    "Finnish Transport Infrastructure Agency (FTIA)"
+   ],
+   "asset": "point machines",
+   "technologies": [
+    "Siemens BSG 9 point machines",
+    "OEM quality overhaul services",
+    "proactive obsolescence management"
+   ],
+   "context": "Finland's rail network relies on thousands of point machines, many installed in the 1970s‑80s, that must operate year‑round in temperatures as low as –40 °C.",
+   "challenge": "The ageing point machines faced extreme climate demands, growing obsolescence risk, and strict safety‑critical availability requirements, threatening reliability and service continuity.",
+   "approach": "Siemens Mobility overhauled more than 3,000 point machines using factory‑quality processes, established long‑term spare‑parts agreements and a proactive obsolescence management programme, delivering 600 overhauls per year with a 3‑4 week turnaround.",
+   "lessons": null,
+   "outcome_quote": "Up to 100% availability",
+   "results": [
+    {
+     "value": "more than 3,000",
+     "label": "point machines overhauled in five years",
+     "quote": "Through an innovative partnership model that combines OEM expertise with local capabilities, Siemens Mobility has overhauled more than 3,000 point machines in just five years - achieving near-perfect availability while giving decades-old equipment a professionally extends their lifetime.",
+     "source_n": 1
+    },
+    {
+     "value": "600",
+     "label": "point machines overhauled per year",
+     "quote": "Point machines - 600 units per year",
+     "source_n": 1
+    },
+    {
+     "value": "100",
+     "label": "end position detectors overhauled per year",
+     "quote": "End position detectors - 100 units per year",
+     "source_n": 1
+    },
+    {
+     "value": "Up to 100%",
+     "label": "availability",
+     "quote": "Up to 100% availability",
+     "source_n": 1
+    },
+    {
+     "value": "Zero",
+     "label": "supply disruptions since project inception",
+     "quote": "Zero supply disruptions since project inception",
+     "source_n": 1
+    },
+    {
+     "value": "40 to 50 years",
+     "label": "extended equipment lifecycle",
+     "quote": "extending its lifecycle by 40 to 50 years",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.mobility.siemens.com/global/en/portfolio/references/finlands-rail-network.html",
+   "publisher": "Siemens Mobility",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Finland's rail network: maximum availability under extreme conditions - Siemens Mobility Global",
+     "publisher": "Siemens Mobility",
+     "url": "https://www.mobility.siemens.com/global/en/portfolio/references/finlands-rail-network.html",
+     "published_at": "2026-07-30",
+     "accessed_at": "2026-12-16",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.55,
+   "score_reason": "Vendor-reported | 6 verified result(s) | 2026 | topic 0.00"
   },
   {
    "id": "cs-2025-premium-power-suppli-case-study-the-solution-for-hvac-moderni",
@@ -2698,6 +2987,105 @@
    "score_reason": "Independent press | 4 verified result(s) | year not stated | topic 0.00"
   },
   {
+   "id": "cs-nd-hcltech-hcltechs-cognitive-digital-twin-boosts-r",
+   "slug": "cs-nd-hcltech-hcltechs-cognitive-digital-twin-boosts-r",
+   "type": "case_study",
+   "subtype": null,
+   "title": "HCLTech’s Cognitive Digital Twin Boosts Rail Asset Performance",
+   "standfirst": "HCLTech built a cognitive digital twin for a major rail operator, delivering up to 30% performance gains and lower maintenance costs.",
+   "industry": "railways",
+   "region": null,
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Physical Asset Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/3_women_walk_along_old_railway_tracks_carrying_spear_grass_to_the_market_in_Pakwach%2C_Northern_Uganda.jpg",
+    "source": "stock",
+    "credit": "Photo: Jim Joel, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=89164973",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "3 women walk along old railway tracks carrying spear grass to the market in Pakwach, Northern Uganda",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Excavators_clearing_railway_tracks_two_days_after_the_rail_accident_near_Bahanaga_Bazar_Railway_station.jpg",
+      "source": "stock",
+      "credit": "Photo: BMphoto, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=132771238",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Excavators clearing railway tracks two days after the rail accident near Bahanaga Bazar Railway station"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Schenker_truck_at_end_of_railway_track_0531.JPG",
+      "source": "stock",
+      "credit": "Photo: User:L.Willms, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=2814035",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Schenker truck at end of railway track 0531"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "HCLTech",
+   "partners": [
+    "AnyLogic"
+   ],
+   "asset": null,
+   "technologies": [
+    "cognitive digital twin",
+    "IoT",
+    "machine learning",
+    "artificial intelligence",
+    "simulation"
+   ],
+   "context": "Rail operators face aging infrastructure, capacity limits and sustainability pressures, requiring better monitoring and predictive maintenance.",
+   "challenge": "The operator needed real‑time visibility, predictive analytics and reduced maintenance costs for rail yard management.",
+   "approach": "HCLTech created a cognitive digital twin using IoT sensor data, asset management systems and AnyLogic simulation to monitor assets, schedule repairs and optimise operations.",
+   "lessons": null,
+   "outcome_quote": "25–30% boost in rail asset performance.",
+   "results": [
+    {
+     "value": "25–30%",
+     "label": "boost in rail asset performance",
+     "quote": "25–30% boost in rail asset performance.",
+     "source_n": 1
+    },
+    {
+     "value": "20–30%",
+     "label": "reduction in maintenance costs",
+     "quote": "20–30% reduction in maintenance costs.",
+     "source_n": 1
+    },
+    {
+     "value": "10–30%",
+     "label": "improvement in planning efficacy",
+     "quote": "10–30% improvement in planning efficacy.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://medium.com/@anylogic/how-cognitive-digital-twins-enable-predictive-rail-management-7c90cc963067",
+   "publisher": "medium.com",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Medium",
+     "publisher": "medium.com",
+     "url": "https://medium.com/@anylogic/how-cognitive-digital-twins-enable-predictive-rail-management-7c90cc963067",
+     "published_at": null,
+     "accessed_at": "2026-12-16",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.51,
+   "score_reason": "Vendor-reported | 3 verified result(s) | year not stated | topic 0.67"
+  },
+  {
    "id": "cs-2026-mosdorfer-rail-ltd-tensorex-sense-installed-on-sheffield-su",
    "slug": "cs-2026-mosdorfer-rail-ltd-tensorex-sense-installed-on-sheffield-su",
    "type": "case_study",
@@ -3208,7 +3596,7 @@
     }
    ],
    "evidence": "vendor",
-   "corroborated": false,
+   "corroborated": true,
    "project_year": null,
    "url": "https://www.anylogic.com/blog/from-reactive-to-predictive-rail-operations-with-cognitive-digital-twins",
    "publisher": "anylogic.com",
@@ -6412,13 +6800,90 @@
      "publisher": "Transport for London",
      "url": "https://tfl.gov.uk/cdn/static/cms/documents/pic-20180221-item11-pt1-rolling-stock-renewals.pdf",
      "published_at": "2018-02-21",
-     "accessed_at": "2026-12-14",
+     "accessed_at": "2026-12-16",
      "evidence": "operator"
     }
    ],
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.44,
    "score_reason": "Operator-published | 0 verified result(s) | 2018 | topic 0.33"
+  },
+  {
+   "id": "pu-2024-infrabel-connecting-europe-facilities-transport-2",
+   "slug": "pu-2024-infrabel-connecting-europe-facilities-transport-2",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "Connecting Europe Facilities Transport 2021-2027 (CEF II)",
+   "standfirst": "Infrabel presents a set of EU‑co‑financed projects to upgrade tracks, deploy ETCS Level 2 and remove level crossings across Belgium.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "BE",
+   "year": 2024,
+   "published_at": null,
+   "topics": [
+    "Facilities Management"
+   ],
+   "image": {
+    "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA2OTE5LXdpa2ltZWRpYS1pbWFnZS1rb3dqejd6My5qcGc.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/3290784/free-photo-image-bus-cable-car-carriage",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "View front train railway tracks",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/The_external_training_railway_lines_at_York_ROC.jpg",
+      "source": "stock",
+      "credit": "Photo: The joy of all things, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=75580383",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "The external training railway lines at York ROC"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Jankoy_local_train_railway_station.jpg",
+      "source": "stock",
+      "credit": "Photo: Visem, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=21004221",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Jankoy local train railway station"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Infrabel",
+   "partners": [
+    "European Union"
+   ],
+   "asset": null,
+   "technologies": [
+    "ETCS Level 2",
+    "Digital Capacity Management"
+   ],
+   "context": "The projects are part of Infrabel’s masterplan and the Belgian Masterplan to improve the rail network and meet TEN‑T requirements.",
+   "challenge": "Key challenges include accommodating 740 m freight trains, modernising signalling, and eliminating level‑crossing bottlenecks.",
+   "approach": "Infrabel will construct new electrified tracks, deploy ETCS Level 2 on 377 km of line, and build bridges and tunnels to remove nine level crossings, with EU co‑financing.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "evidence": "operator",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://infrabel.be/sites/default/files/2024-12/Projects%20Infrabel.pdf",
+   "publisher": "Infrabel",
+   "sources": [
+    {
+     "n": 1,
+     "title": "[PDF] Connecting Europe Facilities Transport 2021-2027 (CEF II) - Infrabel",
+     "publisher": "Infrabel",
+     "url": "https://infrabel.be/sites/default/files/2024-12/Projects%20Infrabel.pdf",
+     "published_at": null,
+     "accessed_at": "2026-12-16",
+     "evidence": "operator"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.44,
+   "score_reason": "Operator-published | 0 verified result(s) | 2024 | topic 0.33"
   },
   {
    "id": "pu-2025-network-rails-easter-resilience-transforming-track-maintenanc",
@@ -7088,7 +7553,7 @@
    "outcome_quote": null,
    "results": [],
    "evidence": "press",
-   "corroborated": false,
+   "corroborated": true,
    "project_year": null,
    "url": "https://www.globalrailwayreview.com/siemens-mobility-and-infrabel-sign-11-year-framework-agreement-to-modernise-belgiums-operational-control-system/2136644.article",
    "publisher": "Global Railway Review",
