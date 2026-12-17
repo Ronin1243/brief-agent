@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-16T12:04:13+00:00",
+ "built_at": "2026-12-17T06:21:09+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -1400,6 +1400,109 @@
    "score_reason": "Independent press | 2 verified result(s) | 2026 | topic 0.00"
   },
   {
+   "id": "cs-nd-norfolk-southern-norfolk-southern-deploys-trackside-ai-po",
+   "slug": "cs-nd-norfolk-southern-norfolk-southern-deploys-trackside-ai-po",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Norfolk Southern Deploys Trackside AI Portals to Detect Railcar Defects",
+   "standfirst": "Norfolk Southern deployed automated trackside inspection portals with deep learning to detect railcar defects at track speed.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Railway_track_in_Balarampur%2C_Purulia.jpg",
+    "source": "stock",
+    "credit": "Photo: Pinakpani, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=61533096",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Railway track in Balarampur, Purulia",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Australian_National_Railways_track_with_concrete_sleepers.jpg",
+      "source": "stock",
+      "credit": "Photo: Australian National Railways Commission employee, CC BY 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=157551071",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Australian National Railways track with concrete sleepers"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Railway_tracks.jpg",
+      "source": "stock",
+      "credit": "Photo: Pöllö, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=3020185",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Railway tracks"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Norfolk Southern",
+   "partners": [
+    "Georgia Tech Research Institute"
+   ],
+   "asset": "rolling_stock",
+   "technologies": [
+    "computer_vision",
+    "deep_learning",
+    "cameras"
+   ],
+   "context": "Norfolk Southern transports over 7 million carloads annually across 22 states, historically relying on stationary visual checks and wayside sensors.",
+   "challenge": "Stationary inspections could not detect defects visible only during motion, and cracked wheels often remained undetectable until catastrophic failure.",
+   "approach": "Partnering with the Georgia Tech Research Institute, the railroad built drive-through portals with 38 synchronized cameras and proprietary deep learning algorithms to inspect moving trains.",
+   "lessons": "The AI augments—not replaces—human inspectors. The portals detect defects that are difficult or impossible to see during stationary inspections, while our railroaders provide the critical judgment and hands-on expertise to access, validate and address issues.",
+   "outcome_quote": "In 2024, the portals found more than 25,000 mechanical defects that the mechanical team had to address.",
+   "results": [
+    {
+     "value": "more than 25,000",
+     "label": "mechanical defects found in 2024 requiring mechanical team action",
+     "quote": "In 2024, the portals found more than 25,000 mechanical defects that the mechanical team had to address.",
+     "source_n": 1
+    },
+    {
+     "value": "87",
+     "label": "defects requiring an immediate train stop or speed reduction in 2024",
+     "quote": "Of those, 87 needed an immediate stop or a speed reduction.",
+     "source_n": 1
+    },
+    {
+     "value": "over 50",
+     "label": "problematic wheels identified and removed from service between January 2025 and January 2026",
+     "quote": "By January 2026, the portals had also identified and removed from service over 50 wheels with issues since January 2025.",
+     "source_n": 1
+    },
+    {
+     "value": "more than 75%",
+     "label": "of train traffic inspected by 10 portals",
+     "quote": "These now inspect more than 75% of the train traffic on Norfolk Southern lines.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "press",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://case-studies.ai/use-cases/operational-technology/OT-006-railway-predictive-maintenance/implementation-guide",
+   "publisher": "Case-Studies.ai",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Norfolk Southern AI case study: AI portals catch railcar defects",
+     "publisher": "Case-Studies.ai",
+     "url": "https://case-studies.ai/use-cases/operational-technology/OT-006-railway-predictive-maintenance/implementation-guide",
+     "published_at": null,
+     "accessed_at": "2026-12-17",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "models/gemini-3.8-flash",
+   "score": 0.56,
+   "score_reason": "Independent press | 4 verified result(s) | year not stated | topic 0.33"
+  },
+  {
    "id": "cs-nd-swedish-transport-ad-digital-twins-for-snow-gallery-asset-man",
    "slug": "cs-nd-swedish-transport-ad-digital-twins-for-snow-gallery-asset-man",
    "type": "case_study",
@@ -1649,7 +1752,7 @@
     }
    ],
    "evidence": "press",
-   "corroborated": false,
+   "corroborated": true,
    "project_year": null,
    "url": "https://case-studies.ai/use-cases/operational-technology/OT-006-railway-predictive-maintenance/evaluation",
    "publisher": "Case-Studies.ai",
@@ -1744,6 +1847,71 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.56,
    "score_reason": "Vendor-reported | 3 verified result(s) | year not stated | topic 1.00"
+  },
+  {
+   "id": "cs-2025-network-rail-project-thumper-making-your-journeys-mor",
+   "slug": "cs-2025-network-rail-project-thumper-making-your-journeys-mor",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Project Thumper – making your journeys more resilient",
+   "standfirst": "We’ve launched a project to help us find new ways to tackle landslips in Sussex.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2025,
+   "published_at": "2025-07-21",
+   "topics": [],
+   "image": {
+    "url": "https://www.networkrail.co.uk/wp-content/uploads/2025/07/Bluebell-Railway_1.jpg",
+    "source": "og",
+    "credit": "Image: Network Rail",
+    "credit_url": "https://www.networkrail.co.uk/stories/project-thumper-making-your-journeys-more-resilient",
+    "alt": "Project Thumper – making your journeys more resilient"
+   },
+   "status": "published",
+   "organisation": "Network Rail",
+   "partners": [
+    "Atkins Realis",
+    "Bluebell Railway"
+   ],
+   "asset": "Tonbridge to Hastings line",
+   "technologies": [
+    "digital model",
+    "LiDAR scanning",
+    "monitoring tools"
+   ],
+   "context": "Landslips are a growing challenge on the Tonbridge to Hastings line, built on unstable Wadhurst Clay, causing significant delays.",
+   "challenge": "Landslips caused 319,703 minutes of delays between 2019 and 2024 and the line has had the most earthwork failures in the past 20 years.",
+   "approach": "Network Rail created a detailed digital model using historical records, ground investigations and LiDAR, and partnered with Bluebell Railway and contractor Atkins Realis to test monitoring tools.",
+   "lessons": "With the right data and the right partnerships, we can move from reacting to landslips to preventing them altogether.",
+   "outcome_quote": "It’s delivered £34,831 in efficiencies so far",
+   "results": [
+    {
+     "value": "£34,831",
+     "label": "efficiencies",
+     "quote": "It’s delivered £34,831 in efficiencies so far",
+     "source_n": 1
+    }
+   ],
+   "evidence": "operator",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://www.networkrail.co.uk/stories/project-thumper-making-your-journeys-more-resilient",
+   "publisher": "Network Rail",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Project Thumper – making your journeys more resilient - Network Rail",
+     "publisher": "Network Rail",
+     "url": "https://www.networkrail.co.uk/stories/project-thumper-making-your-journeys-more-resilient",
+     "published_at": "2025-07-21",
+     "accessed_at": "2026-12-17",
+     "evidence": "operator"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.553,
+   "score_reason": "Operator-published | 1 verified result(s) | 2025 | topic 0.00"
   },
   {
    "id": "cs-2026-siemens-mobility-finland-s-rail-network-maximum-availabil",
@@ -3086,6 +3254,87 @@
    "score_reason": "Vendor-reported | 3 verified result(s) | year not stated | topic 0.67"
   },
   {
+   "id": "cs-2026-prorail-prorail-and-kpmg-collaborate-on-data-dri",
+   "slug": "cs-2026-prorail-prorail-and-kpmg-collaborate-on-data-dri",
+   "type": "case_study",
+   "subtype": null,
+   "title": "ProRail and KPMG collaborate on data-driven maintenance",
+   "standfirst": "Targeted use of AI and data to optimize asset performance.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "NL",
+   "year": 2026,
+   "published_at": null,
+   "topics": [
+    "Physical Asset Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Wadi_Rum_railway_track%2C_Hejaz_railway%2C_Jordan.jpg",
+    "source": "stock",
+    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=83485729",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "Wadi Rum railway track, Hejaz railway, Jordan",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Close-up_of_railway_track.jpg",
+      "source": "stock",
+      "credit": "Photo: Jules Grandgagnage, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=46585669",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Close-up of railway track"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Pilatus_railway_track.jpg",
+      "source": "stock",
+      "credit": "Photo: Audrius Meskauskas, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=7340467",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Pilatus railway track"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "ProRail",
+   "partners": [
+    "KPMG"
+   ],
+   "asset": "rail network",
+   "technologies": [
+    "AI",
+    "Azure based big data platform",
+    "computer vision",
+    "machine learning",
+    "MLOps",
+    "Digital Twins"
+   ],
+   "context": "ProRail seeks to boost rail network performance while avoiding new infrastructure, making digitalisation a strategic lever under its Spoor naar morgen strategy.",
+   "challenge": "ProRail aims to improve the performance of the rail network without adding new infrastructure, needing better use of existing assets.",
+   "approach": "ProRail is building a long‑term roadmap that embeds data and AI into maintenance, shifting from reactive to predictive maintenance, with KPMG supporting initiatives such as a video inspection train, an Azure‑based big data platform, AI models, soft‑sensing and an MLOps approach.",
+   "lessons": "Digitalisation is not an IT project; it is an organisation‑wide development requiring learning and continuous improvement.",
+   "outcome_quote": "This leads to greater reliability, more predictable maintenance and increased capacity within the current network.",
+   "results": [],
+   "evidence": "consultant",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://kpmg.com/nl/en/home/insights/2026/04/prorail-and-kpmg-collaborate-ondata-driven-maintenance",
+   "publisher": "KPMG",
+   "sources": [
+    {
+     "n": 1,
+     "title": "ProRail and KPMG collaborate on data-driven maintenance - KPMG Netherlands",
+     "publisher": "KPMG",
+     "url": "https://kpmg.com/nl/en/home/insights/2026/04/prorail-and-kpmg-collaborate-ondata-driven-maintenance",
+     "published_at": null,
+     "accessed_at": "2026-12-17",
+     "evidence": "consultant"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.5,
+   "score_reason": "Consultant-reported | 0 verified result(s) | 2026 | topic 1.00"
+  },
+  {
    "id": "cs-2026-mosdorfer-rail-ltd-tensorex-sense-installed-on-sheffield-su",
    "slug": "cs-2026-mosdorfer-rail-ltd-tensorex-sense-installed-on-sheffield-su",
    "type": "case_study",
@@ -4265,6 +4514,87 @@
    "score_reason": "Vendor-reported | 1 verified result(s) | 2025 | topic 0.67"
   },
   {
+   "id": "cs-2025-banedanmark-early-detection-saves-danish-railway-fro",
+   "slug": "cs-2025-banedanmark-early-detection-saves-danish-railway-fro",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Early Detection Saves Danish Railway from Embankment Collapse",
+   "standfirst": "Banedanmark used TrackBed360 to detect and mitigate an embankment slip, preventing service disruption.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "DK",
+   "year": 2025,
+   "published_at": "2025-01-27",
+   "topics": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Victoria_Esplanade_playground_and_railway_track.jpg",
+    "source": "stock",
+    "credit": "Photo: Jonathan Harker, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=85393007",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Victoria Esplanade playground and railway track",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Wadi_Rum_railway_track%2C_Hejaz_railway%2C_Jordan.jpg",
+      "source": "stock",
+      "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=83485729",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Wadi Rum railway track, Hejaz railway, Jordan"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Close-up_of_railway_track.jpg",
+      "source": "stock",
+      "credit": "Photo: Jules Grandgagnage, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=46585669",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Close-up of railway track"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Banedanmark",
+   "partners": [
+    "Railmonitor"
+   ],
+   "asset": "Funder Bakke embankment",
+   "technologies": [
+    "TrackBed360"
+   ],
+   "context": "In January 2025 Banedanmark identified movement in a 100‑meter‑long, 10‑meter‑high embankment at Funder Bakke on the line between Engesvang and Silkeborg.",
+   "challenge": "The embankment showed early signs of movement, threatening a slip that could cause severe failure and costly service disruptions.",
+   "approach": "Using the TrackBed360 monitoring system, Banedanmark received early data, rescheduled maintenance, removed 160 m of track, replaced soil with gravel, and suspended traffic for four weeks to carry out repairs.",
+   "lessons": "early detection and proactive maintenance play a vital role in preventing infrastructure failures and reducing service disruptions.",
+   "outcome_quote": "they suspended rail traffic between Engesvang and Silkeborg for four weeks to facilitate essential repairs.",
+   "results": [
+    {
+     "value": "160 meters",
+     "label": "Track removed for repair",
+     "quote": "Removing 160 meters of track to access the affected area.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://railmonitor.dk/early-detection-saves-danish-railway-from-embankment-collapse-banedanmark-denmark",
+   "publisher": "railmonitor.dk",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Early Detection Saves Danish Railway from Embankment Collapse",
+     "publisher": "railmonitor.dk",
+     "url": "https://railmonitor.dk/early-detection-saves-danish-railway-from-embankment-collapse-banedanmark-denmark",
+     "published_at": "2025-01-27",
+     "accessed_at": "2026-12-17",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.403,
+   "score_reason": "Vendor-reported | 1 verified result(s) | 2025 | topic 0.67"
+  },
+  {
    "id": "cs-nd-smrt-corporation-sin-smrt-s-jarvis-platform-predicts-faults-o",
    "slug": "cs-nd-smrt-corporation-sin-smrt-s-jarvis-platform-predicts-faults-o",
    "type": "case_study",
@@ -4518,6 +4848,97 @@
    "score_reason": "Vendor-reported | 1 verified result(s) | 2026 | topic 0.00"
   },
   {
+   "id": "cs-nd-pt-wijaya-karya-pers-inspection-of-lrt-jakarta-phase-1-using",
+   "slug": "cs-nd-pt-wijaya-karya-pers-inspection-of-lrt-jakarta-phase-1-using",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Inspection of LRT Jakarta Phase 1 Using 3D Data Capture",
+   "standfirst": "WIKA needed to speed up structural health monitoring of Jakarta’s first light‑rail line without disrupting service. Using Bentley’s reality‑capture tools they built a digital twin to accelerate inspection.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTY0MjQ1MS1pbWFnZS1rd3Z2aW5jZi5qcGc.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/5908927/free-train-railway-public-domain-cc0-photo",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Free train & railway",
+    "alternatives": [
+     {
+      "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxNDQ5NjQ1LWltYWdlLWt3dnh5Zms5LmpwZw.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5923874/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     },
+     {
+      "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMyMzUyNy1pbWFnZS1rd3lzNjduai5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5968428/train-railway-city",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Train Railway City"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "PT Wijaya Karya (Persero) Tbk (WIKA)",
+   "partners": [
+    "Bentley Systems"
+   ],
+   "asset": "LRT Jakarta Phase 1",
+   "technologies": [
+    "ContextCapture",
+    "LumenRT",
+    "Pointools"
+   ],
+   "context": "The LRT Jakarta Phase 1 is the first light‑rail line in Indonesia’s capital, aimed at reducing traffic congestion. The owner required regular structural health monitoring of the line.",
+   "challenge": "WIKA faced the challenge of safely surveying the rail line in a dense urban area within a short timeframe without interrupting service.",
+   "approach": "They used Bentley’s ContextCapture to generate a 3D reality mesh from aerial photos and terrestrial laser scanning, integrating reality modeling with virtual and mixed reality technology to establish a digital twin for smart inspection.",
+   "lessons": null,
+   "outcome_quote": "Bentley’s dynamic, interoperable reality modeling solution saved up to 41% in costs and enabled WIKA to complete the inspection twice as fast as conventional methods.",
+   "results": [
+    {
+     "value": "up to 41%",
+     "label": "cost savings",
+     "quote": "Bentley’s dynamic, interoperable reality modeling solution saved up to 41% in costs and enabled WIKA to complete the inspection twice as fast as conventional methods.",
+     "source_n": 1
+    },
+    {
+     "value": "twice as fast",
+     "label": "inspection speed increase",
+     "quote": "Bentley’s dynamic, interoperable reality modeling solution saved up to 41% in costs and enabled WIKA to complete the inspection twice as fast as conventional methods.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://es-la.bentley.com/ebook-ausrailplus-en-lr",
+   "publisher": "Bentley Systems",
+   "sources": [
+    {
+     "n": 1,
+     "title": "https://es-la.bentley.com/ebook-ausrailplus-en-lr/",
+     "publisher": "Bentley Systems",
+     "url": "https://es-la.bentley.com/ebook-ausrailplus-en-lr",
+     "published_at": null,
+     "accessed_at": "2026-12-17",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.377,
+   "score_reason": "Vendor-reported | 2 verified result(s) | year not stated | topic 0.33"
+  },
+  {
    "id": "cs-nd-herzog-rail-l-b-foster-rockfall-monitoring",
    "slug": "cs-nd-herzog-rail-l-b-foster-rockfall-monitoring",
    "type": "case_study",
@@ -4605,6 +5026,59 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.377,
    "score_reason": "Vendor-reported | 2 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "cs-2025-northern-lner-and-tr-publicly-owned-train-operators-coordinat",
+   "slug": "cs-2025-northern-lner-and-tr-publicly-owned-train-operators-coordinat",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Publicly owned train operators coordinate maintenance plans to improve efficiency and reduce depot congestion",
+   "standfirst": "Northern, LNER and TransPennine Express collaborate at Heaton depot to maximise capacity and streamline maintenance across shared facilities.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2025,
+   "published_at": "2025-07-03",
+   "topics": [
+    "Physical Asset Management"
+   ],
+   "image": {
+    "url": "https://d2t7mfz1xjpi04.cloudfront.net/Pictures/1024x536/8/3/4/5834_Heaton-North.jpg",
+    "source": "og",
+    "credit": "Image: Global Railway Review",
+    "credit_url": "https://www.globalrailwayreview.com/news/223974/publicly-owned-train-operators-coordinate-maintenance-plans-to-improve-efficiency-and-reduce-depot-congestion",
+    "alt": "Publicly owned train operators coordinate maintenance plans to improve efficiency and reduce depot congestion"
+   },
+   "status": "published",
+   "organisation": "Northern, LNER and TransPennine Express",
+   "partners": [],
+   "asset": null,
+   "technologies": [],
+   "context": "Train operators in public ownership have started coordinating maintenance plans at Heaton depot in Tyne & Wear to improve efficiency, with plans to expand the approach nationwide.",
+   "challenge": "Previously, the three operators scheduled work independently, causing capacity issues and bottlenecks as they moved train carriages on and off the site, especially during timetable changes.",
+   "approach": "All three operators, publicly owned under the Department for Transport Operator (DFTO), collaborate on a single depot plan to maximise capacity, engineering facilities, and track movements.",
+   "lessons": "This is exactly the kind of efficiency that public ownership delivers, with operators working together under one roof to cut waste and improve coordination where it matters.",
+   "outcome_quote": "Following the success at Heaton, DFTO plans to apply the same approach to other depots, with Neville Hill in West Yorkshire next in line.",
+   "results": [],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.globalrailwayreview.com/news/223974/publicly-owned-train-operators-coordinate-maintenance-plans-to-improve-efficiency-and-reduce-depot-congestion",
+   "publisher": "Global Railway Review",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Publicly owned train operators coordinate maintenance plans to improve efficiency and reduce depot congestion | News | Global Railway Review",
+     "publisher": "Global Railway Review",
+     "url": "https://www.globalrailwayreview.com/news/223974/publicly-owned-train-operators-coordinate-maintenance-plans-to-improve-efficiency-and-reduce-depot-congestion",
+     "published_at": "2025-07-03",
+     "accessed_at": "2026-12-17",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.37,
+   "score_reason": "Independent press | 0 verified result(s) | 2025 | topic 0.33"
   },
   {
    "id": "cs-2025-ibm-research-ai-model-discovers-railroad-defects-befo",
@@ -5684,7 +6158,7 @@
     }
    ],
    "evidence": "other",
-   "corroborated": false,
+   "corroborated": true,
    "project_year": null,
    "url": "https://www.orr.gov.uk/sites/default/files/om/wbps-rail-denmark.pdf",
    "publisher": "orr.gov.uk",
@@ -5755,6 +6229,86 @@
      "url": "https://insightfactory.ai/insights/case-studies/artc-ai-services",
      "published_at": null,
      "accessed_at": "2026-12-15",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.21,
+   "score_reason": "Vendor-reported | 0 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "cs-nd-norfolk-southern-norfolk-southern-builds-the-railroad-of",
+   "slug": "cs-nd-norfolk-southern-norfolk-southern-builds-the-railroad-of",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Norfolk Southern builds the railroad of the future",
+   "standfirst": "Norfolk Southern creates platform for digital transformation of rail operations",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Operations Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Railway_track_in_Balarampur%2C_Purulia.jpg",
+    "source": "stock",
+    "credit": "Photo: Pinakpani, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=61533096",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Railway track in Balarampur, Purulia",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Australian_National_Railways_track_with_concrete_sleepers.jpg",
+      "source": "stock",
+      "credit": "Photo: Australian National Railways Commission employee, CC BY 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=157551071",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Australian National Railways track with concrete sleepers"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Railway_tracks.jpg",
+      "source": "stock",
+      "credit": "Photo: Pöllö, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=3020185",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Railway tracks"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Norfolk Southern",
+   "partners": [
+    "HPE Aruba Networking"
+   ],
+   "asset": null,
+   "technologies": [
+    "HPE Aruba Central",
+    "CX switches",
+    "Wi‑Fi 6 series access points",
+    "ClearPass Policy Manager",
+    "EdgeConnect SD‑WAN"
+   ],
+   "context": "Norfolk Southern operates one of North America's most expansive rail networks and aims to become a pioneer in the new rail industry by adding a digital layer.",
+   "challenge": "The company needed a highly reliable, resilient digital network to replace a disjointed network, reduce disruptions, and enable data‑driven automation.",
+   "approach": "Implemented HPE Aruba Networking solutions—including Aruba Central, CX switches, Wi‑Fi 6 access points, ClearPass Policy Manager and EdgeConnect SD‑WAN—to unify the network and support AI‑driven data collection and analysis.",
+   "lessons": null,
+   "outcome_quote": "Generates substantial annual savings in network operations",
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://www.hpe.com/us/en/customer-case-studies/documents/norfolk-southern.html",
+   "publisher": "hpe.com",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Norfolk Southern: Customer case study | HPE",
+     "publisher": "hpe.com",
+     "url": "https://www.hpe.com/us/en/customer-case-studies/documents/norfolk-southern.html",
+     "published_at": null,
+     "accessed_at": "2026-12-17",
      "evidence": "vendor"
     }
    ],
@@ -6063,6 +6617,95 @@
    "score_reason": "Vendor-reported | 0 verified result(s) | year not stated | topic 0.00"
   },
   {
+   "id": "pu-2025-network-rail-technical-authority",
+   "slug": "pu-2025-network-rail-technical-authority",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "Technical Authority",
+   "standfirst": "Our delivery plan for Technical Authority Control Period 7 Year two update",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2025,
+   "published_at": null,
+   "topics": [],
+   "image": {
+    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQ1OTIxMS1pbWFnZS1rd3Z4eHUyYy5qcGc.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/5923884/free-train-railway-public-domain-cc0-photo",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Free train & railway",
+    "alternatives": [
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NDUxMDc4LWltYWdlLWt3dnZoNno4LmpwZw.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5908673/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     },
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTY0MjE5Ny1pbWFnZS1rd3Z2aGpibS5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5908633/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Network Rail",
+   "partners": [],
+   "asset": null,
+   "technologies": [],
+   "context": "Technical Authority has developed an ambitious Control Period 7 (CP7) Delivery Plan which will be focused on reducing costs, improving health and safety, developing sustainability outcomes, and meeting the needs of our regional customers.",
+   "challenge": "Cyber risks are emerging at an accelerating rate. The Technical Authority’s role is to support regions in strengthening their securities protocols to protect critical national infrastructure and our passengers.",
+   "approach": "During the first year of CP7 we’ve successfully delivered our plans and we’re on‑schedule to deliver the efficiencies which we have committed. We’ve introduced many engineering standard changes which deliver real efficiency, adopted new technology and eliminated the requirement to use Victorian gunpowder detonators to provide safety protection for engineering worksites.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [
+    {
+     "value": "£220m",
+     "label": "Reduction of standards impact to the business",
+     "quote": "Reduction of standards impact to the business £220m",
+     "source_n": 1
+    },
+    {
+     "value": "£50m",
+     "label": "Internal focus on capex and opex spend",
+     "quote": "Internal ta focus on capex and opex spend £50m",
+     "source_n": 1
+    },
+    {
+     "value": "£70m",
+     "label": "Deployment of R&D to drive regional efficiency",
+     "quote": "Deployment of R&D to drive regional efficiency £70m",
+     "source_n": 1
+    }
+   ],
+   "evidence": "operator",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://www.networkrail.co.uk/wp-content/uploads/2025/07/Technical-Authority-CP7-Delivery-Plan-Year-2-update.pdf",
+   "publisher": "Network Rail",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Technical Authority",
+     "publisher": "Network Rail",
+     "url": "https://www.networkrail.co.uk/wp-content/uploads/2025/07/Technical-Authority-CP7-Delivery-Plan-Year-2-update.pdf",
+     "published_at": null,
+     "accessed_at": "2026-12-17",
+     "evidence": "operator"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.72,
+   "score_reason": "Operator-published | 3 verified result(s) | 2025 | topic 0.00"
+  },
+  {
    "id": "pu-2026-vossloh-rail-service-digital-twins-for-supply-chain-efficienc",
    "slug": "pu-2026-vossloh-rail-service-digital-twins-for-supply-chain-efficienc",
    "type": "news",
@@ -6138,6 +6781,91 @@
    "extracted_by": "models/gemini-3.5-flash",
    "score": 0.7,
    "score_reason": "Peer-reviewed | 0 verified result(s) | 2026 | topic 0.67"
+  },
+  {
+   "id": "pu-2025-trafikverket-trv-in2track3-project-reporting-on-railway-c",
+   "slug": "pu-2025-trafikverket-trv-in2track3-project-reporting-on-railway-c",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "IN2TRACK3 project reporting on railway condition monitoring",
+   "standfirst": "The IN2TRACK3 project aims to develop condition‑based monitoring and maintenance‑reducing technologies for Europe’s ageing rail network.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "SE",
+   "year": 2025,
+   "published_at": "2025-01-29",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Kunming_Hekou_Railway_tracks_east_of_Kunming_North_Station_-_P1340831.JPG",
+    "source": "stock",
+    "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=58655687",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "File:Kunming Hekou Railway tracks east of Kunming North Station - P1340831.JPG",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/01708jfSanta_Mesa_PNR_Station_Pandacan_Railway_tracks_Bridges_Manilafvf_10.jpg",
+      "source": "stock",
+      "credit": "Photo: Judgefloro, Public domain",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=58346869",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+      "alt": "01708jfSanta Mesa PNR Station Pandacan Railway tracks Bridges Manilafvf 10"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Usambara_Railway_tracks.jpg",
+      "source": "stock",
+      "credit": "Photo: Jarod Burns, CC BY-SA 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=42368077",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt": "Usambara Railway tracks"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "TRAFIKVERKET - TRV",
+   "partners": [],
+   "asset": null,
+   "technologies": [],
+   "context": "European railways face increasing traffic and ageing infrastructure, making maintenance planning difficult and causing delays for passengers and freight.",
+   "challenge": "Infrastructure managers need timely information on track condition, but heavy traffic and limited access hinder traditional inspection methods.",
+   "approach": "The consortium investigates and prototypes condition‑based monitoring methods, sensor deployments, laser cladding, multibody models and other technologies to predict and reduce maintenance needs.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [
+    {
+     "value": "€ 11 147 715,05",
+     "label": "EU contribution",
+     "quote": "€ 11 147 715,05",
+     "source_n": 1
+    },
+    {
+     "value": "Sensors have been deployed.",
+     "label": "Condition monitoring procedure",
+     "quote": "Sensors have been deployed.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "eu_research",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://cordis.europa.eu/project/id/101012456/reporting",
+   "publisher": "CORDIS (EU research)",
+   "sources": [
+    {
+     "n": 1,
+     "title": "IN2TRACK3 | H2020 | CORDIS | European Commission",
+     "publisher": "CORDIS (EU research)",
+     "url": "https://cordis.europa.eu/project/id/101012456/reporting",
+     "published_at": "2025-01-29",
+     "accessed_at": "2026-12-17",
+     "evidence": "eu_research"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.637,
+   "score_reason": "EU research | 2 verified result(s) | 2025 | topic 0.33"
   },
   {
    "id": "pu-2026-technische-universit-next-generation-railway-crossing-asset-m",
@@ -7211,6 +7939,84 @@
    "extracted_by": "models/gemini-3.8-flash",
    "score": 0.36,
    "score_reason": "EU research | 0 verified result(s) | year not stated | topic 0.00"
+  },
+  {
+   "id": "pu-2026-prorail-prorail-optimizes-operations-in-one-of-t",
+   "slug": "pu-2026-prorail-prorail-optimizes-operations-in-one-of-t",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "ProRail optimizes operations in one of the world’s busiest railways",
+   "standfirst": "Dutch national railway takes control of its data to improve reliability, efficiency, sustainability, and innovation",
+   "industry": "railways",
+   "region": "europe",
+   "country": "NL",
+   "year": 2026,
+   "published_at": "2026-10-15",
+   "topics": [
+    "Reliability Engineering"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Railway_tracks.jpg",
+    "source": "stock",
+    "credit": "Photo: Pöllö, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=3020185",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Railway tracks",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Overview_of_railway_track_near_T%C5%99ebelovice_train_stop_near_T%C5%99ebelovice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+      "source": "stock",
+      "credit": "Photo: Jiří Sedláček, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=131337409",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Overview of railway track near Třebelovice train stop near Třebelovice, Třebíč District"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Probark_-_Railway_tracks_01.jpg",
+      "source": "stock",
+      "credit": "Photo: Yarl, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=27267853",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Probark - Railway tracks 01"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "ProRail",
+   "partners": [
+    "CGI",
+    "AVEVA"
+   ],
+   "asset": "rail infrastructure",
+   "technologies": [
+    "AVEVA PI System",
+    "cloud"
+   ],
+   "context": "ProRail, the Dutch railway infrastructure manager, is responsible for the maintenance, renewal, expansion, and safety of one of the world’s busiest rail networks.",
+   "challenge": "Prior to the ProRail Monitoring Platform, ProRail relied on disparate systems and parties, leading to inefficiencies in record keeping, maintenance recommendations, and cost control, and lacking a holistic view of assets.",
+   "approach": "ProRail engaged CGI to design and implement a single, scalable data management platform based on AVEVA PI System and delivered via the cloud, giving real‑time access to all data.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://www.aveva.com/en/perspectives/blog/prorail-optimizes-operations-in-one-of-the-worlds-busiest-railways",
+   "publisher": "AVEVA",
+   "sources": [
+    {
+     "n": 1,
+     "title": "ProRail optimizes operations in one of the world’s busiest railways",
+     "publisher": "AVEVA",
+     "url": "https://www.aveva.com/en/perspectives/blog/prorail-optimizes-operations-in-one-of-the-worlds-busiest-railways",
+     "published_at": "2026-10-15",
+     "accessed_at": "2026-12-17",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.35,
+   "score_reason": "Vendor-reported | 0 verified result(s) | 2026 | topic 0.33"
   },
   {
    "id": "pu-2026-norwegian-university-railway-bridge-monitoring-with-low-noise",
