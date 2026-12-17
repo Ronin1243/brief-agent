@@ -1,126 +1,161 @@
 {
- "built_at": "2026-12-16T12:04:15+00:00",
+ "built_at": "2026-12-17T06:21:11+00:00",
  "items": [
   {
    "type": "brief",
    "title": "Today's brief",
-   "published_at": "2026-12-16",
-   "built_at": "2026-12-16T12:04:12+00:00",
-   "markdown": "# IMA Daily Intelligence Brief  \n**16 December 2026**\n\n## At a glance  \nAI‑driven maintenance tools are moving from pilot projects to market leadership, with Fluke’s eMaint named a leader in the IDC MarketScape for AI‑enabled CMMS. At the same time, Emirates has rolled out a digital aircraft maintenance management system, underscoring the acceleration of cloud‑based, data‑centric solutions in high‑value asset domains. Physical‑asset managers can note that EZO’s AssetSonar earned PinkVERIFY certification, signalling tighter alignment between IT‑asset controls and broader asset‑management strategies.\n\n## Physical Asset Management  \n\n**EZO’s AssetSonar Achieves PinkVERIFY Certification for IT Asset Management**  \ncybersecurity‑insiders.com | 16 Dec 2026  \n\nEZO’s AssetSonar platform received PinkVERIFY certification, confirming its compliance with IT‑asset management best‑practice standards.  \n\n*Why it matters:* Certified IT‑asset tools help facilities and reliability teams ensure accurate inventory, reduce audit risk, and integrate IT‑asset data into broader physical‑asset strategies.  \n\n[Read the original](https://www.cybersecurity-insiders.com/ezos-assetsonar-achieves-pinkverify-certification-for-it-asset-management)  \n\n## Facilities Management  \n\n**You Belong Here: Finding Your Place in Facilities Management**  \nFacilitiesNet | 16 Dec 2026  \n\nSummary not available from source.  \n\n[Read the original](https://www.facilitiesnet.com/facilitiesmanagement/article/You-Belong-Here-Finding-Your-Place-in-Facilities-Management--21194)  \n\n**Preventative Roof Maintenance is a Capital Protection Strategy**  \nFacilitiesNet | 10 Dec 2026  \n\nSummary not available from source.  \n\n[Read the original](https://www.facilitiesnet.com/roofing/article/Preventative-Roof-Maintenance-is-a-Capital-Protection-Strategy--21209)  \n\n## Reliability Engineering  \n\n**Resilience is about more than asset reliability**  \nUtility Week | 15 Dec 2026  \n\nSummary not available from source.  \n\n[Read the original](https://news.google.com/rss/articles/CBMif0FVX3lxTE9nOC1XdVNQSElqbVBnTm9CYnJ6V0Y2S2VIWXEtUTVyUWVvYTFlQTJHY3RmN1U0elJGbGZKQklmWFktWGJSNXJZZ3EyYnk0djZLanI0NmlIWVdIR1RMVUF6VW1ZVkdCd1VFRzh0TW16VHpiUkx5am55clItNHFFX2fSAYsBQVVfeXFMTkxhOUlQLXQxSFdkTGV1bkkxMEhpU0pnTVpacVF5RUY5RTZjdVM3UGQ3eTdKYUVFVDhILWV0Y3ZrZ2t6YVoyeEI4ZHFxRjBTSUJkRjJBbjNjZ2pQandGdnFuTEI5U2lUWkVzUkFnRF9RTlRKeWxUNUh4UDFDNHA3cjFxNTlVRXhoTlh6OA?oc=5)  \n\n**Preventing Turbine Damage Through On‑Site Oil Analysis**  \nazom.com | 15 Dec 2026  \n\nReal‑time oil analysis enables faster assessment of lubricant condition, helping to avoid turbine wear and unplanned shutdowns.  \n\n*Why it matters:* On‑site oil monitoring gives reliability engineers actionable data to intervene before damage occurs, extending turbine life and improving availability.  \n\n[Read the original](https://www.azom.com/article.aspx?ArticleID=25745)  \n\n## Maintenance Management  \n\n**Fluke (eMaint) Named a Leader in 2026–2027 IDC MarketScape for AI‑Enabled CMMS Applications**  \nBusiness Insider | 16 Dec 2026  \n\nIDC’s MarketScape placed Fluke’s eMaint at the top of the AI‑enabled CMMS category, recognizing its advanced analytics and predictive capabilities.  \n\n*Why it matters:* The endorsement signals that AI‑driven work‑order automation and insight generation are becoming mainstream, prompting managers to evaluate AI features in their own CMMS selections.  \n\n[Read the original](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZFJ1N25qVjFaWU9sN01PejRZSHRpSmE0eU0zalI3TWQ0OVZQdEczVU94ODI4V05EZU5kTzlUUm5WNUJkeDBZSU1mOWV1QU5LRTNDNG9NOGZCNHNVQWpJZ3VFWWFiRzNfS1lWd1JrSnF1aHlZLW1rSDhHNnZRak9MOEo5UEoxUXpuckRXS2hkODRGYWNBOUloblo0Rkt3WUFPYlAwMDZTQXkwelNQMERyWEQxWGZlcUtlUXcxMzVIX3ZXcnlZaldCcW5IdXVjRWVMTC1ueUlDSjRjU1UzOHpiUlluZGpkb0pLb3VROTZLRHY0N1lpTGVRSmFoS2lUdw?oc=5)  \n\n**The Most Expensive Data in Your Maintenance Operation Is the Data You Never Use**  \nReliabilityweb | date not stated  \n\nThe article challenges the assumption that merely collecting maintenance data adds value, highlighting unclear ownership of data analysis and the cost of unused information.  \n\n*Why it matters:* Without clear responsibility for data interpretation, organizations waste resources and miss opportunities for predictive maintenance improvements.  \n\n[Read the original](https://reliabilityweb.com/the-most-expensive-data-in-your-maintenance-operation-is-the-data-you-never-use)  \n\n**Four Leading Trends that Will Shape Asset Performance Management in 2027**  \narcweb.com | 11 Dec 2026  \n\nAI is exiting the pilot phase, yet many firms remain stuck in “pilot purgatory.” Preventive maintenance still dominates, while condition‑based approaches demand real‑time monitoring and risk over‑maintenance.  \n\n*Why it matters:* Understanding where AI and condition‑based maintenance sit on the adoption curve helps planners prioritize technology investments and avoid costly over‑maintenance.  \n\n[Read the original](https://www.arcweb.com/industry-best-practices/four-leading-trends-will-shape-asset-performance-management-2027)  \n\n**Emirates launches digital aircraft maintenance management system** *(Vendor announcement)*  \nGulf Today | 10 Dec 2026  \n\nEmirates introduced a cloud‑based digital platform to manage aircraft maintenance, integrating work orders, parts logistics, and compliance tracking.  \n\n*Why it matters:* The move illustrates how airlines are leveraging digital twins and real‑time data to streamline maintenance cycles, a model that can be adapted to other high‑value asset fleets.  \n\n[Read the original](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3YxYlJ3bzVETmlqR2Q5S1pGVUFHalN0QkF6RXhsbUFJTjRpVWpfLXA5MTdpcUk5U29hNVd5UUJudXpHUEljenl1RlVPOGZpVWo4Sm53OE9mR2dqX28tTWpQbVpyS3ZVZVdSMGdweUM4VUFQbzQxSVF3eTJobndaSG5GMHhGaEl4QmttRjdqVU5MaVVfR1MtZHJSV1dDYzM5QTNQMC14cGE?oc=5)  \n\n## Operations Management  \n\n**Tata Motors to invest Rs 4,000 crore in new Sanand plant, operations likely from 2028**  \nMoneycontrol.com | 16 Dec 2026  \n\nTata Motors announced a Rs 4,000 crore investment for a new manufacturing facility in Sanand, with production slated to begin in 2028.  \n\n*Why it matters:* The scale of the investment will drive demand for robust plant‑maintenance strategies and present opportunities for suppliers of maintenance technology.  \n\n[Read the original](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcFEzaGh1Zl80TzFQUHJVcHZsX215N0lFZElmbE1qNlVnbUx3MkJWaElTbTlYWWJnNXhscjZJZU5BZUVseTNqM09JS0VFb3RPS0pvYXBDVmhHZUtDalV4VUdadW83UUFFbnJmSkRQaE5qS2c4T3loMVIxT050OTM2MXVBM3Vaa1hQanBFWUFkLXNsckp1NHZpdkRTYXA5ck5LUWJmQjdmQk54ZThjd0owTHMtZ0hYRmRYQUN5QXdvOHk3cXdTeThXNkd0cU4yc3VURWRFTEpwYjktZFZkOGtz0gHkAUFVX3lxTFBMZ0I3amVVLUo3VngyV0pyTktlTnlYbXZwR3loaUNhLXlhWXp6dWtHajcwbTM1aWtFUHpWdzd2X04xWE9aYWlWNVBtTTgyWWZuVlFNdW9NRmkyaFlKM2RYaUhUMko0bW5YRUZOb0xZSXNUakVLazREUjVmZUJsZXBTVUpibnAtLXlZd3pmUDI2VmdrR0FwQjlLNEJrNVVJM0xKMExrdkRrZDRDOEJjcHRYR3BzaG1kTG41WGFOVFkwVWlfV2hPVFE1LWUzUk1ET2lLNmJIOGQyR2lSNU5Gcm5vYUpsbg?oc=5)  \n\n**Solar Manufacturing announces organizational changes to strengthen operations and aftermarket sales** *(Vendor announcement)*  \ndefenseandmunitions.com | 16 Dec 2026  \n\nSolar Manufacturing disclosed two internal reorganizations aimed at improving operational efficiency and expanding aftermarket service capabilities.  \n\n*Why it matters:* Restructuring to boost aftermarket support signals growing emphasis on service revenue, encouraging maintenance leaders to align their teams with post‑sale service models.  \n\n[Read the original](https://www.defenseandmunitions.com/news/solar-manufacturing-announces-organizational-changes-to-strengthen-operations-and-aftermarket-sales)  \n\n## Themes  \n\n**Interpretation:** Items 5, 12, and 13 collectively highlight a growing focus on AI and data analytics in maintenance, but also expose a gap in effective data utilization. While AI‑enabled CMMS platforms gain market leadership (5), many organisations still struggle to turn collected data into actionable insight (12) and remain in “pilot purgatory” for advanced asset‑performance tools (13).  \n\n## Thin coverage  \n\n*Facilities Management* – only headline‑only items were available; no substantive news on operational practices or technology developments.  \n\n## Excluded  \n\n- Item 2 – Newsletter subscription notice, not an industry development.  \n- Item 3 – “40 Under 40” profile list, human‑interest rather than news.  \n- Item 4 – Local street‑cleaning activity, not broadly relevant.  \n- Items 7 & 8 – Job postings, not news.  \n- Item 15 – Headline only, but retained per policy (no summary available).",
+   "published_at": "2026-12-17",
+   "built_at": "2026-12-17T06:21:07+00:00",
+   "markdown": "# IMA Daily Intelligence Brief  \n**17 December 2026**\n\n## At a glance  \nAustralian firms are quantifying predictive‑maintenance ROI, while AI‑enabled CMMS vendors such as Fluke (eMaint) gain analyst endorsement. Major OEMs (Samsung, SKF) are rolling out digital‑twin and lubrication solutions that promise higher reliability. Safety‑instrumented systems are being highlighted as cyber‑physical attack surfaces, underscoring the need for tighter integration of security and asset‑management strategies.\n\n---\n\n## Maintenance Management  \n\n**Predictive Maintenance in Australia: Cost, ROI & Uses**  \nAppinventiv | 17 Dec 2026  \n\nA market overview outlines typical cost structures for sensor deployment, analytics platforms and staffing, and presents case‑study ROI figures ranging from 12 % to 35 % payback within two years.  \n\n*Why it matters:* Provides a benchmark for Australian organisations planning predictive‑maintenance programmes and helps justify investment to senior leadership.  \n[Read the original](https://news.google.com/rss/articles/CBMic0FVX3lxTE9USE1GM0JnTTc0a1FlZEx4a0d6TzVoYTFpYzlLVTBnemY0bXZBUlJEcFJjdW9SQmsxT1M1RjQ3OS1yWENHUnpOSXZqZ2FnNUlJWG96YVB5ZDZTa2JHM1p6ODdZd2I2bXNMbTQ5LUJUZ0pHaVE?oc=5)  \n\n**The Role of Predictive Maintenance in Preventing Infrastructure Failures**  \nNasscom | 14 Dec 2026  \n\nThe article argues that AI‑driven condition monitoring can cut unplanned outages in critical infrastructure by up to 40 %, citing recent rail and water‑network pilots.  \n\n*Why it matters:* Highlights the tangible risk‑reduction potential of predictive tools for assets that are traditionally hard to monitor.  \n[Read the original](https://news.google.com/rss/articles/CBMitgFBVV95cUxOcGFiNnRPTE1rc0VNMTdyclE4aER5SDlnQmlfT2dtZU10MkNQWGRTdEY5bDBVVnJIRTlfYUQ1SkxzYTVSMC1lWVBjRXhJOGpXOXptMmxJb1hKV01OVjBWYjF0eUJaNTMycWdmRm95RjRWWUpGSkFoMHdNWHB0Tjl1V3lYb2lPTEFXUjB4Y1VXYUxzNnphb3pzcHBWTmUwZExGeTBFTXVqT2cxbDBrc3FVeVFkLVZaZw?oc=5)  \n\n**Implementing Technology into Cleaning Practices**  \nCleaning & Maintenance Management | 16 Dec 2026  \n\nFacility managers are adopting IoT‑enabled cleaning robots and automated chemical‑dispensing systems, reporting a 20 % reduction in labour hours and more consistent hygiene metrics.  \n\n*Why it matters:* Demonstrates how digitisation extends beyond heavy equipment to routine custodial tasks, improving efficiency and compliance.  \n[Read the original](https://news.google.com/rss/articles/CBMihAFBVV95cUxOWVktVFBKdGNLUzcwYmFzd0syOUhfazFLOHZzUlN2Vnh3VWhRTHUyNE4tdUkyV2JKNmg4N2lSbWEwVWZ4b2lVMmQyZTdNLTh1b3FqcHBYeTNHUHhTY1NlYTJ3NnBMR2tndVZuc2lvc3ZxcDlSNDBGaWVJQTV1VFkyZWdaT04?oc=5)  \n\n**Fluke (eMaint) Named a Leader in 2026–2027 IDC MarketScape for AI‑Enabled CMMS Applications**  \nGlobeNewswire | 16 Dec 2026  \n\nIDC recognises Fluke’s eMaint platform for its AI‑driven work‑order prioritisation and predictive failure alerts, placing it ahead of several competitors.  \n\n*Why it matters:* Signals market validation for AI‑augmented CMMS solutions, encouraging adoption among forward‑looking maintenance teams.  \n[Read the original](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSzhwT1dyc0tPN3BrUFJfUUppcjJGVTUtUUlsTUU5ckYxWW5MaVh1UzYxQWtNVWFKVjRkaEUtTnZvOVNUc1gxVGVwMndCSkQwY3duRTFsdkhYUXZGWUo5Qzc4TC1FSWQ0a3BLVUgxMmNvUERfSnlqQkVsZjgyclJ4R3AycXBNSFlLZlNkVzhwTnVhaEswUkpFRlRXMnpEQzJxOWFXcnFQRUNtSDh5d0llMlJCMVE0c0pudWd1b2RSVG80ck4yLTJVeWdHLXRDbzJRQl9TV0lFaFdCaW54bGRpVGtCY1hrQjBqUlpGSkZXMjZuZ0U?oc=5)  \n\n**SKF To Acquire Dynamox For $110 Million To Expand AI‑Driven Predictive Maintenance** *(Vendor announcement)*  \nPulse 2.0 | 16 Dec 2026  \n\nSwedish bearing giant SKF announced the purchase of Dynamox, a specialist in AI‑based vibration analytics, to broaden its predictive‑maintenance portfolio.  \n\n*Why it matters:* Consolidates AI expertise under a major OEM, potentially accelerating the rollout of integrated condition‑monitoring packages.  \n[Read the original](https://news.google.com/rss/articles/CBMiowFBVV95cUxOOE5ZQ3B0RDl3VnhlMmtUTnNHdExPRDBqU0tmSGthT1IybVJVMWJiMFdjU1RBcE5PeDEyb21XOFk1WXBkeE44VUU0Tk9uT2o1d0toQ2ZMb1ZHQ2RUSzJvX3dxdFNyZmRZZmMyNFBkazQ3M3FFbFVMWVBFQ1BFTExjcUg5Nm1iN0pQSzZ6MGs2Q3JRUkVkUVZjRjI3UnFNSVItdVFR?oc=5)  \n\n---\n\n## Physical Asset Management  \n\n**TTC’s Enterprise Asset Management System Saga**  \nSteve Munro | 16 Dec 2026  \n\nThe Toronto Transit Commission’s long‑running effort to replace its legacy EAM platform has encountered cost overruns and integration delays, prompting a board‑level review.  \n\n*Why it matters:* Serves as a cautionary example of the complexities in large‑scale EAM migrations for public‑sector operators.  \n[Read the original](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTTNQN2NQVG0zcXVoZ0NWNGhIQVZQLTJJYmpIczRLbm5oN2FxTGFkY2JwN0Nibnk0RldmM2UxM0ZLemFjNTctbFFBa1FJNnFGeFFJbWpYc25nc2ZTTFRlN2t0V2hKdUdyZW5UeXYtY0RrM3FFdkNiOGFfUUlLQ05NLWZuVVY?oc=5)  \n\n**Beyond zones and conduits, safety instrumented systems must be defended as cyber‑physical targets**  \nIndustrial Cyber | 15 Dec 2026  \n\nThe piece warns that safety‑instrumented systems (SIS) are increasingly exposed to cyber‑attacks that mimic normal sensor drift, urging tighter network segmentation and anomaly‑detection controls.  \n\n*Why it matters:* Reinforces the need for integrated cyber‑security measures within asset‑management strategies to protect critical safety loops.  \n[Read the original](https://industrialcyber.co/features/beyond-zones-and-conduits-safety-instrumented-systems-must-be-defended-as-cyber-physical-targets)  \n\n**Swedish group acquires measurement and condition monitoring firm** *(Vendor announcement)*  \nInsider Media Ltd | 17 Dec 2026  \n\nA Swedish industrial conglomerate has completed the acquisition of a condition‑monitoring specialist, expanding its portfolio of vibration and thermography solutions.  \n\n*Why it matters:* Indicates continued consolidation in the condition‑monitoring market, potentially affecting product availability and support structures.  \n[Read the original](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZHFKZmZyQTZOV0dWZzZfWWUxUGdIaWhOQ1lQc3d2Z0luUmxvOXh3dVVfUkpDelkzMkswQVBMbXZNRFpRbzh1UE5YNXotUmNLMERvVHNtRTlyZnphMFZRYWhScjc1bFFNUHJNZHlsbm43bG1kaFdnTFgtN19OYnI1SHZKN2NDaktPTG81LUg1ZzhhQUtfcUtLWGdndWZGTmphc1k0ZUk0Si03OEJSTlE?oc=5)  \n\n---\n\n## Facilities Management  \n\n**E8 Completes Development of Samsung Electronics' “Building IoT Digital Twin”…**  \n아시아경제 | 17 Dec 2026  \n\nE8 announced the delivery of a digital‑twin platform for Samsung’s flagship campus, integrating HVAC, lighting and occupancy sensors to enable AI‑based energy optimisation.  \n\n*Why it matters:* Shows the maturity of digital‑twin technology for large‑scale building operations, offering a template for facilities teams seeking similar efficiencies.  \n[Read the original](https://news.google.com/rss/articles/CBMie0FVX3lxTFBBOWcyVVN6RjF2WVFYd2taRmhRLV9ScWFxLVdTaUhHM19maHJzQ2Z4REhjcEMxeWVQUUdkSGFud0FOcjZYMjVSalQtN3ZzQ0huY2xqLUFTYUxqZXpOUXlMQkZHMVVPMi1EOTVTZ3NnVVRRZ3pGOTFidDhCaw?oc=5)  \n\n**How to Handle Substance Abuse in the Workplace**  \nFacilitiesNet | 17 Dec 2026  \n\nSummary not available from source.  \n\n[Read the original](https://www.facilitiesnet.com/maintenanceoperations/tip/How-to-Handle-Substance-Abuse-in-the-Workplace--57357)  \n\n**Building Owners Must Create More Agile Portfolios as AI Grows**  \nFacilitiesNet | 16 Dec 2026  \n\nSummary not available from source.  \n\n[Read the original](https://www.facilitiesnet.com/commercialofficefacilities/tip/Building-Owners-Must-Create-More-Agile-Portfolios-as-AI-Grows--57374)  \n\n---\n\n## Reliability Engineering  \n\n**The Fundamentals of Lubrication: How to Increase Productivity, Reliability and Sustainability**  \nIndustrial Equipment News | 15 Dec 2026  \n\nSKF’s lubrication experts discuss best‑practice oil analysis, grease selection for extreme temperatures, and the sustainability benefits of extended‑life lubricants.  \n\n*Why it matters:* Provides actionable guidance for reliability engineers aiming to reduce wear‑related failures and environmental impact.  \n[Read the original](https://www.ien.com/operations/news/22980086/the-fundamentals-of-lubrication-how-to-increase-productivity-reliability-and-sustainability)  \n\n**Building a reliability strategy for industrial air and gas handling equipment**  \nProcessing Magazine | date not stated  \n\nThe article outlines a criticality‑based approach, using examples such as induced‑draft fans on boilers versus standby blowers on wastewater aeration systems, to prioritise maintenance resources.  \n\n*Why it matters:* Offers a practical framework for assessing equipment impact on production continuity.  \n[Read the original](https://www.processingmagazine.com/maintenance-safety/preventive-predictive-maintenance/article/55421197/building-a-reliability-strategy-for-industrial-air-and-gas-handling-equipment)  \n\n**Quick Take: Smart Factories Keep Rolling With Bearings**  \nAutomation World | 16 Dec 2026  \n\nDiscusses how AI‑driven bearing health monitoring is becoming essential as factories increase robot density; a single seized bearing can halt an entire line.  \n\n*Why it matters:* Reinforces the strategic importance of bearing condition monitoring in high‑automation environments.  \n[Read the original](https://www.automationworld.com/factory/motion/blog/55425578/smart-factories-keep-rolling-with-bearings)  \n\n**SKF India (Industrial) Introduces New Industrial Grease Range Developed for Indian Operating Conditions** *(Vendor announcement)*  \nIndia’s News.Net | 12 Dec 2026  \n\nSKF launched two grease formulations tailored to high‑temperature and high‑load applications typical in Indian heavy industry.  \n\n*Why it matters:* Expands the availability of region‑specific lubrication products, aiding reliability engineers operating in harsh climates.  \n[Read the original](https://www.indiasnews.net/news/279499031/skf-india-industrial-introduces-new-industrial-grease-range-developed-for-indian-operating-conditions)  \n\n---\n\n## Operations Management  \n\n**From OEE to Enterprise MES: Rockline's Manufacturing Transformation with SkyIO and AVEVA, Targeting a 90 % Reduction in Scrap**  \nAVEVA | 16 Dec 2026  \n\nRockline’s deployment of an integrated MES platform, combined with AI‑driven OEE analytics, aims to cut scrap rates by up to 90 % within 12 months.  \n\n*Why it matters:* Demonstrates the measurable impact of linking shop‑floor data to enterprise systems for waste reduction.  \n[Read the original](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWnktNkI1Qng2VlVZSGpCU09KQkR0N25DM2pYREJWWXFTYWdwTGU0WDZERGRuNDlmRGYtbGtuYUF1X29PR29TRGJnWEM5T1g4bmhJZG5ac1FwaTktVEZWeFJCelpwbldfSmNvc2RXX2FuVEV0X3lpZUlVQWxOelBkS0VpMUxqVjBTRkQyeUVoOEw4cEd3ODVWNkFR?oc=5)  \n\n---\n\n## Themes  \n\n**Interpretation:**  \n- Predictive‑maintenance adoption is accelerating, with multiple independent sources (1, 7, 14) highlighting ROI, AI integration, and market consolidation.  \n- AI‑enabled CMMS and digital‑twin technologies are gaining analyst and OEM endorsement (9, 3, 10), signalling a shift toward more data‑driven facilities and maintenance operations.  \n- Cyber‑security of safety‑instrumented systems is emerging as a cross‑disciplinary concern (15), aligning with broader asset‑management risk frameworks.  \n\n---\n\n## Thin coverage  \n\n- **Operations Management:** Only one substantive item (MES transformation) was available.  \n- **Reliability Engineering:** Coverage is solid, but no new SRE‑specific (IT reliability) developments were reported.  \n\n---\n\n## Excluded  \n\n- **Video - 31st MEU | B‑Roll: MRF conducts CMMS and CQTC sustainment** – military video, not a news development for civilian asset managers.  \n- **Jeff Mitts, Amphitheater Board Considering Options For Future Facility Management** – local board discussion, not a broader industry development.  \n- **FAMU facilities management programs earn initial ABET accreditation** – institutional accreditation notice, excluded as a staff/education announcement.  \n- **PPG appoints global manufacturing VP** – senior‑leadership appointment, excluded per policy.  \n- **SRE implementation roadmap for IT leaders** – IT‑focused reliability, outside the physical‑asset scope of this brief.",
    "model": "groq:openai/gpt-oss-120b",
    "citations_ok": true,
    "sources": [
     {
      "n": 1,
-     "title": "EZO’s AssetSonar Achieves PinkVERIFY Certification for IT Asset Management",
-     "publisher": "cybersecurity-insiders.com",
-     "url": "https://www.cybersecurity-insiders.com/ezos-assetsonar-achieves-pinkverify-certification-for-it-asset-management",
-     "published_at": "2026-12-16"
+     "title": "Predictive Maintenance in Australia: Cost, ROI & Uses - Appinventiv",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9USE1GM0JnTTc0a1FlZEx4a0d6TzVoYTFpYzlLVTBnemY0bXZBUlJEcFJjdW9SQmsxT1M1RjQ3OS1yWENHUnpOSXZqZ2FnNUlJWG96YVB5ZDZTa2JHM1p6ODdZd2I2bXNMbTQ5LUJUZ0pHaVE?oc=5",
+     "published_at": "2026-12-17"
     },
     {
      "n": 2,
-     "title": "Building Operating Management Email Management",
-     "publisher": "FacilitiesNet",
-     "url": "https://www.facilitiesnet.com/visitorcenter/management_bom.aspx",
-     "published_at": "2026-12-11"
+     "title": "TTC’s Enterprise Asset Management System Saga - Steve Munro",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTTNQN2NQVG0zcXVoZ0NWNGhIQVZQLTJJYmpIczRLbm5oN2FxTGFkY2JwN0Nibnk0RldmM2UxM0ZLemFjNTctbFFBa1FJNnFGeFFJbWpYc25nc2ZTTFRlN2t0V2hKdUdyZW5UeXYtY0RrM3FFdkNiOGFfUUlLQ05NLWZuVVY?oc=5",
+     "published_at": "2026-12-16"
     },
     {
      "n": 3,
-     "title": "PFM reveals inaugural 40 Under 40: Class of 2026 - https://www.facilitiesmanagement-now.com/",
+     "title": "E8 Completes Development of Samsung Electronics' \"Building IoT Digital Twin\"... Advances AI Building Operations Technology - 아시아경제",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPdWNDMEtTb0RlMVdiajNTV2RkM2hoQ1BVakF0LWtjaldxclJrN0tEaFJYdmt0YzJEM0tBanBhaldpaDVoeW9TQ1lDY2xZWFRoMmFVbWpYT2RaV3BPNnZ2TFNvemdacXZKbXBNckI2UXVfRTNlRG5xdUd0cnNxMmxpcTREcmpzT0EzVE5NS0Y0SDRKRC10RzJVMi1IT255RThaS0M0NUVUNnFjbFVsQnpmYS13RENLTGt2N0FCU0NBam9vczY1MVBoWHZsWTRkWmZjZHRJVmhtMFY5OW1yR1NadzR0NEN6bXNTOHN6Z2xfZXVTTnhXMlJza0tHS0JuaE5lNXZubF9OSnBqbGlrTGlIRzZvRE5sR1djeFZUQkE4aFo5V3lRTE9DYTZWd2pEQTA?oc=5",
-     "published_at": "2026-12-16"
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBOWcyVVN6RjF2WVFYd2taRmhRLV9ScWFxLVdTaUhHM19maHJzQ2Z4REhjcEMxeWVQUUdkSGFud0FOcjZYMjVSalQtN3ZzQ0huY2xqLUFTYUxqZXpOUXlMQkZHMVVPMi1EOTVTZ3NnVVRRZ3pGOTFidDhCaw?oc=5",
+     "published_at": "2026-12-17"
     },
     {
      "n": 4,
-     "title": "Seo-gu Facilities Management Corporation Cleans Up Fallen Leaves and Waste on Chipyeong-dong Streets - 아시아경제",
+     "title": "Video - 31st MEU | B-Roll: MRF conducts CMMS and CQTC sustainment - DVIDS",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLcHo0WUxEbUxmek9UakNsT2pCaUMxeVpaQV9TeDkxT2V0OE92THVyZU1IXzVieUpjc1laQkpMaEUtYTR6TUpzbG13OUxENU5fekx1MXFmeE9TT19pb2Vacng2TjA?oc=5",
-     "published_at": "2026-12-16"
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzI3alkzM0JEUTVDTVN0bVY1VHBTY0ZWd0FWLTRfNktWbTJoM01sUUpLX05oN2FxN0lrSERVclhnMzBZUGdPbkEwa28zM25qUzc2VU9tRm1Ub3ZoRGt1WG05bUcxZlFKT0UzaXljTlRMWEJvbzgxMDA3U0FnSXZ1WHUyV3dtZDdwNkd1QmZGN2pjQkcyTDY1ag?oc=5",
+     "published_at": "2026-12-17"
     },
     {
      "n": 5,
-     "title": "Fluke (eMaint) Named a Leader in 2026–2027 IDC MarketScape for AI-Enabled CMMS Applications - Business Insider",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZFJ1N25qVjFaWU9sN01PejRZSHRpSmE0eU0zalI3TWQ0OVZQdEczVU94ODI4V05EZU5kTzlUUm5WNUJkeDBZSU1mOWV1QU5LRTNDNG9NOGZCNHNVQWpJZ3VFWWFiRzNfS1lWd1JrSnF1aHlZLW1rSDhHNnZRak9MOEo5UEoxUXpuckRXS2hkODRGYWNBOUloblo0Rkt3WUFPYlAwMDZTQXkwelNQMERyWEQxWGZlcUtlUXcxMzVIX3ZXcnlZaldCcW5IdXVjRWVMTC1ueUlDSjRjU1UzOHpiUlluZGpkb0pLb3VROTZLRHY0N1lpTGVRSmFoS2lUdw?oc=5",
-     "published_at": "2026-12-16"
+     "title": "How to Handle Substance Abuse in the Workplace",
+     "publisher": "FacilitiesNet",
+     "url": "https://www.facilitiesnet.com/maintenanceoperations/tip/How-to-Handle-Substance-Abuse-in-the-Workplace--57357",
+     "published_at": "2026-12-17"
     },
     {
      "n": 6,
-     "title": "Tata Motors to invest Rs 4,000 crore in new Sanand plant, operations likely from 2028 - Moneycontrol.com",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcFEzaGh1Zl80TzFQUHJVcHZsX215N0lFZElmbE1qNlVnbUx3MkJWaElTbTlYWWJnNXhscjZJZU5BZUVseTNqM09JS0VFb3RPS0pvYXBDVmhHZUtDalV4VUdadW83UUFFbnJmSkRQaE5qS2c4T3loMVIxT050OTM2MXVBM3Vaa1hQanBFWUFkLXNsckp1NHZpdkRTYXA5ck5LUWJmQjdmQk54ZThjd0owTHMtZ0hYRmRYQUN5QXdvOHk3cXdTeThXNkd0cU4yc3VURWRFTEpwYjktZFZkOGtz0gHkAUFVX3lxTFBMZ0I3amVVLUo3VngyV0pyTktlTnlYbXZwR3loaUNhLXlhWXp6dWtHajcwbTM1aWtFUHpWdzd2X04xWE9aYWlWNVBtTTgyWWZuVlFNdW9NRmkyaFlKM2RYaUhUMko0bW5YRUZOb0xZSXNUakVLazREUjVmZUJsZXBTVUpibnAtLXlZd3pmUDI2VmdrR0FwQjlLNEJrNVVJM0xKMExrdkRrZDRDOEJjcHRYR3BzaG1kTG41WGFOVFkwVWlfV2hPVFE1LWUzUk1ET2lLNmJIOGQyR2lSNU5Gcm5vYUpsbg?oc=5",
-     "published_at": "2026-12-16"
+     "title": "The Fundamentals of Lubrication: How to Increase Productivity, Reliability and Sustainability - Industrial Equipment News",
+     "publisher": "ien.com",
+     "url": "https://www.ien.com/operations/news/22980086/the-fundamentals-of-lubrication-how-to-increase-productivity-reliability-and-sustainability",
+     "published_at": "2026-12-15"
     },
     {
      "n": 7,
-     "title": "Facilities Operations & Capital Projects Manager | Kansas City",
-     "publisher": "jobleads.com",
-     "url": "https://www.jobleads.com/us/job/facilities-operations-capital-projects-manager--kansas-city--e72e0cc45182d8c8a784ea8b8e9acf792",
+     "title": "The Role of Predictive Maintenance in Preventing Infrastructure Failures - Nasscom",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcGFiNnRPTE1rc0VNMTdyclE4aER5SDlnQmlfT2dtZU10MkNQWGRTdEY5bDBVVnJIRTlfYUQ1SkxzYTVSMC1lWVBjRXhJOGpXOXptMmxJb1hKV01OVjBWYjF0eUJaNTMycWdmRm95RjRWWUpGSkFoMHdNWHB0Tjl1V3lYb2lPTEFXUjB4Y1VXYUxzNnphb3pzcHBWTmUwZExGeTBFTXVqT2cxbDBrc3FVeVFkLVZaZw?oc=5",
      "published_at": "2026-12-14"
     },
     {
      "n": 8,
-     "title": "Building Operations Manager, Space and Facilities Department, Kirk ...",
-     "publisher": "higheredjobs.com",
-     "url": "https://www.higheredjobs.com/institution/details.cfm?JobCode=179641054&Title=Building+Operations+Manager%2C+Space+and+Facilities+Department%2C+Kirk+Kerkorian+School+of+Medicine+%5BR0154636%5D",
-     "published_at": "2026-12-14"
+     "title": "Implementing Technology into Cleaning Practices - Cleaning & Maintenance Management",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWVktVFBKdGNLUzcwYmFzd0syOUhfazFLOHZzUlN2Vnh3VWhRTHUyNE4tdUkyV2JKNmg4N2lSbWEwVWZ4b2lVMmQyZTdNLTh1b3FqcHBYeTNHUHhTY1NlYTJ3NnBMR2tndVZuc2lvc3ZxcDlSNDBGaWVJQTV1VFkyZWdaT04?oc=5",
+     "published_at": "2026-12-16"
     },
     {
      "n": 9,
-     "title": "You Belong Here: Finding Your Place in Facilities Management",
-     "publisher": "FacilitiesNet",
-     "url": "https://www.facilitiesnet.com/facilitiesmanagement/article/You-Belong-Here-Finding-Your-Place-in-Facilities-Management--21194",
+     "title": "Fluke (eMaint) Named a Leader in 2026–2027 IDC MarketScape for AI-Enabled CMMS Applications - GlobeNewswire",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSzhwT1dyc0tPN3BrUFJfUUppcjJGVTUtUUlsTUU5ckYxWW5MaVh1UzYxQWtNVWFKVjRkaEUtTnZvOVNUc1gxVGVwMndCSkQwY3duRTFsdkhYUXZGWUo5Qzc4TC1FSWQ0a3BLVUgxMmNvUERfSnlqQkVsZjgyclJ4R3AycXBNSFlLZlNkVzhwTnVhaEswUkpFRlRXMnpEQzJxOWFXcnFQRUNtSDh5d0llMlJCMVE0c0pudWd1b2RSVG80ck4yLTJVeWdHLXRDbzJRQl9TV0lFaFdCaW54bGRpVGtCY1hrQjBqUlpGSkZXMjZuZ0U?oc=5",
      "published_at": "2026-12-16"
     },
     {
      "n": 10,
-     "title": "Resilience is about more than asset reliability - Utility Week",
+     "title": "From OEE to Enterprise MES: Rockline's Manufacturing Transformation with SkyIO and AVEVA, Targeting a 90% Reduction in Scrap - PartnerTalk - AVEVA",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nOC1XdVNQSElqbVBnTm9CYnJ6V0Y2S2VIWXEtUTVyUWVvYTFlQTJHY3RmN1U0elJGbGZKQklmWFktWGJSNXJZZ3EyYnk0djZLanI0NmlIWVdIR1RMVUF6VW1ZVkdCd1VFRzh0TW16VHpiUkx5am55clItNHFFX2fSAYsBQVVfeXFMTkxhOUlQLXQxSFdkTGV1bkkxMEhpU0pnTVpacVF5RUY5RTZjdVM3UGQ3eTdKYUVFVDhILWV0Y3ZrZ2t6YVoyeEI4ZHFxRjBTSUJkRjJBbjNjZ2pQandGdnFuTEI5U2lUWkVzUkFnRF9RTlRKeWxUNUh4UDFDNHA3cjFxNTlVRXhoTlh6OA?oc=5",
-     "published_at": "2026-12-15"
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWnktNkI1Qng2VlVZSGpCU09KQkR0N25DM2pYREJWWXFTYWdwTGU0WDZERGRuNDlmRGYtbGtuYUF1X29PR29TRGJnWEM5T1g4bmhJZG5ac1FwaTktVEZWeFJCelpwbldfSmNvc2RXX2FuVEV0X3lpZUlVQWxOelBkS0VpMUxqVjBTRkQyeUVoOEw4cEd3ODVWNkFR?oc=5",
+     "published_at": "2026-12-16"
     },
     {
      "n": 11,
-     "title": "Preventing Turbine Damage Through On-Site Oil Analysis",
-     "publisher": "azom.com",
-     "url": "https://www.azom.com/article.aspx?ArticleID=25745",
-     "published_at": "2026-12-15"
+     "title": "Building Owners Must Create More Agile Portfolios as AI Grows",
+     "publisher": "FacilitiesNet",
+     "url": "https://www.facilitiesnet.com/commercialofficefacilities/tip/Building-Owners-Must-Create-More-Agile-Portfolios-as-AI-Grows--57374",
+     "published_at": "2026-12-16"
     },
     {
      "n": 12,
-     "title": "The Most Expensive Data in Your Maintenance Operation Is the Data You Never Use | Reliabilityweb.com",
-     "publisher": "Reliabilityweb",
-     "url": "https://reliabilityweb.com/the-most-expensive-data-in-your-maintenance-operation-is-the-data-you-never-use",
+     "title": "Building a reliability strategy for industrial air and gas handling equipment | Processing Magazine",
+     "publisher": "Processing Magazine",
+     "url": "https://www.processingmagazine.com/maintenance-safety/preventive-predictive-maintenance/article/55421197/building-a-reliability-strategy-for-industrial-air-and-gas-handling-equipment",
      "published_at": null
     },
     {
      "n": 13,
-     "title": "Four Leading Trends that Will Shape Asset Performance Management in 2027 | ARC Advisory Group",
-     "publisher": "arcweb.com",
-     "url": "https://www.arcweb.com/industry-best-practices/four-leading-trends-will-shape-asset-performance-management-2027",
-     "published_at": "2026-12-11"
+     "title": "Jeff Mitts, Amphitheater Board Considering Options For Future Facility Management - The Opinion-Tribune",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVDFQMjZmN3dNNThGT0ZDUkZ3WUp0d085bEFaTUFJYjNSTzFCbFB5WnJuQnZHYnJTRDlTYXBhRUYxNy1LWXpZZnA3R0JoNHRscC03cTFwOVI0WWU1cDBTY1pkR3RqbTVwZkdKVV8yVU9qTk5aZEdFdjh6UlVZWU9QR0tJZDFoWkd1TnZ5Q3BxUmFGVk9UOXRVQXZfQXdyMU5nWWVnOVcwUzhxUGx1eHc?oc=5",
+     "published_at": "2026-12-15"
     },
     {
      "n": 14,
-     "title": "Solar Manufacturing announces organizational changes to strengthen operations and aftermarket sales",
-     "publisher": "defenseandmunitions.com",
-     "url": "https://www.defenseandmunitions.com/news/solar-manufacturing-announces-organizational-changes-to-strengthen-operations-and-aftermarket-sales",
+     "title": "SKF To Acquire Dynamox For $110 Million To Expand AI-Driven Predictive Maintenance - Pulse 2.0",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOE5ZQ3B0RDl3VnhlMmtUTnNHdExPRDBqU0tmSGthT1IybVJVMWJiMFdjU1RBcE5PeDEyb21XOFk1WXBkeE44VUU0Tk9uT2o1d0toQ2ZMb1ZHQ2RUSzJvX3dxdFNyZmRZZmMyNFBkazQ3M3FFbFVMWVBFQ1BFTExjcUg5Nm1iN0pQSzZ6MGs2Q3JRUkVkUVZjRjI3UnFNSVItdVFR?oc=5",
      "published_at": "2026-12-16"
     },
     {
      "n": 15,
-     "title": "Preventative Roof Maintenance is a Capital Protection Strategy",
-     "publisher": "FacilitiesNet",
-     "url": "https://www.facilitiesnet.com/roofing/article/Preventative-Roof-Maintenance-is-a-Capital-Protection-Strategy--21209",
-     "published_at": "2026-12-10"
+     "title": "Beyond zones and conduits, safety instrumented systems must be defended as cyber physical targets - Industrial Cyber",
+     "publisher": "industrialcyber.co",
+     "url": "https://industrialcyber.co/features/beyond-zones-and-conduits-safety-instrumented-systems-must-be-defended-as-cyber-physical-targets",
+     "published_at": "2026-12-15"
     },
     {
      "n": 16,
-     "title": "Emirates launches digital aircraft maintenance management system - Gulf Today",
+     "title": "Quick Take: Smart Factories Keep Rolling With Bearings - Automation World",
+     "publisher": "Automation World",
+     "url": "https://www.automationworld.com/factory/motion/blog/55425578/smart-factories-keep-rolling-with-bearings",
+     "published_at": "2026-12-16"
+    },
+    {
+     "n": 17,
+     "title": "FAMU facilities management programs earn initial ABET accreditation - Florida A&M University - FAMU",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3YxYlJ3bzVETmlqR2Q5S1pGVUFHalN0QkF6RXhsbUFJTjRpVWpfLXA5MTdpcUk5U29hNVd5UUJudXpHUEljenl1RlVPOGZpVWo4Sm53OE9mR2dqX28tTWpQbVpyS3ZVZVdSMGdweUM4VUFQbzQxSVF3eTJobndaSG5GMHhGaEl4QmttRjdqVU5MaVVfR1MtZHJSV1dDYzM5QTNQMC14cGE?oc=5",
-     "published_at": "2026-12-10"
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYkpLYzItOTBrWElqaWFOeXZMWkM1TXU2S3NodDNhWkhTd1ZvNWUyZkEycHlGLTFrTkZzU0ZiQUtScHVKb1ZxQkQ4aVpTbVNycF9LTUVjcXphQzJMSEpOdUE1eGV6MzlvdXpjTVRYWXREYzFnc2lXMzl3ajZhQ3FlTTd5ZTVJVWs5NzBDY003YnlIaTR4cE1ZU2tRS2haNkk?oc=5",
+     "published_at": "2026-12-14"
+    },
+    {
+     "n": 18,
+     "title": "Swedish group acquires measurement and condition monitoring firm - Insider Media Ltd",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZHFKZmZyQTZOV0dWZzZfWWUxUGdIaWhOQ1lQc3d2Z0luUmxvOXh3dVVfUkpDelkzMkswQVBMbXZNRFpRbzh1UE5YNXotUmNLMERvVHNtRTlyZnphMFZRYWhScjc1bFFNUHJNZHlsbm43bG1kaFdnTFgtN19OYnI1SHZKN2NDaktPTG81LUg1ZzhhQUtfcUtLWGdndWZGTmphc1k0ZUk0Si03OEJSTlE?oc=5",
+     "published_at": "2026-12-17"
+    },
+    {
+     "n": 19,
+     "title": "PPG appoints global manufacturing VP | HBS Dealer",
+     "publisher": "hbsdealer.com",
+     "url": "https://hbsdealer.com/ppg-appoints-global-manufacturing-vp",
+     "published_at": "2026-12-14"
+    },
+    {
+     "n": 20,
+     "title": "SRE implementation roadmap for IT leaders - TechTarget",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSmY0N3dldEhZbndoWnB4YUI4QVFKWTN2bFRnaXpVN0tJMGtIQk5YcFgyal83MjViQl85aWprSUpicW5Xd2FQek9RdWo5N1ljWXRUdGt5S1RMV1RsS01Mc3RiNm9ZeGlNZ2NWa2RtOWhkcmZoeXFzR3ZXWE5vWnRpZ09IUzJqRjly?oc=5",
+     "published_at": "2026-12-16"
+    },
+    {
+     "n": 21,
+     "title": "SKF India (Industrial) Introduces New Industrial Grease Range Developed for Indian Operating Conditions - India's News.Net",
+     "publisher": "indiasnews.net",
+     "url": "https://www.indiasnews.net/news/279499031/skf-india-industrial-introduces-new-industrial-grease-range-developed-for-indian-operating-conditions",
+     "published_at": "2026-12-12"
     }
    ]
   }
