@@ -9188,5 +9188,1003 @@
   },
   "model": "groq:openai/gpt-oss-120b",
   "at": "2026-12-16T12:01:47+00:00"
+ },
+ "case-studies.ai/use-cases/operational-technology/OT-006-railway-predictive-maintenance/implementation-guide": {
+  "data": {
+   "kind": "case_study",
+   "reason": "The page describes Norfolk Southern's implementation of trackside AI inspection portals to inspect moving freight cars, with named partners, starting challenges, deployment details, and measured defect detection outcomes.",
+   "organisation": "Norfolk Southern",
+   "partners": [
+    "Georgia Tech Research Institute"
+   ],
+   "country": "United States",
+   "asset": "rolling_stock",
+   "technologies": [
+    "computer_vision",
+    "deep_learning",
+    "cameras"
+   ],
+   "title": "Norfolk Southern Deploys Trackside AI Portals to Detect Railcar Defects",
+   "standfirst": "Norfolk Southern deployed automated trackside inspection portals with deep learning to detect railcar defects at track speed.",
+   "context": "Norfolk Southern transports over 7 million carloads annually across 22 states, historically relying on stationary visual checks and wayside sensors.",
+   "challenge": "Stationary inspections could not detect defects visible only during motion, and cracked wheels often remained undetectable until catastrophic failure.",
+   "approach": "Partnering with the Georgia Tech Research Institute, the railroad built drive-through portals with 38 synchronized cameras and proprietary deep learning algorithms to inspect moving trains.",
+   "lessons": "The AI augments—not replaces—human inspectors. The portals detect defects that are difficult or impossible to see during stationary inspections, while our railroaders provide the critical judgment and hands-on expertise to access, validate and address issues.",
+   "outcome_quote": "In 2024, the portals found more than 25,000 mechanical defects that the mechanical team had to address.",
+   "results": [
+    {
+     "value": "more than 25,000",
+     "label": "mechanical defects found in 2024 requiring mechanical team action",
+     "quote": "In 2024, the portals found more than 25,000 mechanical defects that the mechanical team had to address."
+    },
+    {
+     "value": "87",
+     "label": "defects requiring an immediate train stop or speed reduction in 2024",
+     "quote": "Of those, 87 needed an immediate stop or a speed reduction."
+    },
+    {
+     "value": "over 50",
+     "label": "problematic wheels identified and removed from service between January 2025 and January 2026",
+     "quote": "By January 2026, the portals had also identified and removed from service over 50 wheels with issues since January 2025."
+    },
+    {
+     "value": "more than 75%",
+     "label": "of train traffic inspected by 10 portals",
+     "quote": "These now inspect more than 75% of the train traffic on Norfolk Southern lines."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": "2021",
+   "publisher_type": "other"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-17T06:04:42+00:00",
+  "html_date": ""
+ },
+ "railway-international.com/application-stories/91538-case-study-%E2%80%93-the-solution-for-hvac-modernisation-on-european-trains": {
+  "data": {
+   "kind": "other",
+   "reason": "The client/implementer is an unnamed HVAC manufacturer on unspecified European trains, so there is no named organisation that did the work.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-17T06:07:39+00:00"
+ },
+ "sciencedirect.com/science/article/pii/S0925231225031789": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is an academic journal article without a named railway operator, infrastructure manager, or company that carried out the work.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-17T06:08:53+00:00"
+ },
+ "zenodo.org/records/4059261/files/D3.2_Consolidated%20case%20study%20findings_LeMO.pdf": {
+  "data": {
+   "kind": "review",
+   "reason": "The text is the executive summary and front matter of an EU Horizon 2020 project deliverable reviewing multiple case studies, rather than a standalone railway case study with specific implementation details and measured outcomes.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "eu_research"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-17T06:09:03+00:00"
+ },
+ "kar.kent.ac.uk/79773": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is an academic paper repository record that does not name the specific operating organisation or company (referred only as 'the company' on Scotland's railway network) that performed the work, nor does it provide concrete measured outcomes in the abstract.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-17T06:10:00+00:00"
+ },
+ "hpe.com/us/en/customer-case-studies/documents/norfolk-southern.html": {
+  "data": {
+   "kind": "case_study",
+   "reason": "",
+   "organisation": "Norfolk Southern",
+   "partners": [
+    "HPE Aruba Networking"
+   ],
+   "country": "United States",
+   "asset": null,
+   "technologies": [
+    "HPE Aruba Central",
+    "CX switches",
+    "Wi‑Fi 6 series access points",
+    "ClearPass Policy Manager",
+    "EdgeConnect SD‑WAN"
+   ],
+   "title": "Norfolk Southern builds the railroad of the future",
+   "standfirst": "Norfolk Southern creates platform for digital transformation of rail operations",
+   "context": "Norfolk Southern operates one of North America's most expansive rail networks and aims to become a pioneer in the new rail industry by adding a digital layer.",
+   "challenge": "The company needed a highly reliable, resilient digital network to replace a disjointed network, reduce disruptions, and enable data‑driven automation.",
+   "approach": "Implemented HPE Aruba Networking solutions—including Aruba Central, CX switches, Wi‑Fi 6 access points, ClearPass Policy Manager and EdgeConnect SD‑WAN—to unify the network and support AI‑driven data collection and analysis.",
+   "lessons": null,
+   "outcome_quote": "Generates substantial annual savings in network operations",
+   "results": [
+    {
+     "value": "",
+     "label": "Annual savings",
+     "quote": "Generates substantial annual savings in network operations"
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:10:12+00:00",
+  "html_date": ""
+ },
+ "networkrail.co.uk/wp-content/uploads/2025/07/Technical-Authority-CP7-Delivery-Plan-Year-2-update.pdf": {
+  "data": {
+   "kind": "project_update",
+   "reason": "The page is a strategic delivery plan update rather than a specific case study; it lacks a distinct problem, solution and measured result for a single project.",
+   "organisation": "Network Rail",
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Technical Authority",
+   "standfirst": "Our delivery plan for Technical Authority Control Period 7 Year two update",
+   "context": "Technical Authority has developed an ambitious Control Period 7 (CP7) Delivery Plan which will be focused on reducing costs, improving health and safety, developing sustainability outcomes, and meeting the needs of our regional customers.",
+   "challenge": "Cyber risks are emerging at an accelerating rate. The Technical Authority’s role is to support regions in strengthening their securities protocols to protect critical national infrastructure and our passengers.",
+   "approach": "During the first year of CP7 we’ve successfully delivered our plans and we’re on‑schedule to deliver the efficiencies which we have committed. We’ve introduced many engineering standard changes which deliver real efficiency, adopted new technology and eliminated the requirement to use Victorian gunpowder detonators to provide safety protection for engineering worksites.",
+   "lessons": null,
+   "outcome_quote": "During the first year of CP7 we’ve successfully delivered our plans and we’re on‑schedule to deliver the efficiencies which we have committed.",
+   "results": [
+    {
+     "value": "£220m",
+     "label": "Reduction of standards impact to the business",
+     "quote": "Reduction of standards impact to the business £220m"
+    },
+    {
+     "value": "£50m",
+     "label": "Internal focus on capex and opex spend",
+     "quote": "Internal ta focus on capex and opex spend £50m"
+    },
+    {
+     "value": "£70m",
+     "label": "Deployment of R&D to drive regional efficiency",
+     "quote": "Deployment of R&D to drive regional efficiency £70m"
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "operator"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:10:19+00:00",
+  "html_date": ""
+ },
+ "networkrail.co.uk/stories/project-thumper-making-your-journeys-more-resilient": {
+  "data": {
+   "kind": "case_study",
+   "reason": "Contains named organisation, problem, actions taken, and measured outcome.",
+   "organisation": "Network Rail",
+   "partners": [
+    "Atkins Realis",
+    "Bluebell Railway"
+   ],
+   "country": "England",
+   "asset": "Tonbridge to Hastings line",
+   "technologies": [
+    "digital model",
+    "LiDAR scanning",
+    "monitoring tools"
+   ],
+   "title": "Project Thumper – making your journeys more resilient",
+   "standfirst": "We’ve launched a project to help us find new ways to tackle landslips in Sussex.",
+   "context": "Landslips are a growing challenge on the Tonbridge to Hastings line, built on unstable Wadhurst Clay, causing significant delays.",
+   "challenge": "Landslips caused 319,703 minutes of delays between 2019 and 2024 and the line has had the most earthwork failures in the past 20 years.",
+   "approach": "Network Rail created a detailed digital model using historical records, ground investigations and LiDAR, and partnered with Bluebell Railway and contractor Atkins Realis to test monitoring tools.",
+   "lessons": "With the right data and the right partnerships, we can move from reacting to landslips to preventing them altogether.",
+   "outcome_quote": "It’s delivered £34,831 in efficiencies so far",
+   "results": [
+    {
+     "value": "£34,831",
+     "label": "efficiencies",
+     "quote": "It’s delivered £34,831 in efficiencies so far"
+    }
+   ],
+   "published_date": "2025-07-21",
+   "published_date_quote": "Published 21 July 2025",
+   "project_year": null,
+   "publisher_type": "operator"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:10:28+00:00"
+ },
+ "cordis.europa.eu/project/id/101012456/reporting": {
+  "data": {
+   "kind": "project_update",
+   "reason": "The page reports on a Horizon 2020 project with objectives, work packages and interim results, but it does not present a single organisation’s problem, solution and measured outcome typical of a case study.",
+   "organisation": "TRAFIKVERKET - TRV",
+   "partners": [],
+   "country": "Sweden",
+   "asset": null,
+   "technologies": [],
+   "title": "IN2TRACK3 project reporting on railway condition monitoring",
+   "standfirst": "The IN2TRACK3 project aims to develop condition‑based monitoring and maintenance‑reducing technologies for Europe’s ageing rail network.",
+   "context": "European railways face increasing traffic and ageing infrastructure, making maintenance planning difficult and causing delays for passengers and freight.",
+   "challenge": "Infrastructure managers need timely information on track condition, but heavy traffic and limited access hinder traditional inspection methods.",
+   "approach": "The consortium investigates and prototypes condition‑based monitoring methods, sensor deployments, laser cladding, multibody models and other technologies to predict and reduce maintenance needs.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [
+    {
+     "value": "€ 11 147 715,05",
+     "label": "EU contribution",
+     "quote": "€ 11 147 715,05"
+    },
+    {
+     "value": "Sensors have been deployed.",
+     "label": "Condition monitoring procedure",
+     "quote": "Sensors have been deployed."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "eu_research"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:11:04+00:00",
+  "html_date": "2025-01-29"
+ },
+ "cordis.europa.eu/project/id/101101966": {
+  "data": {
+   "kind": "project_update",
+   "reason": "The page outlines the IAM4RAIL project’s objectives, technologies and intended approach but does not name a specific organisation that carried out work, nor does it describe a concrete problem, actions taken, or measured outcomes, which are required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [
+    "artificial intelligence",
+    "digital twins",
+    "robotics",
+    "additive manufacturing"
+   ],
+   "title": "IAM4RAIL: Integrated Rail Asset Management Project",
+   "standfirst": "EU‑funded project developing seven integrated demonstrators to improve rail asset management using AI, digital twins and advanced technologies.",
+   "context": "The European rail sector needs a cross‑border, interoperable approach to manage assets more efficiently.",
+   "challenge": "Current asset management lacks integration of condition data with decision tools and traffic management, leading to higher costs and lower reliability.",
+   "approach": "IAM4RAIL will combine advanced monitoring, AI, digital twins, robotics and additive manufacturing in seven demonstrators to optimise lifecycle costs and performance.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "eu_research"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:11:11+00:00"
+ },
+ "railway-international.com/news/104913-a-new-era-of-maintenance-strategy": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is an informational article about predictive maintenance and does not present a specific organisation, problem, work performed, and measured outcome required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:11:48+00:00"
+ },
+ "railway-news.com/key-technology-trends-transforming-rail-infrastructure-in-2026": {
+  "data": {
+   "kind": "review",
+   "reason": "The page describes general technology trends and does not present a specific organisation, problem, solution and measured outcome, which are required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [
+    "digital signalling",
+    "predictive maintenance",
+    "IoT",
+    "Artificial Intelligence"
+   ],
+   "title": "Key Technology Trends Transforming Rail Infrastructure in 2026",
+   "standfirst": "Rail infrastructure is undergoing rapid transformation as governments and operators modernise networks to increase capacity, safety, and sustainability.",
+   "context": "The article discusses how digitalisation and connectivity are shaping the emerging smart railway ecosystem.",
+   "challenge": "Operators need to increase capacity, safety and sustainability while modernising ageing rail networks.",
+   "approach": "Adoption of digital signalling, predictive maintenance, connected IoT platforms and AI are highlighted as key technologies driving the transformation.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": "2026-03-16",
+   "published_date_quote": "16 Mar 2026",
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:11:55+00:00"
+ },
+ "globalrailwayreview.com/article/223508/from-data-to-decisions-unlocking-rail-potential-with-digital-twins": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is an overview article discussing digital twins with several illustrative examples, not a dedicated case study focusing on a single organisation, problem, solution and measured outcome.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "From Data to Decisions: Unlocking Rail Potential with Digital Twins",
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": "2025-07-03",
+   "published_date_quote": "By Breda Kiely and Elizabeth Jordan - Global Railway Review 2025-07-03T11:57:13+01:00",
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:12:01+00:00"
+ },
+ "globalrailwayreview.com/news/223974/publicly-owned-train-operators-coordinate-maintenance-plans-to-improve-efficiency-and-reduce-depot-congestion": {
+  "data": {
+   "kind": "case_study",
+   "reason": "",
+   "organisation": "Northern, LNER and TransPennine Express",
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Publicly owned train operators coordinate maintenance plans to improve efficiency and reduce depot congestion",
+   "standfirst": "Northern, LNER and TransPennine Express collaborate at Heaton depot to maximise capacity and streamline maintenance across shared facilities.",
+   "context": "Train operators in public ownership have started coordinating maintenance plans at Heaton depot in Tyne & Wear to improve efficiency, with plans to expand the approach nationwide.",
+   "challenge": "Previously, the three operators scheduled work independently, causing capacity issues and bottlenecks as they moved train carriages on and off the site, especially during timetable changes.",
+   "approach": "All three operators, publicly owned under the Department for Transport Operator (DFTO), collaborate on a single depot plan to maximise capacity, engineering facilities, and track movements.",
+   "lessons": "This is exactly the kind of efficiency that public ownership delivers, with operators working together under one roof to cut waste and improve coordination where it matters.",
+   "outcome_quote": "Following the success at Heaton, DFTO plans to apply the same approach to other depots, with Neville Hill in West Yorkshire next in line.",
+   "results": [],
+   "published_date": "2025-07-03",
+   "published_date_quote": "By Gabriel Higgins 2025-07-03T12:24:56+01:00",
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:12:08+00:00"
+ },
+ "railwaypro.com/wp/innovations-for-cost-effective-track-maintenance": {
+  "data": {
+   "kind": "product_page",
+   "reason": "Not a case study: the page describes product innovations and general industry challenges without a specific organisation implementing a project, a defined problem, actions taken, and a measured outcome for that project.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Innovations for cost-effective track maintenance",
+   "standfirst": "Plasser & Theurer presents ten new machines and digital solutions aimed at improving efficiency, safety and sustainability in track maintenance.",
+   "context": "The article introduces the company's innovations showcased at the 29th International Exhibition of Track Technology (iaf) in Münster, highlighting the challenges facing the rail industry.",
+   "challenge": "The rail sector faces a shortage of skilled labour, high emissions and the need for faster, more efficient maintenance with shorter track possessions.",
+   "approach": "Plasser & Theurer responds with a combination of automation, digitalisation, electric and battery‑powered machines, and integrated maintenance concepts to enhance resource efficiency and safety.",
+   "lessons": null,
+   "outcome_quote": "By using modern track maintenance machines and digitally supported processes in a systematic way, resources can be utilized more efficiently, downtimes reduced, and maintenance intervals extended. The outcome is more economical, efficient, and sustainable railway lines.",
+   "results": [
+    {
+     "value": "over 99%",
+     "label": "correlation between recommended actions of the assistance system and the working methods of experienced machine operators",
+     "quote": "The Plasser TampingAssistant, used in Japan, demonstrates a correlation of over 99% between the recommended actions of the assistance system and the working methods of experienced machine operators."
+    }
+   ],
+   "published_date": "2025-05-01",
+   "published_date_quote": "May 1, 2025",
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:12:55+00:00"
+ },
+ "railjournal.com/fleet/russias-railway-crisis-endures": {
+  "data": {
+   "kind": "news",
+   "reason": "The page reports on a railway crisis with statistics and analysis but does not describe a specific organisation undertaking work, a defined problem, actions taken, and measured outcomes, which are required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Russia’s railway crisis endures - International Railway Journal",
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:13:01+00:00"
+ },
+ "kpmg.com/nl/en/home/insights/2026/04/prorail-and-kpmg-collaborate-ondata-driven-maintenance": {
+  "data": {
+   "kind": "case_study",
+   "reason": "Contains a named railway operator (ProRail), a clear problem (improve performance without new infrastructure), described actions (data‑driven AI roadmap, video inspection train, Azure platform, predictive maintenance), and an outcome statement (greater reliability, more predictable maintenance and increased capacity).",
+   "organisation": "ProRail",
+   "partners": [
+    "KPMG"
+   ],
+   "country": "Netherlands",
+   "asset": "rail network",
+   "technologies": [
+    "AI",
+    "Azure based big data platform",
+    "computer vision",
+    "machine learning",
+    "MLOps",
+    "Digital Twins",
+    "soft sensing"
+   ],
+   "title": "ProRail and KPMG collaborate on data-driven maintenance",
+   "standfirst": "Targeted use of AI and data to optimize asset performance.",
+   "context": "ProRail seeks to boost rail network performance while avoiding new infrastructure, making digitalisation a strategic lever under its Spoor naar morgen strategy.",
+   "challenge": "ProRail aims to improve the performance of the rail network without adding new infrastructure, needing better use of existing assets.",
+   "approach": "ProRail is building a long‑term roadmap that embeds data and AI into maintenance, shifting from reactive to predictive maintenance, with KPMG supporting initiatives such as a video inspection train, an Azure‑based big data platform, AI models, soft‑sensing and an MLOps approach.",
+   "lessons": "Digitalisation is not an IT project; it is an organisation‑wide development requiring learning and continuous improvement.",
+   "outcome_quote": "This leads to greater reliability, more predictable maintenance and increased capacity within the current network.",
+   "results": [
+    {
+     "value": "",
+     "label": "",
+     "quote": "This leads to greater reliability, more predictable maintenance and increased capacity within the current network."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:13:11+00:00",
+  "html_date": ""
+ },
+ "es-la.bentley.com/ebook-ausrailplus-en-lr": {
+  "data": {
+   "kind": "case_study",
+   "reason": "The page describes a named organisation (PT Wijaya Karya (Persero) Tbk), a clear problem, the actions taken, and measured outcomes.",
+   "organisation": "PT Wijaya Karya (Persero) Tbk (WIKA)",
+   "partners": [
+    "Bentley Systems"
+   ],
+   "country": "Indonesia",
+   "asset": "LRT Jakarta Phase 1",
+   "technologies": [
+    "ContextCapture",
+    "LumenRT",
+    "Pointools"
+   ],
+   "title": "Inspection of LRT Jakarta Phase 1 Using 3D Data Capture",
+   "standfirst": "WIKA needed to speed up structural health monitoring of Jakarta’s first light‑rail line without disrupting service. Using Bentley’s reality‑capture tools they built a digital twin to accelerate inspection.",
+   "context": "The LRT Jakarta Phase 1 is the first light‑rail line in Indonesia’s capital, aimed at reducing traffic congestion. The owner required regular structural health monitoring of the line.",
+   "challenge": "WIKA faced the challenge of safely surveying the rail line in a dense urban area within a short timeframe without interrupting service.",
+   "approach": "They used Bentley’s ContextCapture to generate a 3D reality mesh from aerial photos and terrestrial laser scanning, integrating reality modeling with virtual and mixed reality technology to establish a digital twin for smart inspection.",
+   "lessons": null,
+   "outcome_quote": "Bentley’s dynamic, interoperable reality modeling solution saved up to 41% in costs and enabled WIKA to complete the inspection twice as fast as conventional methods.",
+   "results": [
+    {
+     "value": "up to 41%",
+     "label": "cost savings",
+     "quote": "Bentley’s dynamic, interoperable reality modeling solution saved up to 41% in costs and enabled WIKA to complete the inspection twice as fast as conventional methods."
+    },
+    {
+     "value": "twice as fast",
+     "label": "inspection speed increase",
+     "quote": "Bentley’s dynamic, interoperable reality modeling solution saved up to 41% in costs and enabled WIKA to complete the inspection twice as fast as conventional methods."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:13:26+00:00",
+  "html_date": ""
+ },
+ "aktuell.plassertheurer.com/en/aktuell144/15-wie-die-digitalisierung-der-schieneninstandhaltung-das-asset-management-ver%C3%A4ndert": {
+  "data": {
+   "kind": "review",
+   "reason": "The page describes the evolution of rail maintenance in the Netherlands but does not provide a specific measured outcome for a particular organisation's work, so it does not meet the case study criteria.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [
+    "measurement trains",
+    "ultrasonic measurement",
+    "geometry",
+    "switch inspections",
+    "video data",
+    "intelligent tamping machines",
+    "workplace safety systems (ZKL3000-RC/ RCS3000)"
+   ],
+   "title": "How the digitalization of rail maintenance is reshaping asset management",
+   "standfirst": "Digitalisation transforms rail maintenance from reactive to predictive, driven by ProRail and contractors in the Netherlands.",
+   "context": "Rail networks worldwide face increasing demand and shrinking maintenance windows, prompting the Netherlands to shift from output‑based to performance‑based contracts and adopt digital inspection methods.",
+   "challenge": "Maintain ageing infrastructure to required standards with less time and fewer resources.",
+   "approach": "Introduce performance‑based contracts, deploy measurement trains and sensors, analyse data to predict defects, and use intelligent tamping and safety systems to minimise disruption.",
+   "lessons": "digitalization is not simply a technology investment, but rather it is an organizational and contractual transformation.",
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:13:50+00:00"
+ },
+ "aveva.com/en/perspectives/blog/prorail-optimizes-operations-in-one-of-the-worlds-busiest-railways": {
+  "data": {
+   "kind": "project_update",
+   "reason": "The page describes the organization, problem, and solution but does not provide a measured result or clearly stated outcome.",
+   "organisation": "ProRail",
+   "partners": [
+    "CGI",
+    "AVEVA"
+   ],
+   "country": "Netherlands",
+   "asset": "rail infrastructure",
+   "technologies": [
+    "AVEVA PI System",
+    "cloud"
+   ],
+   "title": "ProRail optimizes operations in one of the world’s busiest railways",
+   "standfirst": "Dutch national railway takes control of its data to improve reliability, efficiency, sustainability, and innovation",
+   "context": "ProRail, the Dutch railway infrastructure manager, is responsible for the maintenance, renewal, expansion, and safety of one of the world’s busiest rail networks.",
+   "challenge": "Prior to the ProRail Monitoring Platform, ProRail relied on disparate systems and parties, leading to inefficiencies in record keeping, maintenance recommendations, and cost control, and lacking a holistic view of assets.",
+   "approach": "ProRail engaged CGI to design and implement a single, scalable data management platform based on AVEVA PI System and delivered via the cloud, giving real‑time access to all data.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:14:07+00:00",
+  "html_date": "2026-10-15"
+ },
+ "plassertheurer.com/en/innotrans-2026/highlights/networked-maintenance": {
+  "data": {
+   "kind": "other",
+   "reason": "The page describes a concept and technologies without naming a specific railway operator or infrastructure manager that performed the work, does not present a concrete problem/start point, and provides no measured outcome; therefore it does not meet the four required elements of a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:14:28+00:00"
+ },
+ "wabteccorp.com/newsroom/press-releases/wabtec-wins-a-significant-predictive-maintenance-contract-from-indian-railways": {
+  "data": {
+   "kind": "news",
+   "reason": "The page does not provide a measured result or clearly stated outcome, so it lacks the required outcome element of a case study.",
+   "organisation": "Wabtec Corporation",
+   "partners": [
+    "Central Organisation For Modernisation Of Workshops (COFMOW)"
+   ],
+   "country": "India",
+   "asset": "fleet of coaches, wagons, and locomotives",
+   "technologies": [
+    "Online Monitoring of Rolling Stock (OMRS)",
+    "Rail Bearing Acoustic Monitor (RailBAM)",
+    "Wheel Condition Monitor (WCM/WILD)"
+   ],
+   "title": "Wabtec Wins a Significant Predictive Maintenance Contract from Indian Railways",
+   "standfirst": "Wabtec was awarded a contract by Indian Railways’ COFMOW to implement an Online Monitoring of Rolling Stock (OMRS) system under the ‘SMART Yard’ initiative.",
+   "context": "Indian Railways is modernising its operations and seeks to improve the availability of its rolling‑stock fleet through digital solutions.",
+   "challenge": "The railway needed to detect bearing and wheel defects early and move from fixed time‑based inspections to condition‑based predictive maintenance.",
+   "approach": "Wabtec will supply an automated OMRS system that uses RailBAM acoustic monitoring and WCM impact‑based monitoring to identify faults and optimise inspection schedules.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": "2022-03-31",
+   "published_date_quote": "NEW DELHI, March 31, 2022 — Wabtec Corporation (NYSE: WAB) announced today it was awarded a contract from Central Organisation For Modernisation Of Workshops (COFMOW), Indian Railways for its Online Monitoring of Rolling Stock (OMRS) project.",
+   "project_year": 2022,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:14:46+00:00"
+ },
+ "mdpi.com/2076-3417/15/13/7614": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is a research article presenting a risk assessment model and includes a case study example, but it does not identify a named railway operator, infrastructure manager, or company that performed the work, which is required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Novel Risk Assessment Model for Railway Track Maintenance",
+   "standfirst": "A new model combines subjective–objective weighting with nonlinear fuzzy comprehensive evaluation to improve risk assessment accuracy in railway track maintenance.",
+   "context": "Current risk assessment in railway track maintenance suffers from low spatiotemporal accuracy and underestimation of high‑risk factors.",
+   "challenge": "Existing methods lack precise localization of risk in time and space and tend to underestimate high‑risk factors.",
+   "approach": "The study integrates game‑theory combined weighting, a cloud model for risk membership, and a nonlinear FCE framework to generate a detailed risk index across human, equipment, environment, and management dimensions.",
+   "lessons": null,
+   "outcome_quote": "A case study on the Lanzhou–Xinjiang Railway demonstrates that the proposed model achieves higher consistency with actual risk conditions than conventional methods, improving assessment accuracy and reliability.",
+   "results": [
+    {
+     "value": "",
+     "label": "",
+     "quote": "A case study on the Lanzhou–Xinjiang Railway demonstrates that the proposed model achieves higher consistency with actual risk conditions than conventional methods, improving assessment accuracy and reliability."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:15:32+00:00"
+ },
+ "sciencedirect.com/science/article/pii/S2666165925000298": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is a scientific article presenting research methods and analysis, without a named organisation that performed the work, a specific problem statement, a described intervention, and a measured outcome as required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "other"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:15:37+00:00"
+ },
+ "mdpi.com/2412-3811/10/2/45": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is a research article and does not describe a specific railway operator, infrastructure manager or company carrying out work; therefore it lacks the named organisation required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Design of Sensorized Rail Pads for Real-Time Monitoring",
+   "standfirst": "Embedding sensors in rail pads allows for direct monitoring of train–track interaction, which is essential for preventive maintenance and sustainable management of railway infrastructure.",
+   "context": "Railway infrastructure requires effective maintenance, and rail pads play a critical role in train‑track interaction.",
+   "challenge": "Determining the optimal configuration of sensor‑embedded rail pads that ensures mechanical reliability and accurate data collection.",
+   "approach": "Laboratory tests identified the best sensor position and a half‑embedded design, followed by large‑scale testing to develop calibration models for predictive maintenance.",
+   "lessons": null,
+   "outcome_quote": "The findings demonstrate a strong correlation between sensor signals and train‑induced forces, allowing predictions of long‑term track performance.",
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:15:47+00:00"
+ },
+ "railmonitor.dk/early-detection-saves-danish-railway-from-embankment-collapse-banedanmark-denmark": {
+  "data": {
+   "kind": "case_study",
+   "reason": "",
+   "organisation": "Banedanmark",
+   "partners": [
+    "Railmonitor"
+   ],
+   "country": "Denmark",
+   "asset": "Funder Bakke embankment",
+   "technologies": [
+    "TrackBed360"
+   ],
+   "title": "Early Detection Saves Danish Railway from Embankment Collapse",
+   "standfirst": "Banedanmark used TrackBed360 to detect and mitigate an embankment slip, preventing service disruption.",
+   "context": "In January 2025 Banedanmark identified movement in a 100‑meter‑long, 10‑meter‑high embankment at Funder Bakke on the line between Engesvang and Silkeborg.",
+   "challenge": "The embankment showed early signs of movement, threatening a slip that could cause severe failure and costly service disruptions.",
+   "approach": "Using the TrackBed360 monitoring system, Banedanmark received early data, rescheduled maintenance, removed 160 m of track, replaced soil with gravel, and suspended traffic for four weeks to carry out repairs.",
+   "lessons": "early detection and proactive maintenance play a vital role in preventing infrastructure failures and reducing service disruptions.",
+   "outcome_quote": "they suspended rail traffic between Engesvang and Silkeborg for four weeks to facilitate essential repairs.",
+   "results": [
+    {
+     "value": "4 weeks",
+     "label": "Rail traffic suspension duration",
+     "quote": "they suspended rail traffic between Engesvang and Silkeborg for four weeks to facilitate essential repairs."
+    },
+    {
+     "value": "160 meters",
+     "label": "Track removed for repair",
+     "quote": "Removing 160 meters of track to access the affected area."
+    }
+   ],
+   "published_date": "2025-01-27",
+   "published_date_quote": "Published on: Jan 27, 2025",
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:16:08+00:00"
+ },
+ "mexicobusiness.news/aerospace/news/case-predictive-maintenance-modern-rail-infrastructure": {
+  "data": {
+   "kind": "other",
+   "reason": "The page discusses predictive maintenance concepts and mentions the Mexico‑Toluca Interurban Train project, but it does not provide a measured result or clearly stated outcome, which are required for a case study.",
+   "organisation": "Sener Ingenieria",
+   "partners": [],
+   "country": "Mexico",
+   "asset": "Mexico‑Toluca Interurban Train",
+   "technologies": [
+    "sensor networks",
+    "digital twins",
+    "AI algorithms"
+   ],
+   "title": "The Case for Predictive Maintenance in Modern Rail Infrastructure",
+   "standfirst": "The article discusses how predictive maintenance using sensors, digital twins and AI can improve safety and reliability of rail infrastructure, drawing on the Mexico‑Toluca Interurban Train project.",
+   "context": "Railway tragedies highlight the need for ongoing monitoring, and Mexico is undergoing a major expansion of its rail network.",
+   "challenge": "Detect early signs of infrastructure degradation to prevent failures and improve safety.",
+   "approach": "Integrate continuous structural monitoring, sensor networks, digital twins and AI to track tracks, tunnels and bridges in real time.",
+   "lessons": "Our responsibility as engineers does not end when a railway line opens.",
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:16:32+00:00"
+ },
+ "marketintelo.com/report/railway-predictive-maintenance-market": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is a market research report describing industry trends and market size, not a case study. It does not present a specific named organisation with a problem, the work done, and a measured outcome.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [
+    {
+     "value": "",
+     "label": "",
+     "quote": ""
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:17:10+00:00"
+ },
+ "oxmaint.com/industries/government/predictive-maintenance-for-railways-infrastructure": {
+  "data": {
+   "kind": "product_page",
+   "reason": "Missing a named organisation that performed the work; the page describes a hypothetical scenario and promotes a vendor solution rather than a documented case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Predictive Maintenance for Railways Infrastructure (IoT + AI)",
+   "standfirst": "A commuter rail authority suffered a derailment that cost over $22 million, illustrating the need for IoT and AI predictive maintenance.",
+   "context": "Railway infrastructure across the United States is ageing faster than it can be maintained, and visual inspections only detect surface‑visible defects, leaving internal fatigue and other failures undetected.",
+   "challenge": "A rail fracture on a high‑speed mainline caused a derailment, injuring passengers and shutting down the corridor for nine days, because the existing sensors and AI were not deployed across the network.",
+   "approach": "Oxmaint proposes a predictive‑maintenance platform that integrates IoT sensors, AI analytics and CMMS work‑order automation to detect anomalies early and schedule planned interventions.",
+   "lessons": "Predictive maintenance doesn't replace experienced track engineers — it gives them X‑ray vision into their infrastructure.",
+   "outcome_quote": "$22M+ Saved",
+   "results": [
+    {
+     "value": "$22M+",
+     "label": "Total cost avoidance",
+     "quote": "$22M+ Saved"
+    }
+   ],
+   "published_date": "2026-02-19",
+   "published_date_quote": "By Taylor on February 19, 2026",
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:17:16+00:00"
+ },
+ "t-systems.com/de/en/artificial-intelligence/what-is-predictive-maintenance": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is an informational article about predictive maintenance and does not present a specific organisation with a defined problem, actions taken, and measured outcome, which are required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:17:30+00:00"
+ },
+ "imaintain.uk/ai-powered-rail-maintenance-solutions-for-track-and-train-care": {
+  "data": {
+   "kind": "product_page",
+   "reason": "The page describes iMaintain’s AI‑powered rail maintenance solution and includes customer testimonials, but it does not present a specific organisation that carried out a project, a defined problem, a detailed set of actions taken, and a measured outcome – the four elements required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [
+    "AI",
+    "CMMS",
+    "sensor data"
+   ],
+   "title": "AI-Powered Rail Maintenance Solutions for Track and Train Care",
+   "standfirst": "Intelligent tools that learn from every inspection, fix and breakdown turn routine upkeep into a proactive, data‑driven process.",
+   "context": "The article explains how rail operators traditionally rely on time‑based schedules and manual logs, leading to knowledge loss and repeat failures.",
+   "challenge": "Operators face repeat faults, loss of senior‑engineer expertise, and reactive maintenance that eats into budgets and reduces reliability.",
+   "approach": "iMaintain offers an AI‑first platform that captures work orders, sensor data and engineer insights, integrates with existing CMMS, and provides real‑time decision support and predictive insights.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:17:44+00:00"
+ },
+ "mordorintelligence.com/industry-reports/railway-pantograph-market": {
+  "data": {
+   "kind": "review",
+   "reason": "The page is a market research report providing size, forecasts and trends; it does not describe a specific organisation undertaking work, a problem, actions taken, or measured outcomes required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Railway Pantograph Market - Manufacturers, Size & Share",
+   "standfirst": "The Railway pantograph market size was valued at USD 0.91 billion in 2026 and is projected to reach USD 1.15 billion by 2032.",
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-17T06:18:25+00:00"
  }
 }
