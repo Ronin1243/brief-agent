@@ -10186,5 +10186,980 @@
   },
   "model": "groq:openai/gpt-oss-120b",
   "at": "2026-12-17T06:18:25+00:00"
+ },
+ "railway-international.com/application-stories": {
+  "data": {
+   "kind": "other",
+   "reason": "This page is an index or listing directory of multiple news snippets and application stories, rather than a single detailed case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-18T05:34:32+00:00"
+ },
+ "buscmms.com/blog/case-study-multi-depot-bus-fleet-standardizes-maintenance-cmms": {
+  "data": {
+   "kind": "other",
+   "reason": "The client organisation is not named (described only as an anonymous 200-bus transportation operator across five depots).",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-18T05:35:49+00:00"
+ },
+ "arxiv.org/html/2512.19340v2": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is an academic research preprint from arXiv conducted by university and research institute authors (University of Žilina and Polish Academy of Sciences) conducting computational benchmarking, rather than a project undertaken by a railway operator, infrastructure manager, or company.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "other"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-18T05:37:24+00:00"
+ },
+ "news.sbb.ch/en/01a0343b-9067-73d6-be16-3e42bee5fab1/sbb-mit-starkem-ersten-halbjahr-und-klaren-prioritaeten-fuer-die-zukunft": {
+  "data": {
+   "kind": "news",
+   "reason": "This is a corporate financial and operational half-year results announcement rather than a case study of a specific project.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "operator"
+  },
+  "model": "models/gemini-3.7-flash",
+  "at": "2026-12-18T05:40:24+00:00"
+ },
+ "vayla.fi/en/-/road-user-satisfaction-is-increasing-business-life-is-again-reasonably-satisfied-with-transport-infrastructure-and-transports": {
+  "data": {
+   "kind": "news",
+   "reason": "The page reports survey results and does not describe a specific problem, solution, and measured outcome for a project, which is required for a case study.",
+   "organisation": "Finnish Transport Infrastructure Agency",
+   "partners": [
+    "VR",
+    "HSL"
+   ],
+   "country": "Finland",
+   "asset": null,
+   "technologies": [],
+   "title": "Road user satisfaction is increasing, business life is again reasonably satisfied",
+   "standfirst": "The Finnish Transport Infrastructure Agency’s latest surveys show increased satisfaction among road users and businesses.",
+   "context": "The agency conducts regular Road User Satisfaction Surveys, a Business Customer Survey, and other surveys to monitor the condition and service level of transport routes.",
+   "challenge": "Allocating limited resources to improve the service level of transport routes.",
+   "approach": "Using survey results to inform operational planning and maintain regular dialogue with stakeholders.",
+   "lessons": null,
+   "outcome_quote": "Three out of four respondents to this year’s survey (75%) were satisfied or very satisfied with the performance and safety of their transports.",
+   "results": [
+    {
+     "value": "75%",
+     "label": "Satisfied or very satisfied with performance and safety",
+     "quote": "Three out of four respondents to this year’s survey (75%) were satisfied or very satisfied with the performance and safety of their transports."
+    },
+    {
+     "value": "36%",
+     "label": "Satisfied or very satisfied with service level of transport routes",
+     "quote": "The results for the service level of transport routes (very satisfied or satisfied 36% of the respondents)"
+    },
+    {
+     "value": "24%",
+     "label": "Satisfied or very satisfied with consideration of company needs",
+     "quote": "and for considering the needs of companies (24%) were also at the 2023 level."
+    }
+   ],
+   "published_date": "2025-12-17",
+   "published_date_quote": "Published 17.12.2025",
+   "project_year": null,
+   "publisher_type": "operator"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:40:50+00:00"
+ },
+ "rail-research.europa.eu/solutions-catalogue/track-condition-data-fusion-in-point-clouds-for-railway-corridor-surveys": {
+  "data": {
+   "kind": "other",
+   "reason": "Not a case study; page is a solution description without a specific project implementation.",
+   "organisation": "Europe’s Rail (EU-Rail)",
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Track Condition Data Fusion in Point Clouds for Railway Corridor Surveys - Europe's Rail",
+   "standfirst": "Europe’s Rail has advanced a solution that provides a web‑based platform for visualising different railway corridor survey data streams.",
+   "context": "Railway corridors are monitored through different inspection systems, generating complementary information on track and overhead line conditions.",
+   "challenge": "Integrating these data can make infrastructure monitoring more comprehensive and support more effective maintenance planning.",
+   "approach": "EU‑Rail developed a web‑based platform that visualises track and overhead line condition data and fuses them within a point cloud.",
+   "lessons": null,
+   "outcome_quote": "The solution has achieved a TRL 6.",
+   "results": [
+    {
+     "value": "TRL 6",
+     "label": "Technology Readiness Level",
+     "quote": "The solution has achieved a TRL 6."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "other"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:40:56+00:00"
+ },
+ "cordis.europa.eu/project/id/101102001/results": {
+  "data": {
+   "kind": "other",
+   "reason": "The page only lists project deliverables and does not describe a named organisation, a problem, actions taken, or measured outcomes required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Europe’s Rail Flagship Project 2 - Rail to Digital",
+   "standfirst": "A list of deliverables and reports produced by the R2DATO Horizon project.",
+   "context": "The R2DATO project is part of the EU Horizon research programme on rail automation.",
+   "challenge": null,
+   "approach": "The project generated a series of specifications, test reports, analyses and toolkits covering modular platforms, automation functions, certification, and performance assessments.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "eu_research"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:41:02+00:00"
+ },
+ "cordis.europa.eu/project/id/101101973/results": {
+  "data": {
+   "kind": "other",
+   "reason": "The page only lists project deliverables and reports for the MOTIONAL Horizon project and does not describe a specific organisation, problem, actions taken, and measured outcome required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "eu_research"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:41:07+00:00"
+ },
+ "railjournal.com/financial/strong-bus-growth-underpins-caf-q3-results": {
+  "data": {
+   "kind": "news",
+   "reason": "The page reports financial results and contract announcements but does not describe a specific problem, solution and measured outcome as a case study.",
+   "organisation": "CAF",
+   "partners": [
+    "Belgian National Railways (SNCB)",
+    "Serbian operator Serbia Voz",
+    "Île-de-France Mobility (ÎdFM)",
+    "VRR",
+    "NWL"
+   ],
+   "country": null,
+   "asset": null,
+   "technologies": [
+    "CBTC",
+    "BEMU",
+    "maintenance"
+   ],
+   "title": "Strong bus growth underpins CAF Q3 results",
+   "standfirst": "CAF reported a 30% rise in net profit for the first nine months of 2026, driven mainly by its Solaris bus division.",
+   "context": "The Spanish manufacturer CAF released its third‑quarter 2026 financial results, showing growth in both bus and rail divisions.",
+   "challenge": "Railway revenue grew only 3%, limiting overall profit growth despite strong bus performance.",
+   "approach": "CAF secured new contracts such as the €1.7bn order for 180 AM30 EMUs for SNCB, maintenance deals in Sweden, Norway and Serbia, and introduced the Civity BEMU at InnoTrans.",
+   "lessons": null,
+   "outcome_quote": "SPANISH manufacturer CAF reported a 30% rise in net profit for the first nine months of 2026.",
+   "results": [
+    {
+     "value": "30% rise in net profit",
+     "label": "Net profit increase",
+     "quote": "SPANISH manufacturer CAF reported a 30% rise in net profit for the first nine months of 2026."
+    },
+    {
+     "value": "57% jump in bus income",
+     "label": "Bus revenue growth",
+     "quote": "Railway revenue rose just 3% to €2.5bn, while bus income jumped 57% to €1.15bn."
+    },
+    {
+     "value": "21% increase in order intake",
+     "label": "Order intake growth",
+     "quote": "Order intake climbed 21% to €4.92bn, a book-to-bill ratio of 1.3."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:41:23+00:00"
+ },
+ "ibm.com/think/topics/digital-twin-asset-management": {
+  "data": {
+   "kind": "project_update",
+   "reason": "Missing a clearly stated outcome or measured result.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "How digital twins optimize the performance of your assets in a sustainable way",
+   "standfirst": "As asset‑intensive industries search for more ways to meet sustainability goals, digitalization has become key to optimizing resources and improving overall efficiency of business processes.",
+   "context": "The page describes how digital twins are used in asset management across industries, highlighting examples from Sund & Bælt and the Downer Group.",
+   "challenge": "Organizations need to move from time‑based to predictive maintenance and reduce energy consumption of their rail and infrastructure assets.",
+   "approach": "IBM Maximo Application Suite combined with AI, IoT and digital twins was deployed to create predictive maintenance and sustainability insights.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:41:45+00:00"
+ },
+ "konux.com/cases/point-machine-maintenance": {
+  "data": {
+   "kind": "case_study",
+   "reason": "",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": "point machines",
+   "technologies": [
+    "KONUX Switch"
+   ],
+   "title": "Point Machine Maintenance",
+   "standfirst": "A rail operator with 600 point machines used KONUX Switch to monitor and optimise maintenance, reducing unnecessary interventions.",
+   "context": "The operator runs about 600 point machines critical for safe, punctual railway operations, with nearly 60% of switch delays caused by point‑machine failures.",
+   "challenge": "Maintenance required site visits every 12 weeks, but only about a quarter of interventions delivered measurable improvement, meaning effort outweighed benefit.",
+   "approach": "KONUX Switch continuously analyses electrical current to detect degradations, provides reliability outlooks, recommends targeted maintenance, and incorporates user feedback to close the loop.",
+   "lessons": "Traditional calendar‑based maintenance masked inefficiencies; instrumenting point machines reveals low‑value visits.",
+   "outcome_quote": "The result: fewer unnecessary interventions, better resource allocation, and higher network availability.",
+   "results": [
+    {
+     "value": "63",
+     "label": "monitored point machines maintained",
+     "quote": "In the first half of 2025, the operator carried out maintenance across 63 monitored PMs"
+    },
+    {
+     "value": "one in four",
+     "label": "interventions led to measurable improvement",
+     "quote": "only one in four interventions led to a measurable improvement in machine condition."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:42:07+00:00"
+ },
+ "assets.new.siemens.com/siemens/assets/api/uuid:76bd8e38-7ea4-43ad-b7d4-4d7ca9be50a9/fachartikel_zev-rail_siemens_velaro_en.pdf": {
+  "data": {
+   "kind": "case_study",
+   "reason": "Contains a named organisation (Siemens), a problem/start point (RENFE requirements and new standards), description of what was done (development of Velaro based on ICE 3 with new technologies), and measured outcomes (utilisation, market share, distance, punctuality).",
+   "organisation": "Siemens",
+   "partners": [
+    "Deutsche Bahn AG",
+    "AEG",
+    "RENFE",
+    "local Chinese partner"
+   ],
+   "country": null,
+   "asset": "Velaro",
+   "technologies": [
+    "distributed traction",
+    "eddy‑current brakes",
+    "air‑supported climate control system"
+   ],
+   "title": "Velaro high‑speed train development for Europe",
+   "standfirst": "Siemens expanded the ICE 3 concept into the Velaro family, meeting new customer requirements such as higher speed and multi‑system operation.",
+   "context": "The Velaro platform builds on the ICE 3 high‑speed trainset originally developed for Deutsche Bahn AG, with distributed traction and advanced diagnostics.",
+   "challenge": "RENFE required an operating speed of 350 km/h and a three‑class passenger system with sophisticated catering, while new standards such as fire protection added complexity.",
+   "approach": "Siemens offered an upgraded ICE 3 design, integrating new power bogies, eddy‑current brakes, and enhanced interior furnishing to meet RENFE’s specifications.",
+   "lessons": "Continuous contact with the customers ensures that a constant adjustment of the various important target dimensions is always possible.",
+   "outcome_quote": "In the first year of operation, the market share of the railway more than quadrupled in this respect from 11.8% to more than 48%!",
+   "results": [
+    {
+     "value": "more than 75%",
+     "label": "average utilisation",
+     "quote": "the trains achieving an average utilization of more than 75%."
+    },
+    {
+     "value": "from 11.8% to more than 48%",
+     "label": "market share increase",
+     "quote": "In the first year of operation, the market share of the railway more than quadrupled in this respect from 11.8% to more than 48%!"
+    },
+    {
+     "value": "more than 600,000 kilometers",
+     "label": "distance travelled between two delays >10 min",
+     "quote": "Averaged over one year of operation, they traveled more than 600,000 kilometers between two technically-related delays of more than ten minutes."
+    },
+    {
+     "value": "99.18%",
+     "label": "punctuality",
+     "quote": "According to statements by RENFE, the punctuality of the Velaro trainsets was 99.18% in the first year of service"
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:42:22+00:00",
+  "html_date": ""
+ },
+ "hitachirail.com/blog/maintaining-confidence-as-uk-railways-enters-its-next-200-years": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is a promotional blog lacking a clear problem statement, specific project details and measurable outcomes required for a case study.",
+   "organisation": "Hitachi Rail",
+   "partners": [
+    "Network Rail",
+    "Transport Scotland",
+    "ScotRail"
+   ],
+   "country": "United Kingdom",
+   "asset": "Class 385 fleet",
+   "technologies": [
+    "digital asset monitoring solutions like HMAX",
+    "MRX (automated laser measuring system)",
+    "on‑board data and monitoring systems"
+   ],
+   "title": "Maintaining Confidence as UK Railways Enters its Next 200 Years",
+   "standfirst": "We have reached an important milestone in UK rail reliability.",
+   "context": "Hitachi Rail has extended all its UK maintenance contracts, supporting passenger journeys across Wales, Scotland and England and celebrating the 200th anniversary of the modern railway in the North East of England.",
+   "challenge": "Ensuring continued reliability and improving maintenance performance for UK railways.",
+   "approach": "Integrated partnership with customers, significant investment in infrastructure and digital systems, and a focus on continuous improvement.",
+   "lessons": "If we want our customers to continue choosing us as our maintenance partner, we must remain committed to continuous improvement.",
+   "outcome_quote": "This also generates over £500 million in benefits to the UK economy every year, through our extensive use of local supply chain and over 1,000 highly skilled jobs.",
+   "results": [
+    {
+     "value": "£500 million",
+     "label": "annual economic benefit to the UK economy",
+     "quote": "This also generates over £500 million in benefits to the UK economy every year, through our extensive use of local supply chain and over 1,000 highly skilled jobs."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:42:48+00:00"
+ },
+ "community.sap.com/t5/porto-blog-posts/how-smart-maintenance-is-changing-the-game-a-journey-through-innovation/ba-p/14131353": {
+  "data": {
+   "kind": "review",
+   "reason": "The page describes multiple examples and benefits but does not provide a single named organisation with a clearly defined problem, specific actions taken, and a measured outcome; therefore it does not meet all four required elements of a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "How Smart Maintenance Is Changing the Game",
+   "standfirst": "SAP explains how predictive asset management transformed maintenance for plants across Europe.",
+   "context": "A German plant with rows of heavy machinery experienced frequent production halts despite having sensor data everywhere.",
+   "challenge": "The maintenance strategy was reactive because the systems were not connected and insights were unclear.",
+   "approach": "They introduced SAP Predictive Asset Insights, SAP Asset Strategy and Performance Management, and linked to the SAP Asset Intelligence Network.",
+   "lessons": null,
+   "outcome_quote": "And suddenly, downtime dropped. Efficiency climbed.",
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:43:29+00:00"
+ },
+ "alstom.com/sites/alstom.com/files/2026/10/06/Alstom_Equity_Story_October_2026_EN.pdf": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is a corporate equity presentation without a named organisation performing specific work, a problem, actions taken, or measured outcome, thus it does not meet the four required elements of a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Alstom Equity Story October 2026",
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:43:35+00:00"
+ },
+ "mdpi.com/2076-3417/15/7/3915": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is an academic research article that does not name a specific railway operator or organization that performed the work, nor does it present a concrete project with defined partners and assets; it primarily reports research findings.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Maintenance Method for Rail Corrugation Considering Wheel–Rail Interaction Force",
+   "standfirst": "The study analyses dynamic track response to rail grinding and proposes a maintenance method based on wheel‑rail interaction forces.",
+   "context": "Rail corrugation causes decreased ride comfort, increased train noise and vibration, and higher track component maintenance due to amplified track impact.",
+   "challenge": "Existing maintenance relies on visual inspections and repeated grinding without proper assessment, lacking countermeasures or management plans for existing rail corrugation.",
+   "approach": "Dynamic track response measurements were analysed and a maintenance method was proposed by calculating appropriate grinding amounts for each train speed based on wheel‑rail interaction forces.",
+   "lessons": null,
+   "outcome_quote": "The dynamic wheel load, rail acceleration, and displacement of the rails and sleepers due to rail grinding were reduced by approximately 48%, 18%, and 12%, respectively.",
+   "results": [
+    {
+     "value": "48%",
+     "label": "Reduction in dynamic wheel load",
+     "quote": "The dynamic wheel load, rail acceleration, and displacement of the rails and sleepers due to rail grinding were reduced by approximately 48%, 18%, and 12%, respectively."
+    },
+    {
+     "value": "18%",
+     "label": "Reduction in rail acceleration",
+     "quote": "The dynamic wheel load, rail acceleration, and displacement of the rails and sleepers due to rail grinding were reduced by approximately 48%, 18%, and 12%, respectively."
+    },
+    {
+     "value": "12%",
+     "label": "Reduction in displacement of rails and sleepers",
+     "quote": "The dynamic wheel load, rail acceleration, and displacement of the rails and sleepers due to rail grinding were reduced by approximately 48%, 18%, and 12%, respectively."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:43:48+00:00"
+ },
+ "link.springer.com/article/10.1007/s42452-026-08531-2": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is an academic research article presenting a predictive maintenance framework; it does not describe a specific organisation’s work, problem, actions, and measured outcome as required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Predictive maintenance of railway suspension systems using multi-level time–frequency vibration analysis",
+   "standfirst": "The study proposes a predictive maintenance framework using multi-level, multi-axis vibration data and machine learning to classify suspension degradation on curved tracks.",
+   "context": "Railway suspension systems affect ride quality, safety and track wear, and their degradation is difficult to detect with traditional maintenance methods.",
+   "challenge": "Early‑stage deterioration of primary suspension components is hard to capture, leading to over‑maintenance or unexpected failures.",
+   "approach": "Multi‑axis vibration signals are collected at wheelset, bogie and car body levels, features are extracted with FFT and zero‑padding, and several deep‑learning models are trained to classify degradation.",
+   "lessons": null,
+   "outcome_quote": "Results indicate that CNN with zero-padded time-domain input achieves the highest accuracy (0.98) and fastest convergence, outperforming recurrent and hybrid models.",
+   "results": [
+    {
+     "value": "0.98",
+     "label": "classification accuracy",
+     "quote": "Results indicate that CNN with zero-padded time-domain input achieves the highest accuracy (0.98) and fastest convergence, outperforming recurrent and hybrid models."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:44:05+00:00"
+ },
+ "sciencedirect.com/science/article/pii/S2352146525002881": {
+  "data": {
+   "kind": "other",
+   "reason": "Not a case study: missing named organisation, problem, actions, and outcome.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "The Effectiveness of Preventive Maintenance in Railways",
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:44:44+00:00"
+ },
+ "distantreader.org/stacks/journals-ojs/ajtas/ajtas-3090.pdf": {
+  "data": {
+   "kind": "case_study",
+   "reason": "The page presents a named organisation (Rail Welding LLC No. 14 under Uzbekistan Railways), describes the problem of inefficient railway track maintenance, outlines the mixed‑method approach and digital/preventive measures taken, and provides a quoted outcome statement with measured improvements, satisfying all case‑study criteria.",
+   "organisation": "Rail Welding LLC No. 14 under Uzbekistan Railways",
+   "partners": [],
+   "country": "Uzbekistan",
+   "asset": "railway track maintenance",
+   "technologies": [
+    "digital monitoring (IoT sensors, AI diagnostics)",
+    "geographic information systems (GIS)",
+    "Internet of Things (IoT) devices",
+    "automated inspection systems"
+   ],
+   "title": "IMPROVING THE EFFICIENCY OF RAILWAY TRACK MAINTENANCE ENTERPRISES",
+   "standfirst": "This study explores methods for enhancing the efficiency of railway track maintenance enterprises through organizational, technological, and economic measures.",
+   "context": "Railway track maintenance enterprises are responsible for guaranteeing smooth operations, minimizing breakdowns, and extending the life cycle of costly infrastructure.",
+   "challenge": "The efficiency of such enterprises is often undermined by outdated practices, insufficient funding, fragmented management systems, and limited adoption of modern technologies.",
+   "approach": "The study applied a mixed‑method approach, including literature review, comparative analysis, quantitative modeling, and a case study of maintenance strategies in selected railway enterprises, focusing on digital monitoring, preventive maintenance and organisational reforms.",
+   "lessons": "The study confirms that efficiency in railway track maintenance enterprises can be substantially improved by shifting from reactive to preventive strategies.",
+   "outcome_quote": "These findings demonstrate that the introduction of predictive and digital-based maintenance not only reduces costs but also enhances safety and reliability.",
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:44:53+00:00",
+  "html_date": ""
+ },
+ "adlittle.com/en/insights/viewpoints/cracking-nut-rail-infrastructure-maintenance-efficiency": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is a viewpoint discussing industry challenges and potential improvements, but it does not describe a specific organisation that carried out work, a concrete solution implemented, or measurable outcomes, so it does not meet the case study criteria.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Cracking the nut of rail infrastructure maintenance efficiency",
+   "standfirst": "Post‑COVID rail infrastructure owners face pressure to cut costs, leading to maintenance debt and reduced asset reliability.",
+   "context": "The COVID‑19 pandemic halved passenger demand and revenues, while costs rose, creating funding gaps for rail infrastructure across Europe.",
+   "challenge": "Reduced funding and rising costs have caused a £5 billion funding gap and a 9 % net reduction in maintenance activities, lowering reliability and increasing service cancellations.",
+   "approach": "The Viewpoint suggests using international benchmarking data and real‑world examples to identify productivity gains and improve maintenance efficiency.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:45:16+00:00"
+ },
+ "frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.2064401/full": {
+  "data": {
+   "kind": "other",
+   "reason": "The page presents a research study and life‑cycle cost analysis, not a specific project carried out by a named railway operator or infrastructure manager, and therefore does not meet the four required elements of a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Life cycle cost estimation of energy-absorbing railway substructures",
+   "standfirst": "Energy-absorbing railway substructures can reduce ballast deterioration, but they cost more to install.",
+   "context": "Ballasted railway track deteriorates under repeated train loading, leading to costly maintenance such as tamping. Reducing ballast degradation is therefore a direct way to lower track‑maintenance expenses.",
+   "challenge": "SEAL10 costs about A$4,808 (4.2%) more per kilometre of track to install, and it is unclear whether lower maintenance can recover this extra cost.",
+   "approach": "The study compares a synthetic energy‑absorbing layer with 10% recycled rubber crumbs (SEAL10) to conventional subballast for 1 km of track over 50 years using a performance‑to‑intervention assessment and a phase‑based life‑cycle cost analysis.",
+   "lessons": null,
+   "outcome_quote": "With a 60% reduction in tamping frequency and a 7% real discount rate, the net saving is about A$29,138 per kilometre.",
+   "results": [
+    {
+     "value": "A$29,138 per kilometre",
+     "label": "net saving",
+     "quote": "With a 60% reduction in tamping frequency and a 7% real discount rate, the net saving is about A$29,138 per kilometre."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:45:30+00:00"
+ },
+ "pmc.ncbi.nlm.nih.gov/articles/PMC12300205": {
+  "data": {
+   "kind": "other",
+   "reason": "The page reports a scientific cohort study about asbestos exposure among railway carriage maintenance workers but does not name a specific railway operator, infrastructure manager, or company that performed a project. It lacks a clearly defined organisation, project actions, and measured outcomes typical of a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "other"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:45:53+00:00"
+ },
+ "iankhan.com/rail-predictive-maintenance-keynote-speaker-to-cut-cost-to-serve": {
+  "data": {
+   "kind": "product_page",
+   "reason": "The page promotes a keynote speaker and includes generic proof points, but it does not name a specific organisation that performed the work, nor does it describe a concrete problem, action, and measured outcome for that organisation, which are required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [
+    "IoT sensor networks",
+    "AI-driven analytics"
+   ],
+   "title": "Rail Predictive Maintenance Keynote Speaker to Cut Cost-to-Serve",
+   "standfirst": "Transform your rail conference with a predictive maintenance keynote that delivers measurable ROI through reduced operational costs.",
+   "context": "Ian Khan offers a keynote on predictive maintenance aimed at rail operators seeking to lower maintenance costs.",
+   "challenge": "Rail operators face pressure to reduce maintenance costs and avoid unplanned downtime.",
+   "approach": "The keynote outlines a framework including IoT sensors, AI analytics, and an implementation playbook for predictive maintenance.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": "2025-10-29",
+   "published_date_quote": "Oct 29, 2025",
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:46:29+00:00"
+ },
+ "arxiv.org/html/2508.05388v1": {
+  "data": {
+   "kind": "other",
+   "reason": "The page describes a research study and framework rather than a concrete implementation by an organisation with measured outcomes; it lacks a clear, documented outcome statement with specific results tied to an operational deployment, so it does not meet the case‑study criteria.",
+   "organisation": "Metro operator of Porto, Portugal",
+   "partners": [],
+   "country": "Portugal",
+   "asset": "Metropt data set",
+   "technologies": [
+    "Machine Learning",
+    "online supervised Machine Learning",
+    "explainability module",
+    "sensor data streams"
+   ],
+   "title": "An Explainable Machine Learning Framework for Railway Predictive Maintenance using Data Streams from the Metro Operator of Portugal",
+   "standfirst": "The public transportation sector generates large volumes of sensor data that, if analyzed adequately, can help anticipate failures and initiate maintenance actions, thereby enhancing quality and productivity.",
+   "context": "The paper explains how digitalisation and sensor deployment in public transport create big data streams that can be mined for real‑time predictive maintenance, aiming to improve availability, reduce costs and enhance safety in railway operations.",
+   "challenge": "Existing predictive maintenance approaches often lack interpretability, real‑time explanations, and struggle with class imbalance and noisy data.",
+   "approach": "The authors propose an online processing pipeline that includes a dedicated sample pre‑processing module to build statistical and frequency features on the fly, incremental classification with ML models, and an explainability module providing natural‑language and visual explanations.",
+   "lessons": null,
+   "outcome_quote": "The analysis demonstrates that the pipeline maintains high performance even in the presence of class imbalance and noise, and its explanations effectively reflect the decision‑making process.",
+   "results": [
+    {
+     "value": null,
+     "label": null,
+     "quote": "The results are above for f‑measure and for accuracy."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "other"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:46:35+00:00"
+ },
+ "dataintelo.com/report/railway-predictive-maintenance-market": {
+  "data": {
+   "kind": "review",
+   "reason": "The page is a market report and does not describe a specific organisation's project with a problem, solution and measured outcome, so it is not a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Railway Predictive Maintenance Market Size, Share & Forecast Report 2025 to 2034 | Dataintelo",
+   "standfirst": "Segments - by Component (Solutions, Services), Deployment Mode (On-Premises, Cloud), Technology (IoT, Big Data Analytics, Artificial Intelligence, Machine Learning, and Others), Application (Track Monitoring, Rolling Stock Monitoring, Signal Monitoring, Infrastructure Monitoring, and Others), End-User (Freight Operators, Passenger Operators, Infrastructure Managers, and Others), and Region (Asia Pacific, North America, Latin America, Europe, and Middle East & Africa) - Global Industry Analysis, Growth, Share, Size, Trends, and Forecast 2025-2034",
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:47:07+00:00"
+ },
+ "transportadvancement.com/railway/predictive-maintenance-boosting-rolling-stock-reliability": {
+  "data": {
+   "kind": "news",
+   "reason": "The page provides a market overview with multiple examples rather than a single organisation’s problem, solution and measured outcome, so it does not meet the case study criteria.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:47:13+00:00"
+ },
+ "ifactoryapp.com/industries/infrastructure-management/predictive-maintenance-high-speed-rail-it": {
+  "data": {
+   "kind": "case_study",
+   "reason": "Identified as case study because it includes a named organisation, a problem statement, a described solution, and quoted outcome metrics.",
+   "organisation": "National High-Speed Rail Authority",
+   "partners": [
+    "iFactory"
+   ],
+   "country": null,
+   "asset": null,
+   "technologies": [
+    "AI-powered platform",
+    "Physics-Informed Neural Networks (PINNs)",
+    "Long Short-Term Memory (LSTM) networks"
+   ],
+   "title": "Predictive Maintenance for High-Speed Rail: How It Works and What It Saves",
+   "standfirst": "iFactory’s AI‑driven platform enables high‑speed rail operators to predict rail fatigue and catenary sag in real‑time, shifting maintenance from time‑based to condition‑based.",
+   "context": "High‑speed rail operators face rapid degradation at speeds over 250 km/h, where small track geometry deviations become safety risks and traditional time‑based maintenance cannot keep pace.",
+   "challenge": "The problem is the “Speed‑Wear Multiplier” and “Aerodynamic Lift Paradox” causing hidden failures, leading to speed restrictions, service halts, and high labor costs.",
+   "approach": "iFactory implemented machine‑learning‑based predictive maintenance using sensor fusion, LSTM networks and Physics‑Informed Neural Networks to monitor vibrations, thermal data and structural health, enabling just‑in‑time interventions.",
+   "lessons": null,
+   "outcome_quote": "We’ve seen a 30% reduction in total maintenance labor and, more importantly, our 'Arrival on Time' KPI has hit a record 99.8%.",
+   "results": [
+    {
+     "value": "30%",
+     "label": "reduction in total maintenance labor",
+     "quote": "We’ve seen a 30% reduction in total maintenance labor and, more importantly, our 'Arrival on Time' KPI has hit a record 99.8%."
+    },
+    {
+     "value": "99.8%",
+     "label": "Arrival on Time KPI",
+     "quote": "We’ve seen a 30% reduction in total maintenance labor and, more importantly, our 'Arrival on Time' KPI has hit a record 99.8%."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:47:42+00:00",
+  "html_date": "2026-05-06"
+ },
+ "memco.in/predictive-condition-based-rolling-stock-maintenance": {
+  "data": {
+   "kind": "other",
+   "reason": "The page does not describe a specific organisation, problem, work performed, and measured outcome; it is a general informational article, not a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:47:47+00:00"
+ },
+ "blog.cometind.com/proven-strategies-for-effective-railcar-maintenance": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is a blog article presenting general maintenance strategies and brief example snippets, lacking a detailed description of a specific organisation, problem, actions taken, and measured outcome required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:47:58+00:00"
+ },
+ "marketresearchfuture.com/reports/rolling-stock-maintenance-services-market-67764": {
+  "data": {
+   "kind": "review",
+   "reason": "The page is a market research report providing forecasts and trends, not a case study; it lacks a named organisation that performed work, a specific problem, actions taken, and a measured outcome.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Rolling Stock Maintenance Services Market | Forecast 2035",
+   "standfirst": "The market is projected to grow from $22 billion in 2024 to $35 billion by 2035, at a 4.31% CAGR.",
+   "context": "The report analyses the rolling‑stock maintenance services market by end‑user, service type, technology, method, rolling‑stock type and region.",
+   "challenge": "Increasing rail traffic, regulatory compliance and sustainability pressures are driving demand for more reliable and efficient maintenance services.",
+   "approach": "The analysis combines market size data, forecasts and identified trends such as technological integration, predictive maintenance and collaborative approaches.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": "2026-11-16",
+   "published_date_quote": "Last Updated: November 16, 2026",
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:48:14+00:00"
+ },
+ "mordorintelligence.com/industry-reports/rail-asset-management-market": {
+  "data": {
+   "kind": "review",
+   "reason": "The page is a market analysis report, not a case study focusing on a single organisation with a defined problem, solution and measured outcome.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Rail Asset Management Market - Size, Share & Analysis",
+   "standfirst": "The rail asset management market size is valued at USD 14.26 billion in 2026 and is projected to reach USD 19.14 billion by 2031, advancing at a 6.06% CAGR.",
+   "context": "The report describes the global rail asset management market, valued at USD 14.26 billion in 2026, with a projected growth to USD 19.14 billion by 2031.",
+   "challenge": "Rail operators are moving from reactive repair to data‑driven lifecycle optimisation to reduce unplanned downtime, stretch capital budgets and improve schedule adherence.",
+   "approach": "The market analysis highlights adoption of IoT sensors, machine‑learning diagnostics and digital twins, as well as managed‑service contracts, as the main approaches driving the shift.",
+   "lessons": "evidence from early movers shows that predictive analytics can cut delay minutes, derailment risk, and maintenance spend enough to justify investment.",
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:48:31+00:00"
+ },
+ "metrorailnews.in/digital-twin-in-railways": {
+  "data": {
+   "kind": "review",
+   "reason": "The page describes digital twin technology and mentions examples, but does not present a clear problem, specific actions taken, and measured outcomes required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Digital Twin in Railways: A Practical Solution to Managing Complex Rail Systems",
+   "standfirst": "An overview of how digital twin technology is being applied in railways for asset management, predictive maintenance, and operational optimisation.",
+   "context": "The article explains the concept of digital twins and their relevance to railway safety and operations, citing global and Indian examples.",
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-18T05:48:48+00:00"
  }
 }
