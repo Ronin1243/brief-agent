@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T06:21:09+00:00",
+ "built_at": "2026-12-18T05:51:20+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -1400,6 +1400,78 @@
    "score_reason": "Independent press | 2 verified result(s) | 2026 | topic 0.00"
   },
   {
+   "id": "cs-2026-national-high-speed-predictive-maintenance-for-high-speed-ra",
+   "slug": "cs-2026-national-high-speed-predictive-maintenance-for-high-speed-ra",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Predictive Maintenance for High-Speed Rail: How It Works and What It Saves",
+   "standfirst": "iFactory’s AI‑driven platform enables high‑speed rail operators to predict rail fatigue and catenary sag in real‑time, shifting maintenance from time‑based to condition‑based.",
+   "industry": "railways",
+   "region": null,
+   "country": null,
+   "year": 2026,
+   "published_at": "2026-05-06",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://ifactoryapp.com/industries/infrastructure-management/manage-post-2k26/uploads/predictive-maintenance-for-high-speed-rail-how-it-works-and-what-it-saves.png",
+    "source": "og",
+    "credit": "Image: ifactoryapp.com",
+    "credit_url": "https://ifactoryapp.com/industries/infrastructure-management/predictive-maintenance-high-speed-rail-it",
+    "alt": "Predictive Maintenance for High-Speed Rail: How It Works and What It Saves"
+   },
+   "status": "published",
+   "organisation": "National High-Speed Rail Authority",
+   "partners": [
+    "iFactory"
+   ],
+   "asset": null,
+   "technologies": [
+    "AI-powered platform",
+    "Physics-Informed Neural Networks (PINNs)",
+    "Long Short-Term Memory (LSTM) networks"
+   ],
+   "context": "High‑speed rail operators face rapid degradation at speeds over 250 km/h, where small track geometry deviations become safety risks and traditional time‑based maintenance cannot keep pace.",
+   "challenge": "The problem is the “Speed‑Wear Multiplier” and “Aerodynamic Lift Paradox” causing hidden failures, leading to speed restrictions, service halts, and high labor costs.",
+   "approach": "iFactory implemented machine‑learning‑based predictive maintenance using sensor fusion, LSTM networks and Physics‑Informed Neural Networks to monitor vibrations, thermal data and structural health, enabling just‑in‑time interventions.",
+   "lessons": null,
+   "outcome_quote": "We’ve seen a 30% reduction in total maintenance labor and, more importantly, our 'Arrival on Time' KPI has hit a record 99.8%.",
+   "results": [
+    {
+     "value": "30%",
+     "label": "reduction in total maintenance labor",
+     "quote": "We’ve seen a 30% reduction in total maintenance labor and, more importantly, our 'Arrival on Time' KPI has hit a record 99.8%.",
+     "source_n": 1
+    },
+    {
+     "value": "99.8%",
+     "label": "Arrival on Time KPI",
+     "quote": "We’ve seen a 30% reduction in total maintenance labor and, more importantly, our 'Arrival on Time' KPI has hit a record 99.8%.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://ifactoryapp.com/industries/infrastructure-management/predictive-maintenance-high-speed-rail-it",
+   "publisher": "ifactoryapp.com",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Predictive Maintenance for High-Speed Rail: How It Works and What It Saves",
+     "publisher": "ifactoryapp.com",
+     "url": "https://ifactoryapp.com/industries/infrastructure-management/predictive-maintenance-high-speed-rail-it",
+     "published_at": "2026-05-06",
+     "accessed_at": "2026-12-18",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.567,
+   "score_reason": "Vendor-reported | 2 verified result(s) | 2026 | topic 0.67"
+  },
+  {
    "id": "cs-nd-norfolk-southern-norfolk-southern-deploys-trackside-ai-po",
    "slug": "cs-nd-norfolk-southern-norfolk-southern-deploys-trackside-ai-po",
    "type": "case_study",
@@ -2201,7 +2273,7 @@
      "publisher": "Rail Engineer",
      "url": "https://www.railengineer.co.uk?p=50835",
      "published_at": "2026-02-27",
-     "accessed_at": "2026-12-12",
+     "accessed_at": "2026-12-18",
      "evidence": "press"
     }
    ],
@@ -4295,6 +4367,110 @@
    "score_reason": "Consultant-reported | 1 verified result(s) | 2026 | topic 0.00"
   },
   {
+   "id": "cs-nd-siemens-velaro-highspeed-train-development-for-e",
+   "slug": "cs-nd-siemens-velaro-highspeed-train-development-for-e",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Velaro high‑speed train development for Europe",
+   "standfirst": "Siemens expanded the ICE 3 concept into the Velaro family, meeting new customer requirements such as higher speed and multi‑system operation.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "DE",
+   "year": null,
+   "published_at": null,
+   "topics": [],
+   "image": {
+    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2lzMTMxMTktaW1hZ2Uta3d2d3NnZ3YuanBn.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/5916874/free-train-railway-public-domain-cc0-photo",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Free train & railway",
+    "alternatives": [
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTIxNTUwMTQwOTQtaW1hZ2UuanBn.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/11189273/train-railway-transportation-travelling",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Train railway transportation travelling"
+     },
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTEzODUwOTQ0NjMtaW1hZ2UuanBn.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/11189590/steam-engine-train-railway-transportation",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Steam engine train, railway transportation"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Siemens",
+   "partners": [
+    "Deutsche Bahn AG",
+    "AEG",
+    "RENFE",
+    "local Chinese partner"
+   ],
+   "asset": "Velaro",
+   "technologies": [
+    "distributed traction",
+    "eddy‑current brakes",
+    "air‑supported climate control system"
+   ],
+   "context": "The Velaro platform builds on the ICE 3 high‑speed trainset originally developed for Deutsche Bahn AG, with distributed traction and advanced diagnostics.",
+   "challenge": "RENFE required an operating speed of 350 km/h and a three‑class passenger system with sophisticated catering, while new standards such as fire protection added complexity.",
+   "approach": "Siemens offered an upgraded ICE 3 design, integrating new power bogies, eddy‑current brakes, and enhanced interior furnishing to meet RENFE’s specifications.",
+   "lessons": "Continuous contact with the customers ensures that a constant adjustment of the various important target dimensions is always possible.",
+   "outcome_quote": null,
+   "results": [
+    {
+     "value": "more than 75%",
+     "label": "average utilisation",
+     "quote": "the trains achieving an average utilization of more than 75%.",
+     "source_n": 1
+    },
+    {
+     "value": "from 11.8% to more than 48%",
+     "label": "market share increase",
+     "quote": "In the first year of operation, the market share of the railway more than quadrupled in this re- spect from 11.8% to more than 48%!",
+     "source_n": 1
+    },
+    {
+     "value": "more than 600,000 kilometers",
+     "label": "distance travelled between two delays >10 min",
+     "quote": "Averaged over one year of operation, they traveled more than 600,000 kilometers between two technically-related delays of more than ten minutes.",
+     "source_n": 1
+    },
+    {
+     "value": "99.18%",
+     "label": "punctuality",
+     "quote": "According to statements by RENFE, the punctuality of the Velaro trainsets was 99.18% in the first year of service",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:76bd8e38-7ea4-43ad-b7d4-4d7ca9be50a9/fachartikel_zev-rail_siemens_velaro_en.pdf",
+   "publisher": "Siemens Mobility",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Vehicles l Rolling Stock",
+     "publisher": "Siemens Mobility",
+     "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:76bd8e38-7ea4-43ad-b7d4-4d7ca9be50a9/fachartikel_zev-rail_siemens_velaro_en.pdf",
+     "published_at": null,
+     "accessed_at": "2026-12-18",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.41,
+   "score_reason": "Vendor-reported | 4 verified result(s) | year not stated | topic 0.00"
+  },
+  {
    "id": "cs-nd-indian-railways-how-predictive-analytics-is-enhancing-ra",
    "slug": "cs-nd-indian-railways-how-predictive-analytics-is-enhancing-ra",
    "type": "case_study",
@@ -5079,6 +5255,83 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.37,
    "score_reason": "Independent press | 0 verified result(s) | 2025 | topic 0.33"
+  },
+  {
+   "id": "cs-nd-rail-welding-llc-no-improving-the-efficiency-of-railway-trac",
+   "slug": "cs-nd-rail-welding-llc-no-improving-the-efficiency-of-railway-trac",
+   "type": "case_study",
+   "subtype": null,
+   "title": "IMPROVING THE EFFICIENCY OF RAILWAY TRACK MAINTENANCE ENTERPRISES",
+   "standfirst": "This study explores methods for enhancing the efficiency of railway track maintenance enterprises through organizational, technological, and economic measures.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
+    "source": "stock",
+    "credit": "Photo: Trocaire, CC BY 2.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Railway_track_in_Balarampur%2C_Purulia.jpg",
+      "source": "stock",
+      "credit": "Photo: Pinakpani, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=61533096",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Railway track in Balarampur, Purulia"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Australian_National_Railways_track_with_concrete_sleepers.jpg",
+      "source": "stock",
+      "credit": "Photo: Australian National Railways Commission employee, CC BY 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=157551071",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Australian National Railways track with concrete sleepers"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Rail Welding LLC No. 14 under Uzbekistan Railways",
+   "partners": [],
+   "asset": "railway track maintenance",
+   "technologies": [
+    "digital monitoring (IoT sensors, AI diagnostics)",
+    "geographic information systems (GIS)",
+    "Internet of Things (IoT) devices",
+    "automated inspection systems"
+   ],
+   "context": "Railway track maintenance enterprises are responsible for guaranteeing smooth operations, minimizing breakdowns, and extending the life cycle of costly infrastructure.",
+   "challenge": "The efficiency of such enterprises is often undermined by outdated practices, insufficient funding, fragmented management systems, and limited adoption of modern technologies.",
+   "approach": "The study applied a mixed‑method approach, including literature review, comparative analysis, quantitative modeling, and a case study of maintenance strategies in selected railway enterprises, focusing on digital monitoring, preventive maintenance and organisational reforms.",
+   "lessons": "The study confirms that efficiency in railway track maintenance enterprises can be substantially improved by shifting from reactive to preventive strategies.",
+   "outcome_quote": "These findings demonstrate that the introduction of predictive and digital-based maintenance not only reduces costs but also enhances safety and reliability.",
+   "results": [],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://distantreader.org/stacks/journals-ojs/ajtas/ajtas-3090.pdf",
+   "publisher": "distantreader.org",
+   "sources": [
+    {
+     "n": 1,
+     "title": "American Journal of Technology and Applied Sciences",
+     "publisher": "distantreader.org",
+     "url": "https://distantreader.org/stacks/journals-ojs/ajtas/ajtas-3090.pdf",
+     "published_at": null,
+     "accessed_at": "2026-12-18",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.36,
+   "score_reason": "Independent press | 0 verified result(s) | year not stated | topic 0.67"
   },
   {
    "id": "cs-2025-ibm-research-ai-model-discovers-railroad-defects-befo",
