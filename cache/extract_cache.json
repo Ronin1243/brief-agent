@@ -11161,5 +11161,696 @@
   },
   "model": "groq:openai/gpt-oss-120b",
   "at": "2026-12-18T05:48:48+00:00"
+ },
+ "railway-international.com/news/91538-case-study-%E2%80%93-the-solution-for-hvac-modernisation-on-european-trains": {
+  "data": {
+   "kind": "case_study",
+   "reason": "The page describes a project where Premium PSU's inverter was implemented for train HVAC modernisation to solve motor fan control issues, delivering reduced energy consumption and maintenance costs.",
+   "organisation": "Premium PSU",
+   "partners": [],
+   "country": null,
+   "asset": "train HVAC systems",
+   "technologies": [
+    "ODX-4500 inverter",
+    "pure sine wave inverter",
+    "soft-start",
+    "RS-232"
+   ],
+   "title": "HVAC Modernisation on European Trains Using Premium PSU Inverters",
+   "standfirst": "An HVAC manufacturer integrated Premium PSU's ODX-4500 inverter to improve energy efficiency and fan reliability on long-distance trains.",
+   "context": "Modernising HVAC systems on European long-distance trains requires regulatory compliance and integration with existing train infrastructure.",
+   "challenge": "The main issue was the lack of an efficient inverter to precisely control fan speed and eliminate startup current surges while meeting railway standards.",
+   "approach": "The manufacturer implemented Premium PSU's ODX-4500 inverter featuring pure sine wave output, customized soft-start protection, and RS-232 remote control.",
+   "lessons": null,
+   "outcome_quote": "By implementing the ODX-4500 inverter from Premium PSU, an HVAC manufacturer optimized energy consumption, reduced mechanical failures, and ensured seamless integration with their existing infrastructure.",
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-19T05:25:30+00:00",
+  "html_date": "2025-02-25"
+ },
+ "case-studies.ai/case-studies/operational-technology/OT-006-railway-predictive-maintenance": {
+  "data": {
+   "kind": "case_study",
+   "reason": "The page describes Norfolk Southern deploying AI-powered inspection portals with Georgia Tech Research Institute to detect railcar defects, and reports measured safety and operational outcomes.",
+   "organisation": "Norfolk Southern",
+   "partners": [
+    "Georgia Tech Research Institute"
+   ],
+   "country": null,
+   "asset": "freight cars",
+   "technologies": [
+    "trackside camera portals",
+    "deep learning algorithms",
+    "acoustic bearing detectors",
+    "hot bearing detectors"
+   ],
+   "title": "Norfolk Southern inspects moving railcars with trackside AI portals",
+   "standfirst": "Norfolk Southern deployed trackside inspection portals using high-speed cameras and deep learning to inspect moving freight cars for defects.",
+   "context": "Norfolk Southern delivers over 7 million carloads annually across a 22-state network, relying historically on stationary inspections and wayside acoustic and heat detectors.",
+   "challenge": "Stopped visual inspections and spaced wayside detectors could not reliably spot defects like cracked wheels or emerging component failures before catastrophic derailments occurred.",
+   "approach": "Working with the Georgia Tech Research Institute, the railroad built drive-through portals with synchronized cameras and internal deep learning models to identify defects on moving trains.",
+   "lessons": null,
+   "outcome_quote": "Portal use played a role in a main line accident rate that fell 63% from 2022 to 2024.",
+   "results": [
+    {
+     "value": "more than 25,000",
+     "label": "mechanical defects found requiring mechanical team action in 2024",
+     "quote": "In 2024, the portals found more than 25,000 mechanical defects that the mechanical team had to address."
+    },
+    {
+     "value": "87",
+     "label": "defects needing an immediate stop and repair or speed reduction in 2024",
+     "quote": "Of those, 87 needed an immediate stop or a speed reduction."
+    },
+    {
+     "value": "63%",
+     "label": "reduction in main line accident rate from 2022 to 2024",
+     "quote": "Portal use played a role in a main line accident rate that fell 63% from 2022 to 2024."
+    },
+    {
+     "value": "31.1%",
+     "label": "reduction in wayside stops counted by the Mechanical War Room program",
+     "quote": "In 2025, the Mechanical War Room program counted a 31.1% reduction in wayside stops while it inspected 4.2% more axles."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": "2021-2025",
+   "publisher_type": "other"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-19T05:25:53+00:00",
+  "html_date": ""
+ },
+ "case-studies.ai/use-cases/operational-technology/OT-006-railway-predictive-maintenance": {
+  "data": {
+   "kind": "case_study",
+   "reason": "The page describes Norfolk Southern's implementation of AI inspection portals, detailing the baseline challenge, the technical approach with GTRI, and specific quantified safety and maintenance results.",
+   "organisation": "Norfolk Southern",
+   "partners": [
+    "Georgia Tech Research Institute"
+   ],
+   "country": null,
+   "asset": "freight cars",
+   "technologies": [
+    "Digital Train Inspection Portals",
+    "deep learning algorithms",
+    "cameras",
+    "hot bearing detectors",
+    "acoustic bearing detectors"
+   ],
+   "title": "Norfolk Southern Deploys Trackside AI Portals to Catch Railcar Defects",
+   "standfirst": "Norfolk Southern deployed trackside inspection portals using computer vision and deep learning to inspect moving freight cars for defects.",
+   "context": "Norfolk Southern delivers over 7 million carloads annually across a 22-state rail network.",
+   "challenge": "Stationary inspections and traditional wayside detectors had coverage gaps and struggled to identify critical defects such as developing wheel cracks before failure.",
+   "approach": "Partnering with the Georgia Tech Research Institute, the railroad built trackside portal tunnels with synchronized cameras and deployed custom deep learning algorithms to detect defects in real time.",
+   "lessons": null,
+   "outcome_quote": "In 2024, the portals found more than 25,000 mechanical defects that the mechanical team had to address.",
+   "results": [
+    {
+     "value": "more than 25,000",
+     "label": "Mechanical defects found that the mechanical team had to address in 2024",
+     "quote": "In 2024, the portals found more than 25,000 mechanical defects that the mechanical team had to address."
+    },
+    {
+     "value": "87",
+     "label": "Defects needing an immediate stop or speed reduction in 2024",
+     "quote": "Of those, 87 needed an immediate stop or a speed reduction."
+    },
+    {
+     "value": "over 50",
+     "label": "Wheels with issues identified and removed from service since January 2025",
+     "quote": "By January 2026, the portals had also identified and removed from service over 50 wheels with issues since January 2025."
+    },
+    {
+     "value": "63%",
+     "label": "Decline in main line accident rate from 2022 to 2024",
+     "quote": "Portal use played a role in a main line accident rate that fell 63% from 2022 to 2024."
+    },
+    {
+     "value": "more than 75%",
+     "label": "Share of Norfolk Southern train traffic inspected by portals",
+     "quote": "These now inspect more than 75% of the train traffic on Norfolk Southern lines."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": "2021",
+   "publisher_type": "other"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-19T05:26:16+00:00",
+  "html_date": ""
+ },
+ "link.springer.com/article/10.1007/s40864-025-00261-9": {
+  "data": {
+   "kind": "other",
+   "reason": "This is an academic research paper and does not identify a specific named organisation (railway operator, infrastructure manager, or company) that performed the work.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-19T05:26:28+00:00"
+ },
+ "sciencedirect.com/science/article/pii/S2772991525000349": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is an academic journal paper abstract and does not name an organisation (such as a railway operator, infrastructure manager, or company) that carried out the work.",
+   "organisation": null,
+   "partners": [],
+   "country": "Italy",
+   "asset": "Steel truss bridge",
+   "technologies": [
+    "Structural health monitoring",
+    "Operational modal analysis",
+    "Multiple linear regression"
+   ],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-19T05:26:40+00:00"
+ },
+ "recima21.com.br/recima21/en/article/view/9877": {
+  "data": {
+   "kind": "other",
+   "reason": "This is an academic study analyzing photographic records to diagnose track defects and discuss potential maintenance measures, rather than a case study of work carried out by an infrastructure manager or railway operator with real-world outcomes.",
+   "organisation": null,
+   "partners": [],
+   "country": "Brazil",
+   "asset": "track",
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-19T05:26:57+00:00"
+ },
+ "ai-best-practices.com/case-studies/downer-uses-ibm-maximo-to-maintain-200-trains-across-australia-s-largest": {
+  "data": {
+   "kind": "case_study",
+   "reason": "The page documents Downer Group's implementation of IBM Maximo to transition to predictive rail maintenance, providing a clear challenge, implementation details, and measured outcomes.",
+   "organisation": "Downer Group",
+   "partners": [
+    "IBM"
+   ],
+   "country": "Australia",
+   "asset": "trains",
+   "technologies": [
+    "IBM Maximo Application Suite",
+    "near real-time sensor data analytics",
+    "condition-based maintenance"
+   ],
+   "title": "Downer deploys IBM Maximo for predictive maintenance across Australian rail fleet",
+   "standfirst": "Downer Group deployed IBM Maximo across more than 200 passenger trains in Australia, doubling routine maintenance intervals.",
+   "context": "Downer Group is Australia's largest provider of passenger rollingstock maintenance across light and heavy rail operations.",
+   "challenge": "Legacy OEM diagnostic tools produced fragmented, low-detail data that limited proactive decision-making and required specialist interpretation.",
+   "approach": "Downer implemented IBM Maximo Application Suite to integrate near real-time sensor data from multiple OEM systems into a unified analytics layer for condition-based servicing.",
+   "lessons": "OEM-supplied diagnostic tools often lack the integration and analytical depth needed for modern predictive maintenance—custom-built solutions on an enterprise asset management platform may be required",
+   "outcome_quote": "Downer achieved a 2x increase in routine maintenance intervals by using condition data to confirm component health rather than defaulting to conservative schedules.",
+   "results": [
+    {
+     "value": "2x",
+     "label": "increase in routine maintenance intervals",
+     "quote": "Downer achieved a 2x increase in routine maintenance intervals by using condition data to confirm component health rather than defaulting to conservative schedules."
+    },
+    {
+     "value": "200+",
+     "label": "trains with IBM Maximo deployed across Australia's largest passenger rollingstock fleet",
+     "quote": "IBM Maximo is now deployed across 200+ trains in Australia's largest passenger rollingstock fleet."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "other"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-19T05:27:31+00:00",
+  "html_date": "2026-01-12"
+ },
+ "oxmaint.com/industries/government/class-i-railroad-cuts-exceptions-cmms-loop": {
+  "data": {
+   "kind": "product_page",
+   "reason": "The railway organisation is not named (described only as 'a Class I US railroad').",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-19T05:27:45+00:00"
+ },
+ "railway-technology.com": {
+  "data": {
+   "kind": "news",
+   "reason": "The page is a news report covering Konux's product announcement and market entry into the UK rail sector, rather than a dedicated case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-19T05:28:29+00:00"
+ },
+ "railwaygazette.com/business/2026/02/08/infrastructure-using-data-to-make-better-decisions": {
+  "data": {
+   "kind": "review",
+   "reason": "The article is a technical overview explaining ballast deterioration, inspection methods, and modern analysis technologies (such as ground-penetrating radar and smart tamping) rather than a case study detailing a specific project undertaken by an organisation with measured outcomes.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "models/gemini-3.7-flash",
+  "at": "2026-12-19T05:34:16+00:00"
+ },
+ "plassertheurer.com/fileadmin/user_upload/aktuellplus/aktuell-stories/143-der-weg-zur-autonomen-gleisinstandhaltung/Embracing_Automation_in_Track_Maintenance.pdf": {
+  "data": {
+   "kind": "review",
+   "reason": "This is an industry white paper by Railway Gazette Group discussing sector-wide challenges, demographic trends, and track maintenance automation rather than a case study of a specific project.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "models/gemini-3.7-flash",
+  "at": "2026-12-19T05:34:34+00:00"
+ },
+ "bentley.com/en/user-stories/rail-asset-analytics-maintenance-optimization": {
+  "data": {
+   "kind": "case_study",
+   "reason": "It presents a named rail operator (SMRT Trains Ltd), a clear operational problem with track maintenance planning, the implementation of Bentley AssetWise Linear Analytics, and quantifiable reliability and maintenance outcomes.",
+   "organisation": "SMRT Trains Ltd",
+   "partners": [
+    "Bentley Systems"
+   ],
+   "country": "Singapore",
+   "asset": "track",
+   "technologies": [
+    "Bentley AssetWise Linear Analytics",
+    "Microsoft Azure"
+   ],
+   "title": "SMRT Improves Rail Reliability with Bentley AssetWise Linear Analytics",
+   "standfirst": "SMRT Trains deployed a predictive decision support system to automate track maintenance planning and meet ambitious reliability targets.",
+   "context": "SMRT operates and maintains over 282 kilometers of rail track in Singapore, carrying over 2 million passengers daily.",
+   "challenge": "Engineers relied on time-consuming manual maintenance planning across separate data silos while aiming to reach 1 million MKBF across all lines.",
+   "approach": "SMRT built a cloud-based predictive decision support system using Bentley AssetWise Linear Analytics to automatically integrate multi-source track data and generate daily work prioritization tables.",
+   "lessons": null,
+   "outcome_quote": "As of August 2019, SMRT achieved their target of 1 million MKBF across all rail lines.",
+   "results": [
+    {
+     "value": "1 million MKBF",
+     "label": "Mean kilometers between failure achieved across all rail lines",
+     "quote": "As of August 2019, SMRT achieved their target of 1 million MKBF across all rail lines."
+    },
+    {
+     "value": "hundreds of",
+     "label": "Manual planning hours reduced",
+     "quote": "With prioritization implementation, they managed to reduce hundreds of manual planning hours and save about 20 maintenance train deployments annually."
+    },
+    {
+     "value": "about 20",
+     "label": "Maintenance train deployments saved annually",
+     "quote": "With prioritization implementation, they managed to reduce hundreds of manual planning hours and save about 20 maintenance train deployments annually."
+    },
+    {
+     "value": "twice as fast",
+     "label": "Speed of data correlation compared to existing manual method",
+     "quote": "Data correlation is twice as fast as the existing manual method, while the design allows for easy access to data, significantly streamlining multiple analyses."
+    }
+   ],
+   "published_date": "2026-04-24",
+   "published_date_quote": "APR 24, 2026",
+   "project_year": "2019",
+   "publisher_type": "vendor"
+  },
+  "model": "models/gemini-3.7-flash",
+  "at": "2026-12-19T05:35:39+00:00",
+  "html_date": "2026-04-24"
+ },
+ "nomad-digital.com": {
+  "data": {
+   "kind": "product_page",
+   "reason": "This is a corporate homepage featuring product descriptions, short customer story teasers, and recent news articles rather than an individual case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "models/gemini-3.7-flash",
+  "at": "2026-12-19T05:35:47+00:00"
+ },
+ "link.springer.com/article/10.1007/s00170-025-15132-7": {
+  "data": {
+   "kind": "other",
+   "reason": "The page does not present a case study because it does not name a railway operator, infrastructure manager, or company that performed the work; it is an academic research article describing a study without a named organisation, and therefore lacks the required four elements of a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "other"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-19T05:35:52+00:00"
+ },
+ "link.springer.com/article/10.1007/s40534-026-00442-7": {
+  "data": {
+   "kind": "case_study",
+   "reason": "",
+   "organisation": "Ferrovia Tereza Cristina",
+   "partners": [],
+   "country": "Brazil",
+   "asset": "450-m track section",
+   "technologies": [
+    "accelerometers",
+    "continuous time wavelet transform",
+    "autoencoder modeling"
+   ],
+   "title": "Onboard monitoring system for railway infrastructure: design, implementation, and anomaly detection",
+   "standfirst": "An automatic onboard monitoring system was developed and validated for railway infrastructure condition assessment.",
+   "context": "Railway infrastructure degradation is accelerated by higher traffic, loads, speeds and climate change, requiring timely inspections.",
+   "challenge": "Traditional inspection vehicles are costly, limiting high‑frequency deployment for defect detection.",
+   "approach": "Accelerometers were mounted on axles, bogies and the carbody of a locomotive, with real‑time data acquisition and two defect detection methods (time‑frequency wavelet features and time‑domain autoencoder) evaluated on a 450‑m section.",
+   "lessons": null,
+   "outcome_quote": "Both methods effectively distinguished damaged from intact sections and demonstrated sensitivity to defect severity, with higher damage indices observed for severely damaged rail sections.",
+   "results": [
+    {
+     "value": "",
+     "label": "",
+     "quote": "Both methods effectively distinguished damaged from intact sections and demonstrated sensitivity to defect severity, with higher damage indices observed for severely damaged rail sections."
+    },
+    {
+     "value": "",
+     "label": "",
+     "quote": "The results confirm the robustness of the monitoring system and the potential of data-driven approaches for accurate and continuous railway condition assessment."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "other"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-19T05:35:58+00:00",
+  "html_date": ""
+ },
+ "link.springer.com/chapter/10.1007/978-3-032-36095-3_137": {
+  "data": {
+   "kind": "project_update",
+   "reason": "Missing measured outcome; therefore not a full case study.",
+   "organisation": "Hitachi Rail STS",
+   "partners": [],
+   "country": "Italy",
+   "asset": "Track Circuits and Switch & Crossings",
+   "technologies": [
+    "big data",
+    "machine learning",
+    "predictive analytics",
+    "decision support system"
+   ],
+   "title": "Predictive Analytics and Asset-Aware Traffic Management for Railway Nodes",
+   "standfirst": "A data‑driven solution using big‑data analytics and machine learning to predict failures of track circuits and switches and integrate them into a decision support system for traffic optimisation.",
+   "context": "Railway infrastructure digitalisation aims to improve reliability and efficiency, but traditional reactive maintenance struggles with failure‑prone assets like track circuits and switches.",
+   "challenge": "High failure rates of track circuits and switches cause unplanned disruptions and high maintenance costs.",
+   "approach": "Collected eight months of signalling and maintenance data, applied machine learning to forecast asset degradation, and integrated predictions into a decision support system for predictive maintenance and traffic scheduling.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "other"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-19T05:36:04+00:00",
+  "html_date": ""
+ },
+ "amygdalabs.com/rail/ai-predictive-maintenance-grand-central-case-study": {
+  "data": {
+   "kind": "case_study",
+   "reason": "",
+   "organisation": "Grand Central Railway",
+   "partners": [
+    "Chrome Angel Solutions",
+    "Amygda",
+    "Angel Trains"
+   ],
+   "country": null,
+   "asset": "Class 180 trains",
+   "technologies": [
+    "machine learning",
+    "large language models",
+    "explainable AI",
+    "signal analytics",
+    "cloud-native MLOps"
+   ],
+   "title": "Predicting Engine Failures on Grand Central’s Fleet — Before They Happen",
+   "standfirst": "An AI predictive maintenance case study for rail, led by Chrome Angel Solutions and Amygda, with Angel Trains and Grand Central Railway — backed by Innovate UK’s BridgeAI programme.",
+   "context": "Grand Central’s Class 180 trains are equipped with Remote Condition Monitoring that generates about 12 million rows of data per engine each month.",
+   "challenge": "Manual weekly review of one engine was feasible, but scaling to 50 engines would produce 1.4 billion rows a year, making hand‑review impossible and slowing decisions.",
+   "approach": "The team built a system that ingests continuous engine telemetry and operational logs, applies hybrid supervised‑unsupervised ML, large language models and explainable AI to produce a health score (0‑100) for each engine, with cloud‑native MLOps for real‑time inference.",
+   "lessons": "The collaboration on this project has demonstrated how effective alignment between industry experts, technology partners and subject‑matter experts can drive truly innovative solutions.",
+   "outcome_quote": "96% reduction in analysis time — from ~7 hours a week to 1, with AI reviewing 12 million data points in 5 minutes.",
+   "results": [
+    {
+     "value": "96%",
+     "label": "reduction in analysis time",
+     "quote": "96% reduction in analysis time — from ~7 hours a week to 1, with AI reviewing 12 million data points in 5 minutes."
+    },
+    {
+     "value": "84%",
+     "label": "engine failures detected in advance",
+     "quote": "84% of engine failures detected in advance (roughly 8 in 10), giving days of warning for proactive intervention."
+    },
+    {
+     "value": "~2%",
+     "label": "readings surfaced as critical after filtering",
+     "quote": "~2% of readings surfaced as critical after automated filtering — cutting noise so engineers focus on what matters."
+    },
+    {
+     "value": "26%",
+     "label": "potential reduction in delay and cancellation costs",
+     "quote": "26% potential reduction in delay and cancellation costs, per 12-month retrospective analysis."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-19T05:36:24+00:00",
+  "html_date": ""
+ },
+ "tech.yahoo.com/ai/articles/eiffage-tests-ai-based-predictive-160449388.html": {
+  "data": {
+   "kind": "project_update",
+   "reason": "The page describes a trial but does not provide a measured result or clearly stated outcome, so it does not meet the full case study criteria.",
+   "organisation": "Eiffage Énergie Systèmes",
+   "partners": [],
+   "country": "France",
+   "asset": "Brittany–Pays de la Loire high-speed line (BPL-HSL)",
+   "technologies": [
+    "AI",
+    "machine learning",
+    "deep learning",
+    "sensors"
+   ],
+   "title": "Eiffage tests AI-based predictive maintenance for rail infrastructure on BPL-HSL",
+   "standfirst": "Eiffage Énergie Systèmes is trialling an artificial‑intelligence system to support predictive maintenance on the French Brittany–Pays de la Loire high‑speed line.",
+   "context": "The trial covers the 182 km BPL‑HSL, opened in 2017, linking Paris and Rennes and carrying about 30,000 trains a year with a 99.2 % punctuality rate.",
+   "challenge": "Identify potential faults before they cause service disruption, maintain passenger comfort, ensure train safety, and extend track service life.",
+   "approach": "An AI system integrates sensor readings, maintenance records and track data, using a hybrid machine‑learning and deep‑learning model to detect anomalies and inform maintenance scheduling, with over 100 sensors installed on representative sections.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-19T05:36:58+00:00",
+  "html_date": "2025-10-21"
+ },
+ "blog.3ds.com/brands/delmia/maximizing-rolling-stock-availability": {
+  "data": {
+   "kind": "product_page",
+   "reason": "Not a case study: no named organisation with defined problem, action and outcome is presented.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Maximizing Rolling Stock Availability With The 3DEXPERIENCE Platform",
+   "standfirst": "The 3DEXPERIENCE platform enables rail operators to create live virtual twins, predict failures and streamline maintenance to increase rolling‑stock availability.",
+   "context": "The rail industry faces pressure to improve efficiency, sustainability and cost‑effectiveness while dealing with an ageing workforce and infrastructure.",
+   "challenge": "Operators struggle with reactive maintenance, skill gaps, fragmented data and the need for better asset performance and reliability.",
+   "approach": "Dassault Systèmes offers a unified digital environment that links engineering, operations and maintenance, providing predictive analytics, IoT integration and collaborative tools.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-19T05:37:04+00:00"
+ },
+ "eib.org/attachments/registers/167520892.pdf": {
+  "data": {
+   "kind": "other",
+   "reason": "Not a case study because it lacks a clearly stated measured outcome; it is an environmental and social data sheet rather than a narrative case study.",
+   "organisation": "SJ",
+   "partners": [
+    "Jernhusen",
+    "European Investment Bank"
+   ],
+   "country": "Sweden",
+   "asset": "25 electric high‑speed trainsets",
+   "technologies": [
+    "state‑of‑the‑art technology in terms of energy efficiency",
+    "ISO 14000 Environmental Management Standards"
+   ],
+   "title": "Environmental and Social Data Sheet",
+   "standfirst": "Public Environmental and Social Data Sheet for the SJ Rolling Stock project.",
+   "context": "The project aims to meet increasing demand for rail services in Sweden and replace the most obsolete long‑distance rolling stock with new high‑speed trainsets.",
+   "challenge": "SJ needed to expand high‑speed rail capacity, improve reliability and comfort, and reduce emissions while complying with environmental legislation.",
+   "approach": "Acquisition of 25 high‑speed trainsets, expansion of the Hagalund depot, and implementation of recycling‑focused scrapping procedures in line with ISO standards.",
+   "lessons": null,
+   "outcome_quote": "Forecast emissions savings are 77,700 tonnes of CO2 equivalent.",
+   "results": [
+    {
+     "value": "77,700 tonnes CO2 equivalent",
+     "label": "forecast emissions savings",
+     "quote": "Forecast emissions savings are 77,700 tonnes of CO2 equivalent."
+    }
+   ],
+   "published_date": "2023-08-16",
+   "published_date_quote": "Luxembourg, 16 August 2023",
+   "project_year": "2022",
+   "publisher_type": "other"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-19T05:37:16+00:00"
  }
 }
