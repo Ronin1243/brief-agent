@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-19T05:39:48+00:00",
+ "built_at": "2026-12-20T05:23:44+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -4074,6 +4074,99 @@
     }
    ],
    "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.477,
+   "score_reason": "Independent press | 2 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "cs-nd-south-eastern-railwa-south-eastern-railway-s-ai-train-cameras",
+   "slug": "cs-nd-south-eastern-railwa-south-eastern-railway-s-ai-train-cameras",
+   "type": "case_study",
+   "subtype": null,
+   "title": "South Eastern Railway's AI Train Cameras Catch Rail Hotspots",
+   "standfirst": "South Eastern Railway deployed train-mounted AI thermal cameras to spot overheating rail equipment before service disruptions occur.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": null,
+   "published_at": null,
+   "topics": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Probark_-_Railway_tracks_01.jpg",
+    "source": "stock",
+    "credit": "Photo: Yarl, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=27267853",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Probark - Railway tracks 01",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jianshui_-_MengBao_Railway_tracks_-_P1370467.JPG",
+      "source": "stock",
+      "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57465323",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Jianshui - MengBao Railway tracks - P1370467"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Victoria_Esplanade_playground_and_railway_track.jpg",
+      "source": "stock",
+      "credit": "Photo: Jonathan Harker, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=85393007",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Victoria Esplanade playground and railway track"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "South Eastern Railway",
+   "partners": [
+    "One Big Circle",
+    "Network Rail Kent Route",
+    "Southeastern"
+   ],
+   "asset": "electrified infrastructure",
+   "technologies": [
+    "AI thermal cameras",
+    "computer vision",
+    "machine learning",
+    "cloud platform",
+    "4G/5G transmission"
+   ],
+   "context": "South Eastern Railway manages 540 miles of track, running nearly 1,700 daily services across South-East London, Kent, and East Sussex.",
+   "challenge": "Traditional manual, helicopter, and inspection train surveys had limited network coverage, delayed fault detection, and posed safety risks to trackside workers.",
+   "approach": "Passenger trains were fitted with forward-facing thermal and visible cameras that stream data to a cloud platform where machine learning flags hotspots for remote engineer review.",
+   "lessons": null,
+   "outcome_quote": "The pilot identified 41 overheating incidents and prevented over 9,000 minutes of delays for customers.",
+   "results": [
+    {
+     "value": "41",
+     "label": "overheating incidents identified",
+     "quote": "The pilot identified 41 overheating incidents and prevented over 9,000 minutes of delays for customers.",
+     "source_n": 1
+    },
+    {
+     "value": "over 9,000 minutes",
+     "label": "of delays prevented",
+     "quote": "The pilot identified 41 overheating incidents and prevented over 9,000 minutes of delays for customers.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://case-studies.ai/use-cases/operational-technology/OT-020-train-thermal-hotspots-south-eastern-railway",
+   "publisher": "Case-Studies.ai",
+   "sources": [
+    {
+     "n": 1,
+     "title": "South Eastern Railway's AI train cameras catch rail hotspots",
+     "publisher": "Case-Studies.ai",
+     "url": "https://case-studies.ai/use-cases/operational-technology/OT-020-train-thermal-hotspots-south-eastern-railway",
+     "published_at": null,
+     "accessed_at": "2026-12-20",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "models/gemini-3.8-flash",
    "score": 0.477,
    "score_reason": "Independent press | 2 verified result(s) | year not stated | topic 0.33"
   },
