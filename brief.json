@@ -1,126 +1,63 @@
 {
- "built_at": "2026-12-19T05:39:50+00:00",
+ "built_at": "2026-12-20T05:23:45+00:00",
  "items": [
   {
    "type": "brief",
    "title": "Today's brief",
-   "published_at": "2026-12-19",
-   "built_at": "2026-12-19T05:39:47+00:00",
-   "markdown": "# IMA Daily Intelligence Brief  \n**19 December 2026**\n\n## At a glance  \nAI‑driven predictive maintenance is moving from pilot projects to contract and acquisition strategies, highlighted by new legal guidance on liability (Legal 500) and SKF’s purchase of Dynamox. Major manufacturers such as BMW Oxford and GE Aerospace are scaling AI and automation on the shop floor and in new plants, signalling faster adoption of digital maintenance tools. Reliability‑centered maintenance (RCM) continues to be reinforced through both industry guidance and hiring trends, while the International Maintenance Conference will shift to Hollywood, Florida for 2027.\n\n## Maintenance Management  \n\n**AI Predictive Maintenance In The Manufacturing And Supply Chains: Contract Strategies To Reduce Downtime And Liability**  \nLegal 500 | 18 Dec 2026  \n\nA legal analysis outlines how manufacturers can embed AI‑based predictive maintenance into contracts to limit downtime and allocate liability.  \n\n*Why it matters:* Clear contract language can protect both owners and service providers as AI tools become integral to maintenance programs.  \n\n[Read the original](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeV9nLWZ1cjgtdkdvRDY2MDlQUVJkWDhqWmpLSzZ3amdFMmsydlBBOEZ3SVVDdXhUV1RDSTl2cmVsQWNsdklMczR5Q044YlpKSUR4a3J6NUlFM2FFRVlUaWMxQjhybFVHSUFZejB1N3dIRDBPYVc3UWNGVmE5M2tkWjdUQUVNNGM4amRONGhFRWJPc1lLNmF4UG5zZHNYUnJaSjNrUjRsU19weVVvYWlMQWFLWHJZdHBiNG52MmxlZWdTODNkOGl5UkkxdUFEVHYzQi1qbDJFX19BekhYajM1VzV5anZvTmwwdDlhdF9LZGM2Q1RoM0h0X0V5RWxsUmtRTHRaeHZ1dWgzeU1Q?oc=5)  \n\n**Lights‑out manufacturing is no longer a distant dream, but are UK manufacturers digitally ready?**  \nThe Manufacturer | 16 Dec 2026  \n\nThe article examines the readiness of UK factories for fully automated “lights‑out” production, noting that advanced automation could lift productivity by 30 % but requires significant digital maturity.  \n\n*Why it matters:* Facilities must assess their digital infrastructure and workforce skills before committing to fully autonomous lines.  \n\n[Read the original](https://www.themanufacturer.com/articles/lights-out-manufacturing-is-no-longer-a-distant-dream-but-are-uk-manufacturers-digitally-ready/)  \n\n**How BMW Oxford is making AI work on the shop floor**  \nAutomotive Manufacturing Solutions | 17 Dec 2026  \n\nBMW’s Oxford plant is deploying AI to monitor equipment health and optimize production scheduling, integrating the technology into existing CMMS workflows.  \n\n*Why it matters:* Demonstrates a practical, large‑scale AI rollout that other manufacturers can benchmark against.  \n\n[Read the original](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkY3SnhFR0NwZGNHQl95cGZZZmZOLVJ4SDVuT2ZPRzVmMy1CR1J1dnlibFpiUUptVmdyS0VBTFRJaTRrUFZ3djlHTjBudUdyZFUtR1RacHUzaldJaEtxeklMYS1KSzliaTQwT0VXeXk5QjFUNVBOLVJES3FobmJlS3hVQU9PcmxsM2ZqTk9wM001UlNtelFaS25JWmpLTTBJamZBYjZaQlRJbWxNcy1oaGRNMzZzUFhxQ3ZiUkxmdUdEX0JBbGVpcVlQTTg?oc=5)  \n\n**SKF Signs Deal to Acquire AI Predictive‑Maintenance Firm Dynamox**  \nUnite.AI | 16 Dec 2026 | Vendor announcement  \n\nSKF announced the acquisition of Dynamox, an AI‑focused predictive‑maintenance startup, to expand its digital service portfolio for rotating equipment.  \n\n*Why it matters:* Signals consolidation in the AI‑maintenance market, giving end users a single source for hardware and analytics.  \n\n[Read the original](https://news.google.com/rss/articles/CBMijwFBVV95cUxQb242eEdwNDVUemxUaF9lUnF2VmRwRUZqTEpocUJiR2lxVWtUbVIwUnYtQ0ZhNDBnb05jcEVCNzVOM3FiY3NtXzgtbkJ3TWFCMXFFZlN3T0o2WG5mUVlSbXJwNmtnb3lMUVhlV3NBUjctQjlfZjA3MXd4RTVFcGxwRTFTRjBJa09tZlhDdXZIRQ?oc=5)  \n\n## Reliability Engineering  \n\n**Reliability Centered Maintenance (RCM): The 7 Questions …**  \nsuperdupr.com | 16 Dec 2026  \n\nThe piece presents seven key questions to determine the appropriate maintenance task for each failure mode, emphasizing cost‑based decision making.  \n\n*Why it matters:* Provides a concise framework for engineers to audit and refine existing RCM programs.  \n\n[Read the original](https://superdupr.com/blog/reliability-centered-maintenance)  \n\n**Sr. Reliability Engineer in Kankakee, ILLINOIS with Behring**  \njobs.csl.com | 15 Dec 2026  \n\nThe job posting details responsibilities for overseeing equipment reliability, including continuous CMMS data integrity and RCM strategy implementation.  \n\n*Why it matters:* Highlights the growing demand for professionals who can bridge data quality and reliability practices.  \n\n[Read the original](https://jobs.csl.com/en/jobs/sr-reliability-engineer-en-r-297695)  \n\n**We Are at a Reliability Crossroads | PJM Inside Lines**  \ninsidelines.pjm.com | 16 Dec 2026  \n\nPJM discusses the strain on the electric grid and the need for advanced tools and procedures to maintain reliability under extreme conditions.  \n\n*Why it matters:* Underscores the importance of resilient asset strategies and emergency‑response capabilities for critical infrastructure operators.  \n\n[Read the original](https://insidelines.pjm.com/we-are-at-a-reliability-crossroads)  \n\n**Schneider Electric Launches EcoCare for Data Centers to Improve Infrastructure Reliability**  \nARC Advisory Group | 18 Dec 2026 | Vendor announcement  \n\nSchneider’s EcoCare service combines AI‑driven condition monitoring with expert insights to deliver condition‑based maintenance recommendations for data‑center assets.  \n\n*Why it matters:* Offers a turnkey, data‑centric reliability solution that can reduce unplanned outages in high‑density environments.  \n\n[Read the original](https://www.arcweb.com/blog/schneider-electric-launches-ecocare-data-centers-improve-infrastructure-reliability)  \n\n## Operations Management  \n\n**Why GE Aerospace Is Investing in Mexico’s Manufacturing Future**  \nGE Aerospace | 17 Dec 2026  \n\nGE Aerospace announced a major expansion at its Unison plant in Saltillo, adding equipment and implementing the “FLIGHT DECK” operating system to boost capacity and drive continuous productivity improvements.  \n\n*Why it matters:* Demonstrates how strategic capital investment and standardized operating systems can enhance throughput while controlling costs.  \n\n[Read the original](https://www.geaerospace.com/news/articles/why-ge-aerospace-investing-mexicos-manufacturing-future)  \n\n## Facilities Management  \n\n**Storable Releases ‘2027 Self‑Storage Industry Outlook’ Report**  \nInside Self‑Storage | 16 Dec 2026  \n\nThe report, based on surveys of 70 operators and data from over 30,000 facilities, finds that 55 % expect move‑in rates to stay stable and 52 % anticipate higher rates for existing tenants.  \n\n*Why it matters:* Provides operators with market expectations that can guide pricing and capacity planning for the coming year.  \n\n[Read the original](https://www.insideselfstorage.com/suppliers-products/storable-releases-2027-self-storage-industry-outlook-report)  \n\n**Engineered for every moment of care: Designing and Operating Healthcare Facilities for Better Patient Experiences**  \nFierce Healthcare | 16 Dec 2026  \n\nThe article discusses how healthcare facilities must balance patient experience, caregiver well‑being, and operational efficiency amid aging infrastructure and budget constraints, emphasizing digital technologies and energy resilience.  \n\n*Why it matters:* Highlights the need for integrated facility design and operations strategies to meet clinical and financial goals.  \n\n[Read the original](https://www.fiercehealthcare.com/premium/webinar/1385509)  \n\n**Supreme Facility Management To Acquire 60% Stake In Vision Engineering (Madras)**  \nTradingView | 18 Dec 2026 | Vendor announcement  \n\nSupreme Facility Management announced a 60 % acquisition of Vision Engineering, expanding its service capabilities in the Indian market.  \n\n*Why it matters:* Signals consolidation in the facilities‑services sector, potentially offering broader engineering support to clients.  \n\n[Read the original](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQmxKdlFST0pHQlhMZlBmTmIyLVVLTThOSjFWN3JzVTdzOGZNbkFXRm1Nc05ualFlT0tPZzBtaW0xejdsVWhLbE1yZWVienZ1eWU3X3FKV3ZFM3dyUFVMY0VpTlg1cmt2TmVJRVliN2Z2d1FyU0RZSXlDMUJUbHp5Vm4tRGIwXzRlekpqZER2dTBRXzR4S3NDZmpyLU94S0k4Q1dYajBVTEFmbkRNQ3QxWnFiY3ZCREJwSGpidnNXajdrMkp3WWVmMnRIV1dyYktQT09uUjJMOG1tUkktSEFR?oc=5)  \n\n## Physical Asset Management  \n\n**International Maintenance Conference Moves to Hollywood, Florida, for 2027**  \nReliabilityweb | date not stated  \n\nThe IMC will be held 13‑16 Dec 2027 at the Signia by Hilton Diplomat Beach Resort, continuing its focus on asset condition management and offering networking and hands‑on sessions for professionals.  \n\n*Why it matters:* Provides a key venue for knowledge exchange and vendor exposure for asset‑management teams planning next‑year strategies.  \n\n[Read the original](https://reliabilityweb.com/international-maintenance-conference-moves-to-hollywood-florida-for-2027)  \n\n## Themes  \n\n**Interpretation:**  \n- AI‑enabled predictive maintenance is gaining traction across contracts, acquisitions, and shop‑floor deployments (items 1, 15, 16).  \n- Reliability‑centered maintenance remains a focal point, with fresh guidance (item 2) and hiring emphasis on CMMS data integrity (item 7).  \n\n## Thin coverage  \n\n*Operations Management* – only one relevant development this cycle.  \n\n## Excluded  \n\n- **Planned Roadway Striping Maintenance at Main Campus – UT San Antonio** – local campus maintenance notice, not industry‑wide news.  \n- **Supreme Facility Management Limited plans 60% Vision Engineering deal** – duplicate of the acquisition reported as a vendor announcement (item 13).  \n- **Atrium Hospitality Appoints Dylan Mingard to Senior Vice President Role** – staff appointment, not a sector development.",
+   "published_at": "2026-12-20",
+   "built_at": "2026-12-20T05:23:43+00:00",
+   "markdown": "# IMA Daily Intelligence Brief  \n**20 December 2026**\n\n## At a glance  \nAI‑driven solutions are gaining traction across the asset lifecycle, with Fluke (eMaint) recognized as a leader in AI‑enabled CMMS and Project Aidra highlighting AI’s expanding role in facilities management. Meanwhile, the Nineteen Group’s acquisition of MAINSTREAM reshapes the professional community for reliability and asset‑management practitioners. A fresh vendor award in India and a new “best‑of” software list round out today’s news.\n\n## Maintenance Management  \n\n**10 Best Maintenance Management Software in 2027**  \nGoogle News | 2026‑12‑19  \n\nSummary not available from source.  \n\n[Read the original](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OSmVucndRSTc2TjhjeFRrckxpcXZUaXZfQUxJdmdUNi1QNUx0dHFTM2dWNTRXQ3AxaWVrTEl0X3czc09RSTFTNXNoYnBLLWtmYUY3Q0p0RDBrTTFaakI3QVpR?oc=5)  \n\n**Fluke (eMaint) Named a Leader in 2026–2027 IDC MarketScape for AI‑Enabled CMMS Applications**  \nYahoo Finance (via Google News) | 2026‑12‑16  \n\nFluke’s eMaint platform was placed in the Leader quadrant of IDC’s MarketScape for AI‑enabled CMMS, underscoring its advanced analytics and predictive maintenance capabilities.  \n\n*Why it matters:* Selecting a proven AI‑enabled CMMS can accelerate condition‑based strategies and reduce unplanned downtime.  \n\n[Read the original](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcF8yMW1ocWwtQXZ4ODdheXNHRW5YaTdMa2Y3a0YyY1BwRnJ4ZTRqTTZVMmNWX2c3Q3hYT2otaUQ2LV9iS1dBbDlJeDVnWmExRUlOaUc3RzB6VjVQOXpOZ2daZEM0UjY1TlRtZG5GVEx6MlRJMTBJeEJmb1V3czhsZ3NxaW5ZOE16X25zb1BXOWVYWGtGMUdycUpB?oc=5)  \n\n## Operations Management  \n\n**More answers: Motor and drives technology advances for automation**  \nPlant Engineering | 2026‑12‑19  \n\nA follow‑up webcast answered audience questions on the latest motor and drive technologies for automation, with the session archived for a year and a professional development hour (PDH) available.  \n\n*Why it matters:* Staying current on motor‑drive innovations helps reliability engineers improve equipment efficiency and plan upgrades with confidence.  \n\n[Read the original](https://www.plantengineering.com/more-answers-motor-and-drives-technology-advances-for-automation/)  \n\n## Physical Asset Management  \n\n**Jake Hall, The Manufacturing Millennial, to Deliver Keynote at Smart Manufacturing Week**  \nReliabilityweb | date not stated  \n\nJake Hall will keynote at Smart Manufacturing Week, an event that pairs the Smart Factory Expo with dedicated tracks on digital manufacturing, IoT, and the RELIABILITY Conference, which serves the asset‑management community.  \n\n*Why it matters:* The keynote signals continued focus on digital transformation and offers networking opportunities for professionals seeking to modernize asset strategies.  \n\n[Read the original](https://reliabilityweb.com/jake-hall-the-manufacturing-millennial-to-deliver-keynote-at-smart-manufacturing-week)  \n\n**Nineteen Group Acquires MAINSTREAM, Reimagining the Future of Asset Management**  \nReliabilityweb | date not stated | Vendor announcement  \n\nNineteen Group announced the acquisition of MAINSTREAM, a membership‑based community that provides training, a senior‑leadership network, and research for asset‑management, reliability, and maintenance professionals.  \n\n*Why it matters:* The consolidation creates a larger, integrated platform for knowledge sharing and professional development, potentially influencing standards and best‑practice dissemination.  \n\n[Read the original](https://reliabilityweb.com/nineteen-group-acquires-mainstream-reimagining-the-future-of-asset-management)  \n\n## Facilities Management  \n\n**NIS Facility Management Services Pvt Ltd awarded order worth Rs. 6.58 crore**  \nGoogle News | 2026‑12‑19 | Vendor announcement  \n\nNIS Facility Management Services secured a contract valued at Rs 6.58 crore, expanding its service portfolio in the Indian market.  \n\n*Why it matters:* The win reflects growing demand for outsourced FM services and may signal opportunities for vendors targeting similar contracts.  \n\n[Read the original](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBaY256VW16YUo2MW9Lc09oRlhBaFRYb1RXTFdvV3BhR0FMa0hiNmJVekttZ0JqcE9reGE4?oc=5)  \n\n**Project Aidra Shows Growing Recognition of AI’s Role in Facilities Management**  \nAkron Beacon Journal | 2026‑12‑15  \n\nProject Aidra, an AI‑focused initiative, is receiving increasing attention for its applications in facilities management, highlighting AI’s potential to optimize building operations and maintenance scheduling.  \n\n*Why it matters:* Facilities managers should monitor AI pilots like Aidra to evaluate cost‑saving and performance‑enhancement prospects for their own portfolios.  \n\n[Read the original](https://news.google.com/rss/articles/CBMizwFBVV95cUxOTUxkQUU0cmMxZzV2UTRTZm51b0NSWjBicjF3Y25MNXFkN05jY1hWNGhOUkNmbnNQTFJLNGNqT0hRdDhkZTVvVHpOVmlsWUkteEM0NENEeUlvb0dXWi1RRHU0UDB2NWVBUGU1R3NQN1cyR3hJNFZYX0ZaVExzOWFNX1JOY2dVRm5lZTBRRFlUSFBtU0wzNkpmdnVrd2QxampHQllPTnZLTzJiRkZKald0TjJrbXBjN2ViMWViNWxTUU9ZSW1KbExCZTdhZWd0ME0?oc=5)  \n\n## Themes  \n**Interpretation:** Items 3 and 7 both illustrate a notable uptick in AI adoption within maintenance and facilities software ecosystems ([Google News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcF8yMW1ocWwtQXZ4ODdheXNHRW5YaTdMa2Y3a0YyY1BwRnJ4ZTRqTTZVMmNWX2c3Q3hYT2otaUQ2LV9iS1dBbDlJeDVnWmExRUlOaUc3RzB6VjVQOXpOZ2daZEM0UjY1TlRtZG5GVEx6MlRJMTBJeEJmb1V3czhsZ3NxaW5ZOE16X25zb1BXOWVYWGtGMUdycUpB?oc=5), 7). This convergence suggests AI is moving from experimental projects to mainstream solutions that can deliver measurable efficiency gains.\n\n## Thin coverage  \n*All core topics (Maintenance Management, Operations Management, Physical Asset Management, Facilities Management) received at least one relevant item.*\n\n## Excluded  \n*No items were excluded.*",
    "model": "groq:openai/gpt-oss-120b",
    "citations_ok": true,
    "sources": [
     {
      "n": 1,
-     "title": "AI Predictive Maintenance In The Manufacturing And Supply Chains: Contract Strategies To Reduce Downtime And Liability - Legal 500",
+     "title": "10 Best Maintenance Management Software in 2027 - 재경일보",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeV9nLWZ1cjgtdkdvRDY2MDlQUVJkWDhqWmpLSzZ3amdFMmsydlBBOEZ3SVVDdXhUV1RDSTl2cmVsQWNsdklMczR5Q044YlpKSUR4a3J6NUlFM2FFRVlUaWMxQjhybFVHSUFZejB1N3dIRDBPYVc3UWNGVmE5M2tkWjdUQUVNNGM4amRONGhFRWJPc1lLNmF4UG5zZHNYUnJaSjNrUjRsU19weVVvYWlMQWFLWHJZdHBiNG52MmxlZWdTODNkOGl5UkkxdUFEVHYzQi1qbDJFX19BekhYajM1VzV5anZvTmwwdDlhdF9LZGM2Q1RoM0h0X0V5RWxsUmtRTHRaeHZ1dWgzeU1Q?oc=5",
-     "published_at": "2026-12-18"
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OSmVucndRSTc2TjhjeFRrckxpcXZUaXZfQUxJdmdUNi1QNUx0dHFTM2dWNTRXQ3AxaWVrTEl0X3czc09RSTFTNXNoYnBLLWtmYUY3Q0p0RDBrTTFaakI3QVpR?oc=5",
+     "published_at": "2026-12-19"
     },
     {
      "n": 2,
-     "title": "Reliability Centered Maintenance (RCM): The 7 Questions ...",
-     "publisher": "superdupr.com",
-     "url": "https://superdupr.com/blog/reliability-centered-maintenance",
-     "published_at": "2026-12-16"
+     "title": "More answers: Motor and drives technology advances for automation",
+     "publisher": "Plant Engineering",
+     "url": "https://www.plantengineering.com/more-answers-motor-and-drives-technology-advances-for-automation/",
+     "published_at": "2026-12-19"
     },
     {
      "n": 3,
-     "title": "Why GE Aerospace Is Investing in Mexico’s Manufacturing Future",
-     "publisher": "geaerospace.com",
-     "url": "https://www.geaerospace.com/news/articles/why-ge-aerospace-investing-mexicos-manufacturing-future",
-     "published_at": "2026-12-17"
+     "title": "Fluke (eMaint) Named a Leader in 2026–2027 IDC MarketScape for AI-Enabled CMMS Applications - Yahoo Finance",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcF8yMW1ocWwtQXZ4ODdheXNHRW5YaTdMa2Y3a0YyY1BwRnJ4ZTRqTTZVMmNWX2c3Q3hYT2otaUQ2LV9iS1dBbDlJeDVnWmExRUlOaUc3RzB6VjVQOXpOZ2daZEM0UjY1TlRtZG5GVEx6MlRJMTBJeEJmb1V3czhsZ3NxaW5ZOE16X25zb1BXOWVYWGtGMUdycUpB?oc=5",
+     "published_at": "2026-12-16"
     },
     {
      "n": 4,
-     "title": "Storable Releases ‘2027 Self-Storage Industry Outlook’ Report - Inside Self-Storage",
-     "publisher": "insideselfstorage.com",
-     "url": "https://www.insideselfstorage.com/suppliers-products/storable-releases-2027-self-storage-industry-outlook-report",
-     "published_at": "2026-12-16"
-    },
-    {
-     "n": 5,
-     "title": "Engineered for every moment of care: Designing and Operating Healthcare Facilities for Better Patient Experiences. - Fierce Healthcare",
-     "publisher": "fiercehealthcare.com",
-     "url": "https://www.fiercehealthcare.com/premium/webinar/1385509",
-     "published_at": "2026-12-16"
-    },
-    {
-     "n": 6,
-     "title": "Supreme Facility Management Limited plans 60% Vision Engineering deal - Multibagg AI",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSEJmZ29HNkNUQ0J4cWdHYVZkVUlTbDB2TUdjVkhqdUdnOTM0SGZDencwREZaOUt1NHJrU0x2RlpCWDhrbWpIWnctdDFZSTl6VHdvMFlrSUQ4S1RYbWkwYlM3OFI4M25rcWE0WTFXRWd5VXNfdkJ3U2txdWdqNHgtcUx3WTQyb29FQmxsMGlZZ1JjLUx1S3lZVFVkamNwNGhLZlE?oc=5",
-     "published_at": "2026-12-18"
-    },
-    {
-     "n": 7,
-     "title": "Sr. Reliability Engineer in Kankakee, ILLINOIS with Behring",
-     "publisher": "jobs.csl.com",
-     "url": "https://jobs.csl.com/en/jobs/sr-reliability-engineer-en-r-297695",
-     "published_at": "2026-12-15"
-    },
-    {
-     "n": 8,
-     "title": "We Are at a Reliability Crossroads | PJM Inside Lines",
-     "publisher": "insidelines.pjm.com",
-     "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads",
-     "published_at": "2026-12-16"
-    },
-    {
-     "n": 9,
-     "title": "International Maintenance Conference Moves to Hollywood, Florida, for 2027 | Reliabilityweb.com",
+     "title": "Jake Hall, The Manufacturing Millennial, to Deliver Keynote at Smart Manufacturing Week | Reliabilityweb.com",
      "publisher": "Reliabilityweb",
-     "url": "https://reliabilityweb.com/international-maintenance-conference-moves-to-hollywood-florida-for-2027",
+     "url": "https://reliabilityweb.com/jake-hall-the-manufacturing-millennial-to-deliver-keynote-at-smart-manufacturing-week",
      "published_at": null
     },
     {
-     "n": 10,
-     "title": "Schneider Electric Launches EcoCare for Data Centers to Improve Infrastructure Reliability | ARC Advisory Group",
-     "publisher": "arcweb.com",
-     "url": "https://www.arcweb.com/blog/schneider-electric-launches-ecocare-data-centers-improve-infrastructure-reliability",
-     "published_at": "2026-12-18"
-    },
-    {
-     "n": 11,
-     "title": "Lights-out manufacturing is no longer a distant dream, but are UK manufacturers digitally ready? - The Manufacturer",
-     "publisher": "The Manufacturer",
-     "url": "https://www.themanufacturer.com/articles/lights-out-manufacturing-is-no-longer-a-distant-dream-but-are-uk-manufacturers-digitally-ready/",
-     "published_at": "2026-12-16"
-    },
-    {
-     "n": 12,
-     "title": "Planned Roadway Striping Maintenance at Main Campus - UT San Antonio",
+     "n": 5,
+     "title": "NIS Facility Management Services Pvt Ltd awarded order worth Rs. 6.58 crore | EquityBulls - Howl.link",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLUxyTGZxYzFpUkJOMkg1NEFJeTBQVEpWUWZXNk05QTRrVE9XN042OU1kSjNiWkdmaWpuR0k5Tjg0ZGVYMDhTaHNERmJkOUl5NmxRTjA0SVJnZWQtR0I3eUtrRXpCQkpfQUxIdG9laVZHcU5ydkVWM3NVczUwTGNMcjFHUVF3YXVVT09BYjBLMlNFZW5OSUZrMHVqTnNWcWc5TVJ4VEcxYw?oc=5",
-     "published_at": "2026-12-18"
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBaY256VW16YUo2MW9Lc09oRlhBaFRYb1RXTFdvV3BhR0FMa0hiNmJVekttZ0JqcE9reGE4?oc=5",
+     "published_at": "2026-12-19"
     },
     {
-     "n": 13,
-     "title": "Supreme Facility Management To Acquire 60% Stake In Vision Engineering (Madras) - TradingView",
+     "n": 6,
+     "title": "Nineteen Group Acquires MAINSTREAM, Reimagining the Future of Asset Management | Reliabilityweb.com",
+     "publisher": "Reliabilityweb",
+     "url": "https://reliabilityweb.com/nineteen-group-acquires-mainstream-reimagining-the-future-of-asset-management",
+     "published_at": null
+    },
+    {
+     "n": 7,
+     "title": "Project Aidra Shows Growing Recognition of AI’s Role in Facilities Management - Akron Beacon Journal",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQmxKdlFST0pHQlhMZlBmTmIyLVVLTThOSjFWN3JzVTdzOGZNbkFXRm1Nc05ualFlT0tPZzBtaW0xejdsVWhLbE1yZWVienZ1eWU3X3FKV3ZFM3dyUFVMY0VpTlg1cmt2TmVJRVliN2Z2d1FyU0RZSXlDMUJUbHp5Vm4tRGIwXzRlekpqZER2dTBRXzR4S3NDZmpyLU94S0k4Q1dYajBVTEFmbkRNQ3QxWnFiY3ZCREJwSGpidnNXajdrMkp3WWVmMnRIV1dyYktQT09uUjJMOG1tUkktSEFR?oc=5",
-     "published_at": "2026-12-18"
-    },
-    {
-     "n": 14,
-     "title": "Atrium Hospitality Appoints Dylan Mingard to Senior Vice President Role - Hotel News Resource",
-     "publisher": "hotelnewsresource.com",
-     "url": "https://www.hotelnewsresource.com/article144224.html",
-     "published_at": "2026-12-18"
-    },
-    {
-     "n": 15,
-     "title": "How BMW Oxford is making AI work on the shop floor - Automotive Manufacturing Solutions",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkY3SnhFR0NwZGNHQl95cGZZZmZOLVJ4SDVuT2ZPRzVmMy1CR1J1dnlibFpiUUptVmdyS0VBTFRJaTRrUFZ3djlHTjBudUdyZFUtR1RacHUzaldJaEtxeklMYS1KSzliaTQwT0VXeXk5QjFUNVBOLVJES3FobmJlS3hVQU9PcmxsM2ZqTk9wM001UlNtelFaS25JWmpLTTBJamZBYjZaQlRJbWxNcy1oaGRNMzZzUFhxQ3ZiUkxmdUdEX0JBbGVpcVlQTTg?oc=5",
-     "published_at": "2026-12-17"
-    },
-    {
-     "n": 16,
-     "title": "SKF Signs Deal to Acquire AI Predictive-Maintenance Firm Dynamox - Unite.AI",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb242eEdwNDVUemxUaF9lUnF2VmRwRUZqTEpocUJiR2lxVWtUbVIwUnYtQ0ZhNDBnb05jcEVCNzVOM3FiY3NtXzgtbkJ3TWFCMXFFZlN3T0o2WG5mUVlSbXJwNmtnb3lMUVhlV3NBUjctQjlfZjA3MXd4RTVFcGxwRTFTRjBJa09tZlhDdXZIRQ?oc=5",
-     "published_at": "2026-12-16"
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTUxkQUU0cmMxZzV2UTRTZm51b0NSWjBicjF3Y25MNXFkN05jY1hWNGhOUkNmbnNQTFJLNGNqT0hRdDhkZTVvVHpOVmlsWUkteEM0NENEeUlvb0dXWi1RRHU0UDB2NWVBUGU1R3NQN1cyR3hJNFZYX0ZaVExzOWFNX1JOY2dVRm5lZTBRRFlUSFBtU0wzNkpmdnVrd2QxampHQllPTnZLTzJiRkZKald0TjJrbXBjN2ViMWViNWxTUU9ZSW1KbExCZTdhZWd0ME0?oc=5",
+     "published_at": "2026-12-15"
     }
    ]
   }
