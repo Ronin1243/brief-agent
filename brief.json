@@ -1,63 +1,84 @@
 {
- "built_at": "2026-12-20T05:23:45+00:00",
+ "built_at": "2026-12-21T05:55:09+00:00",
  "items": [
   {
    "type": "brief",
    "title": "Today's brief",
-   "published_at": "2026-12-20",
-   "built_at": "2026-12-20T05:23:43+00:00",
-   "markdown": "# IMA Daily Intelligence Brief  \n**20 December 2026**\n\n## At a glance  \nAI‑driven solutions are gaining traction across the asset lifecycle, with Fluke (eMaint) recognized as a leader in AI‑enabled CMMS and Project Aidra highlighting AI’s expanding role in facilities management. Meanwhile, the Nineteen Group’s acquisition of MAINSTREAM reshapes the professional community for reliability and asset‑management practitioners. A fresh vendor award in India and a new “best‑of” software list round out today’s news.\n\n## Maintenance Management  \n\n**10 Best Maintenance Management Software in 2027**  \nGoogle News | 2026‑12‑19  \n\nSummary not available from source.  \n\n[Read the original](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OSmVucndRSTc2TjhjeFRrckxpcXZUaXZfQUxJdmdUNi1QNUx0dHFTM2dWNTRXQ3AxaWVrTEl0X3czc09RSTFTNXNoYnBLLWtmYUY3Q0p0RDBrTTFaakI3QVpR?oc=5)  \n\n**Fluke (eMaint) Named a Leader in 2026–2027 IDC MarketScape for AI‑Enabled CMMS Applications**  \nYahoo Finance (via Google News) | 2026‑12‑16  \n\nFluke’s eMaint platform was placed in the Leader quadrant of IDC’s MarketScape for AI‑enabled CMMS, underscoring its advanced analytics and predictive maintenance capabilities.  \n\n*Why it matters:* Selecting a proven AI‑enabled CMMS can accelerate condition‑based strategies and reduce unplanned downtime.  \n\n[Read the original](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcF8yMW1ocWwtQXZ4ODdheXNHRW5YaTdMa2Y3a0YyY1BwRnJ4ZTRqTTZVMmNWX2c3Q3hYT2otaUQ2LV9iS1dBbDlJeDVnWmExRUlOaUc3RzB6VjVQOXpOZ2daZEM0UjY1TlRtZG5GVEx6MlRJMTBJeEJmb1V3czhsZ3NxaW5ZOE16X25zb1BXOWVYWGtGMUdycUpB?oc=5)  \n\n## Operations Management  \n\n**More answers: Motor and drives technology advances for automation**  \nPlant Engineering | 2026‑12‑19  \n\nA follow‑up webcast answered audience questions on the latest motor and drive technologies for automation, with the session archived for a year and a professional development hour (PDH) available.  \n\n*Why it matters:* Staying current on motor‑drive innovations helps reliability engineers improve equipment efficiency and plan upgrades with confidence.  \n\n[Read the original](https://www.plantengineering.com/more-answers-motor-and-drives-technology-advances-for-automation/)  \n\n## Physical Asset Management  \n\n**Jake Hall, The Manufacturing Millennial, to Deliver Keynote at Smart Manufacturing Week**  \nReliabilityweb | date not stated  \n\nJake Hall will keynote at Smart Manufacturing Week, an event that pairs the Smart Factory Expo with dedicated tracks on digital manufacturing, IoT, and the RELIABILITY Conference, which serves the asset‑management community.  \n\n*Why it matters:* The keynote signals continued focus on digital transformation and offers networking opportunities for professionals seeking to modernize asset strategies.  \n\n[Read the original](https://reliabilityweb.com/jake-hall-the-manufacturing-millennial-to-deliver-keynote-at-smart-manufacturing-week)  \n\n**Nineteen Group Acquires MAINSTREAM, Reimagining the Future of Asset Management**  \nReliabilityweb | date not stated | Vendor announcement  \n\nNineteen Group announced the acquisition of MAINSTREAM, a membership‑based community that provides training, a senior‑leadership network, and research for asset‑management, reliability, and maintenance professionals.  \n\n*Why it matters:* The consolidation creates a larger, integrated platform for knowledge sharing and professional development, potentially influencing standards and best‑practice dissemination.  \n\n[Read the original](https://reliabilityweb.com/nineteen-group-acquires-mainstream-reimagining-the-future-of-asset-management)  \n\n## Facilities Management  \n\n**NIS Facility Management Services Pvt Ltd awarded order worth Rs. 6.58 crore**  \nGoogle News | 2026‑12‑19 | Vendor announcement  \n\nNIS Facility Management Services secured a contract valued at Rs 6.58 crore, expanding its service portfolio in the Indian market.  \n\n*Why it matters:* The win reflects growing demand for outsourced FM services and may signal opportunities for vendors targeting similar contracts.  \n\n[Read the original](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBaY256VW16YUo2MW9Lc09oRlhBaFRYb1RXTFdvV3BhR0FMa0hiNmJVekttZ0JqcE9reGE4?oc=5)  \n\n**Project Aidra Shows Growing Recognition of AI’s Role in Facilities Management**  \nAkron Beacon Journal | 2026‑12‑15  \n\nProject Aidra, an AI‑focused initiative, is receiving increasing attention for its applications in facilities management, highlighting AI’s potential to optimize building operations and maintenance scheduling.  \n\n*Why it matters:* Facilities managers should monitor AI pilots like Aidra to evaluate cost‑saving and performance‑enhancement prospects for their own portfolios.  \n\n[Read the original](https://news.google.com/rss/articles/CBMizwFBVV95cUxOTUxkQUU0cmMxZzV2UTRTZm51b0NSWjBicjF3Y25MNXFkN05jY1hWNGhOUkNmbnNQTFJLNGNqT0hRdDhkZTVvVHpOVmlsWUkteEM0NENEeUlvb0dXWi1RRHU0UDB2NWVBUGU1R3NQN1cyR3hJNFZYX0ZaVExzOWFNX1JOY2dVRm5lZTBRRFlUSFBtU0wzNkpmdnVrd2QxampHQllPTnZLTzJiRkZKald0TjJrbXBjN2ViMWViNWxTUU9ZSW1KbExCZTdhZWd0ME0?oc=5)  \n\n## Themes  \n**Interpretation:** Items 3 and 7 both illustrate a notable uptick in AI adoption within maintenance and facilities software ecosystems ([Google News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcF8yMW1ocWwtQXZ4ODdheXNHRW5YaTdMa2Y3a0YyY1BwRnJ4ZTRqTTZVMmNWX2c3Q3hYT2otaUQ2LV9iS1dBbDlJeDVnWmExRUlOaUc3RzB6VjVQOXpOZ2daZEM0UjY1TlRtZG5GVEx6MlRJMTBJeEJmb1V3czhsZ3NxaW5ZOE16X25zb1BXOWVYWGtGMUdycUpB?oc=5), 7). This convergence suggests AI is moving from experimental projects to mainstream solutions that can deliver measurable efficiency gains.\n\n## Thin coverage  \n*All core topics (Maintenance Management, Operations Management, Physical Asset Management, Facilities Management) received at least one relevant item.*\n\n## Excluded  \n*No items were excluded.*",
-   "model": "groq:openai/gpt-oss-120b",
+   "published_at": "2026-12-21",
+   "built_at": "2026-12-21T05:55:06+00:00",
+   "markdown": "# IMA Daily Intelligence Brief\n**21 December 2026**\n\n## At a glance\nUnited States federal agencies are broadening the deployment of smart building data platforms, led by an Air Force pilot at Tyndall Air Force Base and a portfolio expansion by the General Services Administration. In subsea asset integrity, compliance with standards such as API RP 2SIM and API RP 580/581 is driving adoption of digital twins to replace static calendar-based inspection routines with continuous, location-tagged condition monitoring. Concurrently, a Department of Homeland Security audit revealed that CISA deployed enterprise asset management and cybersecurity tools across federal agencies without completing required independent operational testing.\n\n## Facilities Management\n\n**Air Force to pilot KODE OS building data platform | Facilities Dive**\nFacilities Dive | 2026-12-18\n\nTyndall Air Force Base is piloting KODE Labs’ building data and management platform to identify operational efficiencies and energy savings across base infrastructure, following the software's FedRAMP High authorization. Concurrently, the General Services Administration is expanding its deployment of the platform from 150 to 245 buildings, while the U.S. Army Corps of Engineers is initiating a separate pilot.\n\n*Why it matters:* FedRAMP High certification removes regulatory friction for public-sector building portfolios, enabling facilities leaders to integrate legacy building automation systems into unified, vendor-agnostic operational platforms.\n\n[Read the original](https://www.facilitiesdive.com/news/air-force-to-pilot-kode-os-building-data-platform/886320)\n\n**Building Services Management-Solutions For Today's Facility Maintenance Professional**\nbsmmag.com | 2026-12-20\n\nGP PRO’s Maintainer Mindset Survey indicates that commercial facility management staff are increasingly adopting digital tools and smart monitoring systems, challenging assumptions that maintenance teams are tech-averse or transient.\n\n*Why it matters:* Documented frontline receptivity to connected devices lowers change-management risk when deploying smart dispensing and condition-monitoring sensors in commercial properties.\n\n[Read the original](https://bsmmag.com)\n\n**IFMA Ghana to develop new guidelines for facility management - GhanaWeb**\nGoogle News | 2026-12-20\n\nSummary not available from source.\n\n[Read the original](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnlGUnRMdjJvWTNZRFYxaFV2VkZHVmpGamkzM2gtTHhDNGxMZHlaWlgwWnlGMk5MZFVCUjJ4d0JVUTVMcV9wNmd4Qm9JTl9uLXhIVUx5a3JGVWw0Y3U2WVZVZTVjcngweC15RHJ3T2FsUUlPRkNQaTJycTNCUExoUEtGZVRZQVJUelFUUXdqT3VlVFRaQXBoWDFMTzluUmJYTms4R3hSQ3ptMlBIWV9leTY1Q09neWc?oc=5)\n\n**Extend facility management services to district level - Deputy Housing Minister urges IFMA - GhanaWeb**\nGoogle News | 2026-12-20\n\nSummary not available from source.\n\n[Read the original](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQelpKOFM4WUNWQ3RYR1VTUE0tbkEyZ2twc0ZMckloTkJzVTJkRDVaTy1kRExId21iS0QyZ3pGZXhPUU1yaUdvQWozSjlWWlBxSTN6UlA5VnE0M2FhN1J0SmNzS19LeUJhUnBRTXUtVVFsNXBQd2VEMlI3MVZ1YmFHYzdKM0xHYXc2WEt6czJlXzRzU01QUGtRYU0tMVc2VUV5ckkxdTlHbzdhQ20ya25IQUZJSGtvaTY0UENmZC15QmR0MWlKX0ZZZWZwcHZmX0VWcDB2ZU9VV2tESktn?oc=5)\n\n**Move beyond private sector and help protect state assets - Mpraeso MP to IFMA - GhanaWeb**\nGoogle News | 2026-12-20\n\nSummary not available from source.\n\n[Read the original](https://news.google.com/rss/articles/CBMiywFBVV95cUxPVkNGdUZIbW9qcms5bkZtVVZvYlRLRkF0NjF2Qk5KcTZZLTFXZlp2ZWZtT2t2cXY0ZzZMNE9OWWxVN2NGZTI2Ry14VjBWU2FEbnZPSVZKNVQ2MmJneTM3ZzF2N19DUEt6NlN1TllQbnhsQjFSamJob1oxMlJReXVQSUlFM2ZzV05CUFduSm5JWVdpbHJoTk1QaDVvNVoyajZWU1lhN0xNTGd2Tmoxei1UaTdDTXd1Yy12NzdJM29SZ0hhZjY0eGFvZnNuNA?oc=5)\n\n## Physical Asset Management\n\n**SEAMS: Enhancing Asset Investment Decisions - CIOReview**\nGoogle News | 2026-12-17\n\nSummary not available from source.\n\n[Read the original](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LaDhkYmpVakdpdnJlMVVBNmVkZ1ZVX2gyelhlYXA5cDVyMF9tenRBOC1tNXJ4SzBVME1XYkdrR2tpZ0RkUTNNZjBqZk0?oc=5)\n\n**DHS watchdog finds CISA deployed cybersecurity tools across federal agencies without required operational testing - Industrial Cyber**\nindustrialcyber.co | 2026-12-17\n\nA Department of Homeland Security Inspector General audit found that the Cybersecurity and Infrastructure Security Agency deployed its Continuous Diagnostics and Mitigation program without completing mandatory operational testing or utilizing an independent test agent. Operational assessments were carried out for the Asset Management capability area alone, yet deployment proceeded fully across Asset Management, Identity and Access Management, and Network Security Management.\n\n*Why it matters:* Implementing enterprise asset visibility tools without independent verification risks deploying unreliable operational data and untested software across critical networks.\n\n[Read the original](https://industrialcyber.co/threats-attacks/dhs-watchdog-finds-cisa-deployed-cybersecurity-tools-across-federal-agencies-without-required-operational-testing)\n\n**Subsea Digital Twins Predict Offshore Fatigue, Leaks**\nmexicobusiness.news | 2026-12-17\n\nIntegrity frameworks including API RP 2SIM for structural integrity management and API RP 580/581 for risk-based inspection are pushing subsea operators away from static, calendar-based inspection intervals toward persistent, location-tagged condition databases. Digital twin models are being deployed on subsea export pipelines and high-pressure, high-temperature flowlines to predict fatigue and leakage, supplementing traditional in-line inspection pigging runs and remotely operated vehicle surveys.\n\n*Why it matters:* Integrating digital twin condition models into structural integrity programs enables reliability teams to dynamically update risk-based inspection intervals and reduce costly offshore intervention cycles.\n\n[Read the original](https://mexicobusiness.news/oilandgas/news/subsea-digital-twins-predict-offshore-fatigue-leaks)\n\n## Themes\nNo cross-source pattern in today's material.\n\n## Thin coverage\n- Maintenance Management: No industry developments reported this period.\n- Reliability Engineering: No dedicated standalone items reported outside offshore structural integrity coverage.\n- Operations Management: No news developments reported; the single candidate item was a recruitment posting.\n\n## Excluded\n- Operational Excellence Manager (R0100919) (home.sandvik): Recruitment notice for an operational excellence role at Sandvik.\n- Director of Facilities Operations (Pittsburgh Campus) - Facilities Management Services (FMS) - HigherEdJobs (higheredjobs.com): Job advertisement for a university facilities director position.",
+   "model": "models/gemini-3.8-flash",
    "citations_ok": true,
    "sources": [
     {
      "n": 1,
-     "title": "10 Best Maintenance Management Software in 2027 - 재경일보",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OSmVucndRSTc2TjhjeFRrckxpcXZUaXZfQUxJdmdUNi1QNUx0dHFTM2dWNTRXQ3AxaWVrTEl0X3czc09RSTFTNXNoYnBLLWtmYUY3Q0p0RDBrTTFaakI3QVpR?oc=5",
-     "published_at": "2026-12-19"
+     "title": "Air Force to pilot KODE OS building data platform | Facilities Dive",
+     "publisher": "Facilities Dive",
+     "url": "https://www.facilitiesdive.com/news/air-force-to-pilot-kode-os-building-data-platform/886320",
+     "published_at": "2026-12-18"
     },
     {
      "n": 2,
-     "title": "More answers: Motor and drives technology advances for automation",
-     "publisher": "Plant Engineering",
-     "url": "https://www.plantengineering.com/more-answers-motor-and-drives-technology-advances-for-automation/",
-     "published_at": "2026-12-19"
+     "title": "Building Services Management-Solutions For Today's Facility Maintenance Professional",
+     "publisher": "bsmmag.com",
+     "url": "https://bsmmag.com",
+     "published_at": "2026-12-20"
     },
     {
      "n": 3,
-     "title": "Fluke (eMaint) Named a Leader in 2026–2027 IDC MarketScape for AI-Enabled CMMS Applications - Yahoo Finance",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcF8yMW1ocWwtQXZ4ODdheXNHRW5YaTdMa2Y3a0YyY1BwRnJ4ZTRqTTZVMmNWX2c3Q3hYT2otaUQ2LV9iS1dBbDlJeDVnWmExRUlOaUc3RzB6VjVQOXpOZ2daZEM0UjY1TlRtZG5GVEx6MlRJMTBJeEJmb1V3czhsZ3NxaW5ZOE16X25zb1BXOWVYWGtGMUdycUpB?oc=5",
-     "published_at": "2026-12-16"
+     "title": "Operational Excellence Manager (R0100919)",
+     "publisher": "home.sandvik",
+     "url": "https://www.home.sandvik/de/karriere/jobsuche/supply-chain-and-logistics/R0100919",
+     "published_at": "2026-12-18"
     },
     {
      "n": 4,
-     "title": "Jake Hall, The Manufacturing Millennial, to Deliver Keynote at Smart Manufacturing Week | Reliabilityweb.com",
-     "publisher": "Reliabilityweb",
-     "url": "https://reliabilityweb.com/jake-hall-the-manufacturing-millennial-to-deliver-keynote-at-smart-manufacturing-week",
-     "published_at": null
+     "title": "IFMA Ghana to develop new guidelines for facility management - GhanaWeb",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnlGUnRMdjJvWTNZRFYxaFV2VkZHVmpGamkzM2gtTHhDNGxMZHlaWlgwWnlGMk5MZFVCUjJ4d0JVUTVMcV9wNmd4Qm9JTl9uLXhIVUx5a3JGVWw0Y3U2WVZVZTVjcngweC15RHJ3T2FsUUlPRkNQaTJycTNCUExoUEtGZVRZQVJUelFUUXdqT3VlVFRaQXBoWDFMTzluUmJYTms4R3hSQ3ptMlBIWV9leTY1Q09neWc?oc=5",
+     "published_at": "2026-12-20"
     },
     {
      "n": 5,
-     "title": "NIS Facility Management Services Pvt Ltd awarded order worth Rs. 6.58 crore | EquityBulls - Howl.link",
+     "title": "Extend facility management services to district level - Deputy Housing Minister urges IFMA - GhanaWeb",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBaY256VW16YUo2MW9Lc09oRlhBaFRYb1RXTFdvV3BhR0FMa0hiNmJVekttZ0JqcE9reGE4?oc=5",
-     "published_at": "2026-12-19"
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQelpKOFM4WUNWQ3RYR1VTUE0tbkEyZ2twc0ZMckloTkJzVTJkRDVaTy1kRExId21iS0QyZ3pGZXhPUU1yaUdvQWozSjlWWlBxSTN6UlA5VnE0M2FhN1J0SmNzS19LeUJhUnBRTXUtVVFsNXBQd2VEMlI3MVZ1YmFHYzdKM0xHYXc2WEt6czJlXzRzU01QUGtRYU0tMVc2VUV5ckkxdTlHbzdhQ20ya25IQUZJSGtvaTY0UENmZC15QmR0MWlKX0ZZZWZwcHZmX0VWcDB2ZU9VV2tESktn?oc=5",
+     "published_at": "2026-12-20"
     },
     {
      "n": 6,
-     "title": "Nineteen Group Acquires MAINSTREAM, Reimagining the Future of Asset Management | Reliabilityweb.com",
-     "publisher": "Reliabilityweb",
-     "url": "https://reliabilityweb.com/nineteen-group-acquires-mainstream-reimagining-the-future-of-asset-management",
-     "published_at": null
+     "title": "Director of Facilities Operations (Pittsburgh Campus) - Facilities Management Services (FMS) - HigherEdJobs",
+     "publisher": "higheredjobs.com",
+     "url": "https://www.higheredjobs.com/state/details.cfm?JobCode=179647145&Title=Director+of+Facilities+Operations+%28Pittsburgh+Campus%29+-+Facilities+Management+Services+%28FMS%29",
+     "published_at": "2026-12-20"
     },
     {
      "n": 7,
-     "title": "Project Aidra Shows Growing Recognition of AI’s Role in Facilities Management - Akron Beacon Journal",
+     "title": "SEAMS: Enhancing Asset Investment Decisions - CIOReview",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTUxkQUU0cmMxZzV2UTRTZm51b0NSWjBicjF3Y25MNXFkN05jY1hWNGhOUkNmbnNQTFJLNGNqT0hRdDhkZTVvVHpOVmlsWUkteEM0NENEeUlvb0dXWi1RRHU0UDB2NWVBUGU1R3NQN1cyR3hJNFZYX0ZaVExzOWFNX1JOY2dVRm5lZTBRRFlUSFBtU0wzNkpmdnVrd2QxampHQllPTnZLTzJiRkZKald0TjJrbXBjN2ViMWViNWxTUU9ZSW1KbExCZTdhZWd0ME0?oc=5",
-     "published_at": "2026-12-15"
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LaDhkYmpVakdpdnJlMVVBNmVkZ1ZVX2gyelhlYXA5cDVyMF9tenRBOC1tNXJ4SzBVME1XYkdrR2tpZ0RkUTNNZjBqZk0?oc=5",
+     "published_at": "2026-12-17"
+    },
+    {
+     "n": 8,
+     "title": "Move beyond private sector and help protect state assets - Mpraeso MP to IFMA - GhanaWeb",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVkNGdUZIbW9qcms5bkZtVVZvYlRLRkF0NjF2Qk5KcTZZLTFXZlp2ZWZtT2t2cXY0ZzZMNE9OWWxVN2NGZTI2Ry14VjBWU2FEbnZPSVZKNVQ2MmJneTM3ZzF2N19DUEt6NlN1TllQbnhsQjFSamJob1oxMlJReXVQSUlFM2ZzV05CUFduSm5JWVdpbHJoTk1QaDVvNVoyajZWU1lhN0xNTGd2Tmoxei1UaTdDTXd1Yy12NzdJM29SZ0hhZjY0eGFvZnNuNA?oc=5",
+     "published_at": "2026-12-20"
+    },
+    {
+     "n": 9,
+     "title": "DHS watchdog finds CISA deployed cybersecurity tools across federal agencies without required operational testing - Industrial Cyber",
+     "publisher": "industrialcyber.co",
+     "url": "https://industrialcyber.co/threats-attacks/dhs-watchdog-finds-cisa-deployed-cybersecurity-tools-across-federal-agencies-without-required-operational-testing",
+     "published_at": "2026-12-17"
+    },
+    {
+     "n": 10,
+     "title": "Subsea Digital Twins Predict Offshore Fatigue, Leaks",
+     "publisher": "mexicobusiness.news",
+     "url": "https://mexicobusiness.news/oilandgas/news/subsea-digital-twins-predict-offshore-fatigue-leaks",
+     "published_at": "2026-12-17"
     }
    ]
   }
