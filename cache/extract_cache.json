@@ -12199,5 +12199,80 @@
   },
   "model": "groq:openai/gpt-oss-120b",
   "at": "2026-12-20T05:21:21+00:00"
+ },
+ "link.springer.com/article/10.1007/s12665-026-12990-6": {
+  "data": {
+   "kind": "other",
+   "reason": "This is an academic research paper evaluating satellite InSAR monitoring and predictive modeling, lacking a named railway operator, infrastructure manager, or company that conducted the work.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-21T05:51:36+00:00"
+ },
+ "ietresearch.onlinelibrary.wiley.com/doi/10.1049/aie2.70013": {
+  "data": {
+   "kind": "other",
+   "reason": "This is an academic research paper proposing and testing a sequential classification algorithm on historical railway data, rather than a case study of an organisation conducting and implementing work.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-21T05:51:55+00:00"
+ },
+ "roboflow.com/ai/railway-track-inspection": {
+  "data": {
+   "kind": "product_page",
+   "reason": "The page is a vendor product marketing page for Roboflow's railway track inspection AI platform, featuring generic capabilities, marketing copy, and testimonials rather than a structured case study of a specific railway project.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-21T05:52:09+00:00"
  }
 }
