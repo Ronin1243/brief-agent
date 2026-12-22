@@ -12274,5 +12274,226 @@
   },
   "model": "models/gemini-3.8-flash",
   "at": "2026-12-21T05:52:09+00:00"
+ },
+ "bivocom.com/blog/railway-crossing-iot-monitoring-smart-site-solution-case": {
+  "data": {
+   "kind": "other",
+   "reason": "The page does not name the railway operator that deployed the solution and provides no measured outcome, so it does not meet the four required elements of a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [
+    "5G Router TR323",
+    "IoT sensors",
+    "IP cameras",
+    "Modbus",
+    "MQTT"
+   ],
+   "title": "Railway Crossing IoT Monitoring: Smart Site Solution & Case Study",
+   "standfirst": "Bivocom describes a Smart Site solution that uses its TR323 5G router to monitor unattended railway crossings and remote radio rooms.",
+   "context": "Operators of railway infrastructure in Southeast Asia face safety blind spots, connectivity gaps and costly manual maintenance at remote sites.",
+   "challenge": "The lack of real‑time visibility, weak cellular signals and unstable power at dispersed crossings hinder safety and operational uptime.",
+   "approach": "Bivocom’s Smart Site solution deploys the TR323 router as a data hub that aggregates sensors, cameras and control signals, providing 24/7 connectivity and remote monitoring.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-22T06:51:25+00:00"
+ },
+ "content.tfl.gov.uk/project-representative-periodic-report-and-crossrail-response-period-5-2021.pdf": {
+  "data": {
+   "kind": "project_update",
+   "reason": "The page is a periodic project report rather than a narrative case study; it provides status updates without a structured case study format.",
+   "organisation": "CRL",
+   "partners": [
+    "RfLI",
+    "MTREL"
+   ],
+   "country": null,
+   "asset": null,
+   "technologies": [
+    "ELR100 signalling software",
+    "ELR200 software"
+   ],
+   "title": "Crossrail Project Representative Periodic Report & Crossrail Response Period 5 2021",
+   "standfirst": "The report outlines Crossrail’s progress in Period 5, including station handovers, contractor demobilisation and signalling software pre‑commissioning.",
+   "context": "During Period 5, Crossrail (CRL) was working towards trial operations, transferring stations to the Infrastructure Manager and preparing signalling upgrades.",
+   "challenge": "Key challenges were operational restrictions on 12 TPH trial running, reliability below targets, and pending software upgrades.",
+   "approach": "CRL completed station transfers, demobilised Tier 1 contractors, performed ELR100 pre‑commissioning and updated the Trial Running Plan (J7).",
+   "lessons": null,
+   "outcome_quote": "CRL completed the transfer of Whitechapel Station to the IM.",
+   "results": [
+    {
+     "value": "7 stations transferred",
+     "label": "Station handovers",
+     "quote": "With 7 stations now transferred, this represents a significant achievement within tight timescales."
+    },
+    {
+     "value": "ELR100 pre‑commissioning completed",
+     "label": "Signalling software",
+     "quote": "Further ELR100 software pre‑commissioning was completed successfully, building upon previous testing, ahead of full site deployment in the October 2021 Blockade."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "operator"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-22T06:51:32+00:00",
+  "html_date": ""
+ },
+ "deloitte.com/in/en/alliances/google/perspectives/dmrc-advances-urban-mobility-with-ai-on-google-cloud-and-predictive-analytics.html": {
+  "data": {
+   "kind": "case_study",
+   "reason": "Meets all four case‑study criteria (organisation, problem, action, outcome)",
+   "organisation": "Delhi Metro Rail Corporation (DMRC)",
+   "partners": [
+    "Deloitte",
+    "Google Cloud"
+   ],
+   "country": "India",
+   "asset": "Data Center of Excellence (DCoE) on Google Cloud",
+   "technologies": [
+    "Google Cloud",
+    "Vertex AI",
+    "Dataflow",
+    "Google Kubernetes Engine (GKE)",
+    "Gemini",
+    "Cloud SQL",
+    "Cloud Run"
+   ],
+   "title": "Predictive Maintenance with AI & Google Cloud",
+   "standfirst": "DMRC teamed up with Deloitte to create a Google‑Cloud‑based Data Center of Excellence that uses AI to move from reactive to predictive maintenance.",
+   "context": "The Delhi Metro Rail Corporation operates one of Asia’s largest metro networks, serving over seven million daily commuters across 395 km of track and 289 stations.",
+   "challenge": "Critical asset data was siloed in separate systems, forcing maintenance teams to react to failures after they occurred, which risked service disruptions and delays.",
+   "approach": "DMRC partnered with Deloitte to build a Data Center of Excellence on Google Cloud, deploying Vertex AI, Dataflow, GKE and other services to ingest real‑time asset data, predict failures and automate maintenance workflows.",
+   "lessons": null,
+   "outcome_quote": "DMRC has achieved 100% faster access to operational information",
+   "results": [
+    {
+     "value": "10-20%",
+     "label": "downtime reduction",
+     "quote": "target a 10-20% reduction in downtime"
+    },
+    {
+     "value": "~15%",
+     "label": "time savings in maintenance planning",
+     "quote": "projected ~15% time savings in maintenance planning"
+    },
+    {
+     "value": "100%",
+     "label": "faster access to operational information",
+     "quote": "DMRC has achieved 100% faster access to operational information"
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-22T06:51:38+00:00",
+  "html_date": ""
+ },
+ "wsp.com/en-us/insights/digital-asset-management": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is an insight article describing digital asset management concepts and examples, but it does not present a full case study with a clearly defined problem, detailed actions, and measured outcomes for a specific project.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-22T06:51:58+00:00"
+ },
+ "mobility.siemens.com/global/en/portfolio/references/reams-singapore.html": {
+  "data": {
+   "kind": "case_study",
+   "reason": "",
+   "organisation": "Siemens Mobility",
+   "partners": [
+    "ST Engineering Electronics"
+   ],
+   "country": "Singapore",
+   "asset": "Downtown Line",
+   "technologies": [
+    "Rail Enterprise Asset Management System (REAMS)",
+    "Railigent®",
+    "data analytics"
+   ],
+   "title": "REAMS for Singapore’s Downtown Line",
+   "standfirst": "Discover how the digital Rail Enterprise Asset Management System (REAMS) enables the monitoring of rail asset performance, costs, and risks – and helps maintain a great passenger experience on the Downtown Line.",
+   "context": "Singapore aims to become a sustainable megacity, expanding its rail network and increasing public transport modal share, with the Downtown Line serving as a key automated metro line.",
+   "challenge": "To minimize downtime and improve operational efficiency, the consortium needed to integrate and manage the entire rapid transit network, limit downtime for 92 trains and 34 stations, and improve system and asset performance over the lifecycle.",
+   "approach": "A digital rail enterprise asset management system (REAMS) was implemented, collecting data from trains, signaling, platform screen doors, power supply, tracks and other systems, and applying analytics and predictive algorithms to support maintenance, resource and asset renewal management.",
+   "lessons": null,
+   "outcome_quote": "Reduced downtime thanks to smart diagnostic support",
+   "results": [
+    {
+     "value": null,
+     "label": null,
+     "quote": "Reduced downtime thanks to smart diagnostic support"
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-22T06:52:30+00:00",
+  "html_date": "2023-12-19"
+ },
+ "ifactoryapp.com/industries/infrastructure-management/rail-rolling-stock-maintenance-fleet-management-ai": {
+  "data": {
+   "kind": "product_page",
+   "reason": "The page does not name a specific railway operator and provides only qualitative outcomes, so it does not meet the strict case‑study criteria.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Rail Rolling Stock Maintenance — Fleet Management & AI Component Life Prediction",
+   "standfirst": "Without AI‑powered component life prediction and fleet‑wide health monitoring, maintenance managers are sequencing work by calendar interval rather than by actual condition, by fixed schedule rather than by remaining useful life.",
+   "context": "Rail operators face high costs from unplanned downtime, estimated at 15 to 30 percent of total maintenance expenditure.",
+   "challenge": "Maintenance is still scheduled by fixed calendar intervals rather than component condition, leading to unnecessary part replacements and reduced fleet availability.",
+   "approach": "iFactory provides an AI component life prediction engine that monitors four critical systems and scores remaining useful life to enable condition‑based maintenance.",
+   "lessons": "The gap between a fleet operating at 92 percent availability and one operating at 99 percent is not a gap in maintenance effort. It is a gap in maintenance intelligence.",
+   "outcome_quote": "That single detection paid for the first year of the platform.",
+   "results": [
+    {
+     "value": "above 98 percent",
+     "label": "fleet availability",
+     "quote": "drives fleet availability above 98 percent."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-22T06:52:40+00:00"
  }
 }
