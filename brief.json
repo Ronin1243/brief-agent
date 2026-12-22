@@ -1,84 +1,133 @@
 {
- "built_at": "2026-12-21T05:55:09+00:00",
+ "built_at": "2026-12-22T06:55:37+00:00",
  "items": [
   {
    "type": "brief",
    "title": "Today's brief",
-   "published_at": "2026-12-21",
-   "built_at": "2026-12-21T05:55:06+00:00",
-   "markdown": "# IMA Daily Intelligence Brief\n**21 December 2026**\n\n## At a glance\nUnited States federal agencies are broadening the deployment of smart building data platforms, led by an Air Force pilot at Tyndall Air Force Base and a portfolio expansion by the General Services Administration. In subsea asset integrity, compliance with standards such as API RP 2SIM and API RP 580/581 is driving adoption of digital twins to replace static calendar-based inspection routines with continuous, location-tagged condition monitoring. Concurrently, a Department of Homeland Security audit revealed that CISA deployed enterprise asset management and cybersecurity tools across federal agencies without completing required independent operational testing.\n\n## Facilities Management\n\n**Air Force to pilot KODE OS building data platform | Facilities Dive**\nFacilities Dive | 2026-12-18\n\nTyndall Air Force Base is piloting KODE Labs’ building data and management platform to identify operational efficiencies and energy savings across base infrastructure, following the software's FedRAMP High authorization. Concurrently, the General Services Administration is expanding its deployment of the platform from 150 to 245 buildings, while the U.S. Army Corps of Engineers is initiating a separate pilot.\n\n*Why it matters:* FedRAMP High certification removes regulatory friction for public-sector building portfolios, enabling facilities leaders to integrate legacy building automation systems into unified, vendor-agnostic operational platforms.\n\n[Read the original](https://www.facilitiesdive.com/news/air-force-to-pilot-kode-os-building-data-platform/886320)\n\n**Building Services Management-Solutions For Today's Facility Maintenance Professional**\nbsmmag.com | 2026-12-20\n\nGP PRO’s Maintainer Mindset Survey indicates that commercial facility management staff are increasingly adopting digital tools and smart monitoring systems, challenging assumptions that maintenance teams are tech-averse or transient.\n\n*Why it matters:* Documented frontline receptivity to connected devices lowers change-management risk when deploying smart dispensing and condition-monitoring sensors in commercial properties.\n\n[Read the original](https://bsmmag.com)\n\n**IFMA Ghana to develop new guidelines for facility management - GhanaWeb**\nGoogle News | 2026-12-20\n\nSummary not available from source.\n\n[Read the original](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnlGUnRMdjJvWTNZRFYxaFV2VkZHVmpGamkzM2gtTHhDNGxMZHlaWlgwWnlGMk5MZFVCUjJ4d0JVUTVMcV9wNmd4Qm9JTl9uLXhIVUx5a3JGVWw0Y3U2WVZVZTVjcngweC15RHJ3T2FsUUlPRkNQaTJycTNCUExoUEtGZVRZQVJUelFUUXdqT3VlVFRaQXBoWDFMTzluUmJYTms4R3hSQ3ptMlBIWV9leTY1Q09neWc?oc=5)\n\n**Extend facility management services to district level - Deputy Housing Minister urges IFMA - GhanaWeb**\nGoogle News | 2026-12-20\n\nSummary not available from source.\n\n[Read the original](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQelpKOFM4WUNWQ3RYR1VTUE0tbkEyZ2twc0ZMckloTkJzVTJkRDVaTy1kRExId21iS0QyZ3pGZXhPUU1yaUdvQWozSjlWWlBxSTN6UlA5VnE0M2FhN1J0SmNzS19LeUJhUnBRTXUtVVFsNXBQd2VEMlI3MVZ1YmFHYzdKM0xHYXc2WEt6czJlXzRzU01QUGtRYU0tMVc2VUV5ckkxdTlHbzdhQ20ya25IQUZJSGtvaTY0UENmZC15QmR0MWlKX0ZZZWZwcHZmX0VWcDB2ZU9VV2tESktn?oc=5)\n\n**Move beyond private sector and help protect state assets - Mpraeso MP to IFMA - GhanaWeb**\nGoogle News | 2026-12-20\n\nSummary not available from source.\n\n[Read the original](https://news.google.com/rss/articles/CBMiywFBVV95cUxPVkNGdUZIbW9qcms5bkZtVVZvYlRLRkF0NjF2Qk5KcTZZLTFXZlp2ZWZtT2t2cXY0ZzZMNE9OWWxVN2NGZTI2Ry14VjBWU2FEbnZPSVZKNVQ2MmJneTM3ZzF2N19DUEt6NlN1TllQbnhsQjFSamJob1oxMlJReXVQSUlFM2ZzV05CUFduSm5JWVdpbHJoTk1QaDVvNVoyajZWU1lhN0xNTGd2Tmoxei1UaTdDTXd1Yy12NzdJM29SZ0hhZjY0eGFvZnNuNA?oc=5)\n\n## Physical Asset Management\n\n**SEAMS: Enhancing Asset Investment Decisions - CIOReview**\nGoogle News | 2026-12-17\n\nSummary not available from source.\n\n[Read the original](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LaDhkYmpVakdpdnJlMVVBNmVkZ1ZVX2gyelhlYXA5cDVyMF9tenRBOC1tNXJ4SzBVME1XYkdrR2tpZ0RkUTNNZjBqZk0?oc=5)\n\n**DHS watchdog finds CISA deployed cybersecurity tools across federal agencies without required operational testing - Industrial Cyber**\nindustrialcyber.co | 2026-12-17\n\nA Department of Homeland Security Inspector General audit found that the Cybersecurity and Infrastructure Security Agency deployed its Continuous Diagnostics and Mitigation program without completing mandatory operational testing or utilizing an independent test agent. Operational assessments were carried out for the Asset Management capability area alone, yet deployment proceeded fully across Asset Management, Identity and Access Management, and Network Security Management.\n\n*Why it matters:* Implementing enterprise asset visibility tools without independent verification risks deploying unreliable operational data and untested software across critical networks.\n\n[Read the original](https://industrialcyber.co/threats-attacks/dhs-watchdog-finds-cisa-deployed-cybersecurity-tools-across-federal-agencies-without-required-operational-testing)\n\n**Subsea Digital Twins Predict Offshore Fatigue, Leaks**\nmexicobusiness.news | 2026-12-17\n\nIntegrity frameworks including API RP 2SIM for structural integrity management and API RP 580/581 for risk-based inspection are pushing subsea operators away from static, calendar-based inspection intervals toward persistent, location-tagged condition databases. Digital twin models are being deployed on subsea export pipelines and high-pressure, high-temperature flowlines to predict fatigue and leakage, supplementing traditional in-line inspection pigging runs and remotely operated vehicle surveys.\n\n*Why it matters:* Integrating digital twin condition models into structural integrity programs enables reliability teams to dynamically update risk-based inspection intervals and reduce costly offshore intervention cycles.\n\n[Read the original](https://mexicobusiness.news/oilandgas/news/subsea-digital-twins-predict-offshore-fatigue-leaks)\n\n## Themes\nNo cross-source pattern in today's material.\n\n## Thin coverage\n- Maintenance Management: No industry developments reported this period.\n- Reliability Engineering: No dedicated standalone items reported outside offshore structural integrity coverage.\n- Operations Management: No news developments reported; the single candidate item was a recruitment posting.\n\n## Excluded\n- Operational Excellence Manager (R0100919) (home.sandvik): Recruitment notice for an operational excellence role at Sandvik.\n- Director of Facilities Operations (Pittsburgh Campus) - Facilities Management Services (FMS) - HigherEdJobs (higheredjobs.com): Job advertisement for a university facilities director position.",
-   "model": "models/gemini-3.8-flash",
+   "published_at": "2026-12-22",
+   "built_at": "2026-12-22T06:55:34+00:00",
+   "markdown": "# IMA Daily Intelligence Brief  \n**22 December 2026**\n\n## At a glance  \nPredictive‑maintenance technologies are moving from pilot projects to mainstream deployments, with AI‑driven platforms and real‑time asset intelligence highlighted across several sectors. Facilities managers are also being reminded of emerging non‑technical risks, notably wildfire exposure, as they plan for resilient building operations.\n\n---\n\n## Facilities Management  \n\n**How Facility Managers Can Prepare Buildings for Growing Wildfire Risks**  \nFacilitiesNet | 22 December 2026  \nSummary not available from source.  \n[Read the original](https://www.facilitiesnet.com/firesafety/tip/How-Facility-Managers-Can-Prepare-Buildings-for-Growing-Wildfire-Risks--57379)  \n\n**Facility Champion: More Than the Person Who Fixes What’s Broken**  \nFacilitiesNet | 22 December 2026  \nSummary not available from source.  \n[Read the original](https://www.facilitiesnet.com/facilitiesmanagement/article/Facility-Champion-More-Than-the-Person-Who-Fixes-What388217s-Broken--21207)  \n\n**Data Centers are on the Cutting Edge of Facilities Management**  \nFacilitiesNet | 22 December 2026  \nSummary not available from source.  \n[Read the original](https://www.facilitiesnet.com/datacenters/article/Data-Centers-are-on-the-Cutting-Edge-of-Facilities-Management--21221)  \n\n**Facilities Management: The Invisible Infrastructure Behind Every Successful Organization**  \nFacilitiesNet | 21 December 2026  \nSummary not available from source.  \n[Read the original](https://www.facilitiesnet.com/facilitiesmanagement/article/Facilities-Management-The-Invisible-Infrastructure-Behind-Every-Successful-Organization--21220)  \n\n---\n\n## Maintenance Management  \n\n**Lane Closures Scheduled Nightly on US‑101 for Capital Preventive Maintenance Project in Marin County**  \nGoogle News | 21 December 2026  \nCaltrans will close sections of US‑101 each night to carry out a capital‑level preventive‑maintenance program on bridges and pavement.  \n*Why it matters:* The schedule illustrates how large‑scale infrastructure owners are allocating dedicated windows for systematic upkeep, a model that can be replicated for other critical corridors.  \n[Read the original](https://news.google.com/rss/articles/CBMiigFBVV95cUxONlItZUlvQUw0Vm1pYmlubVpRallDcW1BamtSTzFVWVlLRE53RGFKUjlTS0NzNDFMZDN3bEh2cjF3QTJnNV9TdFY0M1VVbmlOTW9sOEtWUHgyTzN0MUNxWDE0M05UVFM3Qm1idlphRGZ4cE5kd2stQ0RrX0NHbHJldFUxVzV4NFFJX1E?oc=5)  \n\n**Battery Conductance Testers Market Demand to Advance Through 2035 as Backup Power Maintenance Expands**  \nGoogle News | 21 December 2026  \nIndexBox forecasts strong growth in demand for battery conductance testers, driven by expanding backup‑power maintenance programs worldwide.  \n*Why it matters:* Maintenance teams should anticipate the need for more precise battery health diagnostics as reliance on backup power systems rises.  \n[Read the original](https://news.google.com/rss/articles/CBMiywFBVV95cUxNMXJDdEJhaV81RmwtdnVmVjhTWWNmV24zbjFCRFVfTVVDZnhsNndqUUpTS0xnY2hSVEU2MllON3VQRlNIQndMQTNVMUhQRlQ2MnE3M1Izd1lzeW1qeEF1Rnhra1VoWEZUeUdGRXNkbVRGMms3R3pNX20zb3hGM0FLR0tmbFFJNUlTY1ZSRVlZakRTNWtUMXBCdkVzQ1FjcGZOUGRWR3FGcUw2dzNyeEV1cXlGSEo1YkVRNERuaDRKR2EtWmcwd2xaODA0Zw?oc=5)  \n\n**ACCIONA Implements Predictive Maintenance System for Its Tunnel Boring Machines**  \nGoogle News | 18 December 2026  \nACCIONA has deployed a predictive‑maintenance solution on its tunnel‑boring fleet, using sensor data to schedule interventions before failures occur.  \n*Why it matters:* Demonstrates a successful, high‑value application of predictive analytics in heavy‑equipment contexts, encouraging similar roll‑outs in other asset‑intensive projects.  \n[Read the original](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQkRFek9EQVpVdFk4OUljTmFRVDA5aFViZHdkSHVQREplNTlhRFRVeFFPNE42U0NHVzhqd0c2Znl0bWVsRS1wZlZlQkNqNFJkYml4SHBsSzVhbkJ0Skw3bkZiTGRaa0lxUEhBNnlqdkNmOS1ySFZOcllDQVZjaTZYSVJma3kxRXhLbU1OdE1aUnNVa1NJYjRrLUJyelJJbkJsMmFybUkwYXJad3BGc3AwbWRB?oc=5)  \n\n**Best Predictive Maintenance Platforms: Top 6 Compared**  \nDynamox | 15 December 2026  \nThe article benchmarks six predictive‑maintenance solutions on AI diagnostics, sensor certification, CMMS/ERP integration, and cybersecurity, highlighting Tractian’s fast‑deployment IoT offering for SMEs.  \n*Why it matters:* Provides a practical comparison for organizations evaluating platforms that can turn sensor streams into actionable work orders.  \n[Read the original](https://dynamox.net/en/blog/best-predictive-maintenance-platforms)  \n\n---\n\n## Reliability Engineering  \n\n**2027 Predictions: Maintenance and Reliability in the Age of Physical AI**  \nRoboticsTomorrow | 21 December 2026  \nThe piece predicts AI will shift from isolated use cases to everyday decision‑making, stressing the need for accurate asset context to avoid generic, misleading recommendations.  \n*Why it matters:* Reliability engineers must ensure AI tools are fed with precise configuration and failure‑history data to improve, not dilute, maintenance decisions.  \n[Read the original](https://www.roboticstomorrow.com/story/2026/12/2027-predictions-maintenance-and-reliability-in-the-age-of-physical-ai/27499)  \n\n**Application of the Reliability‑Centered Maintenance …**  \nScienceDirect | date not stated  \nThe article outlines RCM as a systematic method for optimizing maintenance by pinpointing critical failure modes.  \n*Why it matters:* Reinforces RCM’s relevance as a structured approach for prioritizing maintenance resources in complex asset portfolios.  \n[Read the original](https://www.sciencedirect.com/science/article/pii/S2352146526007623)  \n\n**Alfanar Engineering Services Hosts Technical Excellence Workshop to Advance Asset Reliability**  \nGoogle News | 21 December 2026  \nAlfanar organized a workshop focused on best practices and emerging techniques to boost asset reliability across its client base.  \n*Why it matters:* Highlights ongoing industry investment in knowledge‑sharing events that disseminate reliability advancements to practitioners.  \n[Read the original](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZmF0SUV2MmhwU3J4R21TY2FPemxKMk9LM2NXclZ2WmNTaUN3ekRMaTJiTE53ZnBVOTVfdVZUcGl2OV9fcDF1Z3ltSUJlUkVFSjN3QjFUcXZpcUFHcjl3NU5GVlJmZHV4Nk1iRXBGdnFsVV81UWd4c21uODRMZTktcHpncGFKemppc1hrTlZxdWMzeG9D?oc=5)  \n\n---\n\n## Physical Asset Management  \n\n**Penspen and Asset Integrity Management in Venezuela**  \nGoogle News | 21 December 2026  \nPenspen is engaged in asset‑integrity activities in Venezuela, though details are limited.  \n[Read the original](https://news.google.com/rss/articles/CBMie0FVX3lxTE03ckR0aW1OUGNWX1dsblIxMENBMmlOcDNxMlZuN1VXbVJQTmlzbFpSVVRRNVZnS3JpZ0tweXUwNVJIQjhfTHNpbkU4dkx6V3FWVmlmbi1ia0Q1YlZVOFNyQXkxYVlBdV81dkdqY3lNNVFTMm0zek9RWk9MWQ?oc=5)  \n\n**Operational Intelligence in Asset Management: A Practical Guide to Using Real‑Time Data for Better Maintenance Decisions**  \nReliable Plant | date not stated  \nThe guide describes how linking real‑time data with AI analytics can cut wasted “wrench‑time,” simplify decision‑making, and extend equipment life by 20‑40 %.  \n*Why it matters:* Offers a concrete framework for facilities teams to harness operational intelligence, turning scattered sensor data into actionable maintenance insight.  \n[Read the original](https://www.reliableplant.com/Read/33206/operational-intelligence-in-asset-management-a-practical-guide-to-using-real-time-data-for-better-maintenance-decisions)  \n\n---\n\n## Themes  \n\n**Interpretation:** AI‑driven predictive maintenance is gaining mainstream traction. Items 3, 15, and 17 all report on the expansion of AI or predictive platforms from niche pilots to routine operational tools, indicating a sector‑wide shift toward data‑centric maintenance strategies.  \n\n---\n\n## Thin coverage  \n*None – all five core topics received at least one relevant item.*\n\n---\n\n## Excluded  \n\n- **Item 6** – Vendor‑focused article promoting Fiix CMMS; not independent news.  \n- **Item 9** – Local news about a base development; does not constitute industry‑wide development.  \n- **Item 10** – Human‑interest story about charitable supplies; not relevant to maintenance or facilities practice.  \n- **Item 16** – Salary increase for hotel housekeepers; unrelated to professional asset‑management news.",
+   "model": "groq:openai/gpt-oss-120b",
    "citations_ok": true,
    "sources": [
     {
      "n": 1,
-     "title": "Air Force to pilot KODE OS building data platform | Facilities Dive",
-     "publisher": "Facilities Dive",
-     "url": "https://www.facilitiesdive.com/news/air-force-to-pilot-kode-os-building-data-platform/886320",
-     "published_at": "2026-12-18"
+     "title": "How Facility Managers Can Prepare Buildings for Growing Wildfire Risks",
+     "publisher": "FacilitiesNet",
+     "url": "https://www.facilitiesnet.com/firesafety/tip/How-Facility-Managers-Can-Prepare-Buildings-for-Growing-Wildfire-Risks--57379",
+     "published_at": "2026-12-22"
     },
     {
      "n": 2,
-     "title": "Building Services Management-Solutions For Today's Facility Maintenance Professional",
-     "publisher": "bsmmag.com",
-     "url": "https://bsmmag.com",
-     "published_at": "2026-12-20"
+     "title": "Lane Closures Scheduled Nightly on US-101 for Capital Preventive Maintenance Project in Marin County - California Department of Transportation | Caltrans (.gov)",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONlItZUlvQUw0Vm1pYmlubVpRallDcW1BamtSTzFVWVlLRE53RGFKUjlTS0NzNDFMZDN3bEh2cjF3QTJnNV9TdFY0M1VVbmlOTW9sOEtWUHgyTzN0MUNxWDE0M05UVFM3Qm1idlphRGZ4cE5kd2stQ0RrX0NHbHJldFUxVzV4NFFJX1E?oc=5",
+     "published_at": "2026-12-21"
     },
     {
      "n": 3,
-     "title": "Operational Excellence Manager (R0100919)",
-     "publisher": "home.sandvik",
-     "url": "https://www.home.sandvik/de/karriere/jobsuche/supply-chain-and-logistics/R0100919",
-     "published_at": "2026-12-18"
+     "title": "2027 Predictions: Maintenance and Reliability in the Age of Physical AI | RoboticsTomorrow",
+     "publisher": "roboticstomorrow.com",
+     "url": "https://www.roboticstomorrow.com/story/2026/12/2027-predictions-maintenance-and-reliability-in-the-age-of-physical-ai/27499",
+     "published_at": "2026-12-21"
     },
     {
      "n": 4,
-     "title": "IFMA Ghana to develop new guidelines for facility management - GhanaWeb",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnlGUnRMdjJvWTNZRFYxaFV2VkZHVmpGamkzM2gtTHhDNGxMZHlaWlgwWnlGMk5MZFVCUjJ4d0JVUTVMcV9wNmd4Qm9JTl9uLXhIVUx5a3JGVWw0Y3U2WVZVZTVjcngweC15RHJ3T2FsUUlPRkNQaTJycTNCUExoUEtGZVRZQVJUelFUUXdqT3VlVFRaQXBoWDFMTzluUmJYTms4R3hSQ3ptMlBIWV9leTY1Q09neWc?oc=5",
-     "published_at": "2026-12-20"
+     "title": "Facility Champion: More Than the Person Who Fixes What&#8217;s Broken",
+     "publisher": "FacilitiesNet",
+     "url": "https://www.facilitiesnet.com/facilitiesmanagement/article/Facility-Champion-More-Than-the-Person-Who-Fixes-What388217s-Broken--21207",
+     "published_at": "2026-12-22"
     },
     {
      "n": 5,
-     "title": "Extend facility management services to district level - Deputy Housing Minister urges IFMA - GhanaWeb",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQelpKOFM4WUNWQ3RYR1VTUE0tbkEyZ2twc0ZMckloTkJzVTJkRDVaTy1kRExId21iS0QyZ3pGZXhPUU1yaUdvQWozSjlWWlBxSTN6UlA5VnE0M2FhN1J0SmNzS19LeUJhUnBRTXUtVVFsNXBQd2VEMlI3MVZ1YmFHYzdKM0xHYXc2WEt6czJlXzRzU01QUGtRYU0tMVc2VUV5ckkxdTlHbzdhQ20ya25IQUZJSGtvaTY0UENmZC15QmR0MWlKX0ZZZWZwcHZmX0VWcDB2ZU9VV2tESktn?oc=5",
-     "published_at": "2026-12-20"
+     "title": "Data Centers are on the Cutting Edge of Facilities Management",
+     "publisher": "FacilitiesNet",
+     "url": "https://www.facilitiesnet.com/datacenters/article/Data-Centers-are-on-the-Cutting-Edge-of-Facilities-Management--21221",
+     "published_at": "2026-12-22"
     },
     {
      "n": 6,
-     "title": "Director of Facilities Operations (Pittsburgh Campus) - Facilities Management Services (FMS) - HigherEdJobs",
-     "publisher": "higheredjobs.com",
-     "url": "https://www.higheredjobs.com/state/details.cfm?JobCode=179647145&Title=Director+of+Facilities+Operations+%28Pittsburgh+Campus%29+-+Facilities+Management+Services+%28FMS%29",
-     "published_at": "2026-12-20"
+     "title": "Moving to Preventative Maintenance Practices with Fiix | CES Burley",
+     "publisher": "industrialsolutionsnetwork.com",
+     "url": "https://www.industrialsolutionsnetwork.com/cesburley/resources/aug-articles/moving-from-reactive-to-predictive-maintenance-with-fiix",
+     "published_at": "2026-12-18"
     },
     {
      "n": 7,
-     "title": "SEAMS: Enhancing Asset Investment Decisions - CIOReview",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LaDhkYmpVakdpdnJlMVVBNmVkZ1ZVX2gyelhlYXA5cDVyMF9tenRBOC1tNXJ4SzBVME1XYkdrR2tpZ0RkUTNNZjBqZk0?oc=5",
-     "published_at": "2026-12-17"
+     "title": "Application of the Reliability Centered Maintenance ...",
+     "publisher": "sciencedirect.com",
+     "url": "https://www.sciencedirect.com/science/article/pii/S2352146526007623",
+     "published_at": null
     },
     {
      "n": 8,
-     "title": "Move beyond private sector and help protect state assets - Mpraeso MP to IFMA - GhanaWeb",
+     "title": "Penspen and asset integrity management in Venezuela - Inspenet",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVkNGdUZIbW9qcms5bkZtVVZvYlRLRkF0NjF2Qk5KcTZZLTFXZlp2ZWZtT2t2cXY0ZzZMNE9OWWxVN2NGZTI2Ry14VjBWU2FEbnZPSVZKNVQ2MmJneTM3ZzF2N19DUEt6NlN1TllQbnhsQjFSamJob1oxMlJReXVQSUlFM2ZzV05CUFduSm5JWVdpbHJoTk1QaDVvNVoyajZWU1lhN0xNTGd2Tmoxei1UaTdDTXd1Yy12NzdJM29SZ0hhZjY0eGFvZnNuNA?oc=5",
-     "published_at": "2026-12-20"
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03ckR0aW1OUGNWX1dsblIxMENBMmlOcDNxMlZuN1VXbVJQTmlzbFpSVVRRNVZnS3JpZ0tweXUwNVJIQjhfTHNpbkU4dkx6V3FWVmlmbi1ia0Q1YlZVOFNyQXkxYVlBdV81dkdqY3lNNVFTMm0zek9RWk9MWQ?oc=5",
+     "published_at": "2026-12-21"
     },
     {
      "n": 9,
-     "title": "DHS watchdog finds CISA deployed cybersecurity tools across federal agencies without required operational testing - Industrial Cyber",
-     "publisher": "industrialcyber.co",
-     "url": "https://industrialcyber.co/threats-attacks/dhs-watchdog-finds-cisa-deployed-cybersecurity-tools-across-federal-agencies-without-required-operational-testing",
-     "published_at": "2026-12-17"
+     "title": "Base development and facilities management - NewsBreak: Local News & Alerts",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmpjc0d5TDhfRFo1V0pWSWJTNVdwZWd3TlBLZnNrcUJuVGFnRVBsaEhjcGI0OFU5b0tSVG95QlJYcXpBclJ5T2Vub2J6SklaOHA1MVZTY3RERThaTGUwWkpkLXFJeXZ5RU9BeTFyZHkwcGl3WVR2VFpxbWhIZHJiUWVPZmVsQlBDaTlsVGUwdFNkZ3VhSk1hOFctekxYVGdoRFQyS0dtbzh5b2VxaUlUM3QyOA?oc=5",
+     "published_at": "2026-12-21"
     },
     {
      "n": 10,
-     "title": "Subsea Digital Twins Predict Offshore Fatigue, Leaks",
-     "publisher": "mexicobusiness.news",
-     "url": "https://mexicobusiness.news/oilandgas/news/subsea-digital-twins-predict-offshore-fatigue-leaks",
-     "published_at": "2026-12-17"
+     "title": "Changnyeong County Facilities Management Corporation Delivers KRW 2 Million Worth of Supplies to Vulnerable Groups for Year-End and New Year Holidays - 아시아경제",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XbGgxRGNNbmRlVVpkeHJMSzdDdWJpcWpBWXNCd3BEa1l2bEJkcGJ5M05GYVk1V1dUZ2FnbXVTNm5zTnd0dVZoSVJDRlNYdTNGbURjcE1MS1ZrUkYwNFRQd2cyZy1MWDlmNlRnel9KLWU?oc=5",
+     "published_at": "2026-12-21"
+    },
+    {
+     "n": 11,
+     "title": "Battery Conductance Testers Market Demand to Advance Through 2035 as Backup Power Maintenance Expands - IndexBox",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMXJDdEJhaV81RmwtdnVmVjhTWWNmV24zbjFCRFVfTVVDZnhsNndqUUpTS0xnY2hSVEU2MllON3VQRlNIQndMQTNVMUhQRlQ2MnE3M1Izd1lzeW1qeEF1Rnhra1VoWEZUeUdGRXNkbVRGMms3R3pNX20zb3hGM0FLR0tmbFFJNUlTY1ZSRVlZakRTNWtUMXBCdkVzQ1FjcGZOUGRWR3FGcUw2dzNyeEV1cXlGSEo1YkVRNERuaDRKR2EtWmcwd2xaODA0Zw?oc=5",
+     "published_at": "2026-12-21"
+    },
+    {
+     "n": 12,
+     "title": "Alfanar Engineering Services Hosts Technical Excellence Workshop to Advance Asset Reliability - صحيفة مال",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZmF0SUV2MmhwU3J4R21TY2FPemxKMk9LM2NXclZ2WmNTaUN3ekRMaTJiTE53ZnBVOTVfdVZUcGl2OV9fcDF1Z3ltSUJlUkVFSjN3QjFUcXZpcUFHcjl3NU5GVlJmZHV4Nk1iRXBGdnFsVV81UWd4c21uODRMZTktcHpncGFKemppc1hrTlZxdWMzeG9D?oc=5",
+     "published_at": "2026-12-21"
+    },
+    {
+     "n": 13,
+     "title": "Facilities Management: The Invisible Infrastructure Behind Every Successful Organization",
+     "publisher": "FacilitiesNet",
+     "url": "https://www.facilitiesnet.com/facilitiesmanagement/article/Facilities-Management-The-Invisible-Infrastructure-Behind-Every-Successful-Organization--21220",
+     "published_at": "2026-12-21"
+    },
+    {
+     "n": 14,
+     "title": "Operational intelligence in asset management: A practical guide to using real-time data for better maintenance decisions | Reliable Plant",
+     "publisher": "Reliable Plant",
+     "url": "https://www.reliableplant.com/Read/33206/operational-intelligence-in-asset-management-a-practical-guide-to-using-real-time-data-for-better-maintenance-decisions",
+     "published_at": null
+    },
+    {
+     "n": 15,
+     "title": "ACCIONA implements predictive maintenance system for its tunnel boring machines - ACCIONA",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQkRFek9EQVpVdFk4OUljTmFRVDA5aFViZHdkSHVQREplNTlhRFRVeFFPNE42U0NHVzhqd0c2Znl0bWVsRS1wZlZlQkNqNFJkYml4SHBsSzVhbkJ0Skw3bkZiTGRaa0lxUEhBNnlqdkNmOS1ySFZOcllDQVZjaTZYSVJma3kxRXhLbU1OdE1aUnNVa1NJYjRrLUJyelJJbkJsMmFybUkwYXJad3BGc3AwbWRB?oc=5",
+     "published_at": "2026-12-18"
+    },
+    {
+     "n": 16,
+     "title": "NYC Hotel Housekeepers More Than Double Their Salaries - Cleaning & Maintenance Management",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa3BVaDI0SjMtNkhIUGF2Snh5eEs3bXhMRWpfX2o0OTRrN1RkUlpDaldHb2owaEdyUXJNaGtnRlExaE9ZY2ZpeFV0LVVmMGxOWU13amxwWVlHTENuZ3k5bFo0VVljN29IQ1lPR0dPQlN6bzVDamQ4TUN4ZDZqMGdra3pONmpkOG9H?oc=5",
+     "published_at": "2026-12-19"
+    },
+    {
+     "n": 17,
+     "title": "Best predictive maintenance platforms: top 6 compared | Dynamox",
+     "publisher": "dynamox.net",
+     "url": "https://dynamox.net/en/blog/best-predictive-maintenance-platforms",
+     "published_at": "2026-12-15"
     }
    ]
   }
