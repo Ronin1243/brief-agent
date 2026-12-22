@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-21T05:55:07+00:00",
+ "built_at": "2026-12-22T06:55:35+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -937,30 +937,11 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Excavators_clearing_railway_tracks_two_days_after_the_rail_accident_near_Bahanaga_Bazar_Railway_station.jpg",
-    "source": "stock",
-    "credit": "Photo: BMphoto, CC BY-SA 4.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=132771238",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "alt": "Excavators clearing railway tracks two days after the rail accident near Bahanaga Bazar Railway station",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Schenker_truck_at_end_of_railway_track_0531.JPG",
-      "source": "stock",
-      "credit": "Photo: User:L.Willms, CC BY-SA 3.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=2814035",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "alt": "Schenker truck at end of railway track 0531"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cross-section_of_Australian_dual-gauge_railway_track.tif",
-      "source": "stock",
-      "credit": "Photo: SCHolar44, Public domain",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107856536",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
-      "alt": "Cross-section of Australian dual-gauge railway track"
-     }
-    ]
+    "url": "https://www.railwaygazette.com/wp-content/uploads/2026/12/PR-26-081-1a-scaled.jpg",
+    "source": "og",
+    "credit": "Image: Railway Gazette International",
+    "credit_url": "https://www.railwaygazette.com/china/2026/12/07/hong-kongs-mtr-corp-deploys-on-track-plant-to-maximise-golden-two-hours-maintenance-window",
+    "alt": "MTR Corp deploys on‑track plant to maximise ‘golden two hours’"
    },
    "status": "published",
    "organisation": "MTR Corp",
@@ -2059,11 +2040,30 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://imaintain.uk/wp-content/uploads/2026/01/case-study-extending-ai-predictive-maintenance-from-rail-to-manufacturing-assets-1.jpg",
-    "source": "og",
-    "credit": "Image: imaintain.uk",
-    "credit_url": "https://imaintain.uk/case-study-extending-ai-predictive-maintenance-from-rail-to-manufacturing-assets",
-    "alt": "Case Study: Extending AI Predictive Maintenance from Rail to Manufacturing Assets"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Railway_tracks.jpg",
+    "source": "stock",
+    "credit": "Photo: Pöllö, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=3020185",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Railway tracks",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Overview_of_railway_track_near_T%C5%99ebelovice_train_stop_near_T%C5%99ebelovice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+      "source": "stock",
+      "credit": "Photo: Jiří Sedláček, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=131337409",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Overview of railway track near Třebelovice train stop near Třebelovice, Třebíč District"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Probark_-_Railway_tracks_01.jpg",
+      "source": "stock",
+      "credit": "Photo: Yarl, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=27267853",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Probark - Railway tracks 01"
+     }
+    ]
    },
    "status": "published",
    "organisation": "iMaintain",
@@ -2233,6 +2233,88 @@
    "score_reason": "Independent press | 5 verified result(s) | year not stated | topic 0.33"
   },
   {
+   "id": "cs-nd-delhi-metro-rail-cor-predictive-maintenance-with-ai-google-cl",
+   "slug": "cs-nd-delhi-metro-rail-cor-predictive-maintenance-with-ai-google-cl",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Predictive Maintenance with AI & Google Cloud",
+   "standfirst": "DMRC teamed up with Deloitte to create a Google‑Cloud‑based Data Center of Excellence that uses AI to move from reactive to predictive maintenance.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://media.deloitte.com/is/image/deloitte/in-banner-gc-case-study-dmrc-1920x880:1200-x-627",
+    "source": "og",
+    "credit": "Image: Deloitte",
+    "credit_url": "https://www.deloitte.com/in/en/alliances/google/perspectives/dmrc-advances-urban-mobility-with-ai-on-google-cloud-and-predictive-analytics.html",
+    "alt": "Predictive Maintenance with AI & Google Cloud"
+   },
+   "status": "published",
+   "organisation": "Delhi Metro Rail Corporation (DMRC)",
+   "partners": [
+    "Deloitte",
+    "Google Cloud"
+   ],
+   "asset": "Data Center of Excellence (DCoE) on Google Cloud",
+   "technologies": [
+    "Google Cloud",
+    "Vertex AI",
+    "Dataflow",
+    "Google Kubernetes Engine (GKE)",
+    "Gemini",
+    "Cloud SQL"
+   ],
+   "context": "The Delhi Metro Rail Corporation operates one of Asia’s largest metro networks, serving over seven million daily commuters across 395 km of track and 289 stations.",
+   "challenge": "Critical asset data was siloed in separate systems, forcing maintenance teams to react to failures after they occurred, which risked service disruptions and delays.",
+   "approach": "DMRC partnered with Deloitte to build a Data Center of Excellence on Google Cloud, deploying Vertex AI, Dataflow, GKE and other services to ingest real‑time asset data, predict failures and automate maintenance workflows.",
+   "lessons": null,
+   "outcome_quote": "DMRC has achieved 100% faster access to operational information",
+   "results": [
+    {
+     "value": "10-20%",
+     "label": "downtime reduction",
+     "quote": "target a 10-20% reduction in downtime",
+     "source_n": 1
+    },
+    {
+     "value": "~15%",
+     "label": "time savings in maintenance planning",
+     "quote": "projected ~15% time savings in maintenance planning",
+     "source_n": 1
+    },
+    {
+     "value": "100%",
+     "label": "faster access to operational information",
+     "quote": "DMRC has achieved 100% faster access to operational information",
+     "source_n": 1
+    }
+   ],
+   "evidence": "consultant",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.deloitte.com/in/en/alliances/google/perspectives/dmrc-advances-urban-mobility-with-ai-on-google-cloud-and-predictive-analytics.html",
+   "publisher": "Deloitte",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Predictive Maintenance with AI & Google Cloud | Deloitte",
+     "publisher": "Deloitte",
+     "url": "https://www.deloitte.com/in/en/alliances/google/perspectives/dmrc-advances-urban-mobility-with-ai-on-google-cloud-and-predictive-analytics.html",
+     "published_at": null,
+     "accessed_at": "2026-12-22",
+     "evidence": "consultant"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.56,
+   "score_reason": "Consultant-reported | 3 verified result(s) | year not stated | topic 0.67"
+  },
+  {
    "id": "cs-nd-imaintain-mid-sized-european-freight-operator-redu",
    "slug": "cs-nd-imaintain-mid-sized-european-freight-operator-redu",
    "type": "case_study",
@@ -2248,11 +2330,30 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://imaintain.uk/wp-content/uploads/2025/11/forklift-moving-shipping-containers-logistics-maintenance-solutions-1.jpg",
-    "source": "og",
-    "credit": "Image: imaintain.uk",
-    "credit_url": "https://imaintain.uk/optimize-rail-infrastructure-maintenance-with-ai-powered-predictive-analytics",
-    "alt": "Mid-sized European freight operator reduces axle failures with iMaintain AI"
+    "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMyMzUyNy1pbWFnZS1rd3lzNjduai5qcGc.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/5968428/train-railway-city",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Train Railway City",
+    "alternatives": [
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQ1OTIxMS1pbWFnZS1rd3Z4eHUyYy5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5923884/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     },
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NDUxMDc4LWltYWdlLWt3dnZoNno4LmpwZw.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/5908673/free-train-railway-public-domain-cc0-photo",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Free train & railway"
+     }
+    ]
    },
    "status": "published",
    "organisation": "iMaintain",
@@ -2619,11 +2720,30 @@
    "published_at": "2026-02-27",
    "topics": [],
    "image": {
-    "url": "https://grn.ams3.digitaloceanspaces.com/wp-content/uploads/2026/02/Managing-Cracks-and-Fractures-iStock.jpg",
-    "source": "og",
-    "credit": "Image: Rail Engineer",
-    "credit_url": "https://www.railengineer.co.uk?p=50835",
-    "alt": "Managing cracks and fractures on GWR Class 800 and 802 trains"
+    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTIxNTUwMTQwOTQtaW1hZ2UuanBn.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/11189273/train-railway-transportation-travelling",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Train railway transportation travelling",
+    "alternatives": [
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTEzODUwOTQ0NjMtaW1hZ2UuanBn.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/11189590/steam-engine-train-railway-transportation",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Steam engine train, railway transportation"
+     },
+     {
+      "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA2OTE5LXdpa2ltZWRpYS1pbWFnZS1rb3dqejd6My5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/3290784/free-photo-image-bus-cable-car-carriage",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "View front train railway tracks"
+     }
+    ]
    },
    "status": "published",
    "organisation": "Hitachi",
@@ -3560,11 +3680,30 @@
    "published_at": null,
    "topics": [],
    "image": {
-    "url": "https://grn.ams3.digitaloceanspaces.com/wp-content/uploads/2026/06/Class-165-Chiltern-Railways.jpg",
-    "source": "og",
-    "credit": "Image: Rail Engineer",
-    "credit_url": "https://www.railengineer.co.uk/adhere-2026",
-    "alt": "Wheel Slide Protection trial on Chiltern Class 165 unit"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Train_Wheels_%28216430377%29.jpeg",
+    "source": "stock",
+    "credit": "Photo: Molly Des Jardin, CC BY 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=71412339",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "<div class='fn'> Train Wheels</div>",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Training_wheels_on_a_girl%27s_bicycle%2C_Oude_Pekela_%282019%29_04.jpg",
+      "source": "stock",
+      "credit": "Photo: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 19:41, 1 August 2019 (UTC), CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=80952627",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Training wheels on a girl's bicycle, Oude Pekela (2019) 04"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Little_girl_turning_wrench_for_training_wheel.jpg",
+      "source": "stock",
+      "credit": "Photo: Nathan Jones from Frankston North, Australia, CC BY 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=7210834",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Little girl turning wrench for training wheel"
+     }
+    ]
    },
    "status": "published",
    "organisation": "Chiltern Railways",
@@ -6699,6 +6838,65 @@
    "score_reason": "Independent press | 0 verified result(s) | 2018 | topic 0.33"
   },
   {
+   "id": "cs-2023-siemens-mobility-reams-for-singapores-downtown-line",
+   "slug": "cs-2023-siemens-mobility-reams-for-singapores-downtown-line",
+   "type": "case_study",
+   "subtype": null,
+   "title": "REAMS for Singapore’s Downtown Line",
+   "standfirst": "Discover how the digital Rail Enterprise Asset Management System (REAMS) enables the monitoring of rail asset performance, costs, and risks – and helps maintain a great passenger experience on the Downtown Line.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": 2023,
+   "published_at": "2023-12-19",
+   "topics": [
+    "Physical Asset Management"
+   ],
+   "image": {
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:3e8e63ef-f345-448b-9d4d-2f47f2d12699/quality:low/width:750/vvs-siemens-reams-scenesoffice-39560-hi-.tif",
+    "source": "og",
+    "credit": "Image: Siemens Mobility",
+    "credit_url": "https://www.mobility.siemens.com/global/en/portfolio/references/reams-singapore.html",
+    "alt": "REAMS for Singapore’s Downtown Line"
+   },
+   "status": "published",
+   "organisation": "Siemens Mobility",
+   "partners": [
+    "ST Engineering Electronics"
+   ],
+   "asset": "Downtown Line",
+   "technologies": [
+    "Rail Enterprise Asset Management System (REAMS)",
+    "Railigent®",
+    "data analytics"
+   ],
+   "context": "Singapore aims to become a sustainable megacity, expanding its rail network and increasing public transport modal share, with the Downtown Line serving as a key automated metro line.",
+   "challenge": "To minimize downtime and improve operational efficiency, the consortium needed to integrate and manage the entire rapid transit network, limit downtime for 92 trains and 34 stations, and improve system and asset performance over the lifecycle.",
+   "approach": "A digital rail enterprise asset management system (REAMS) was implemented, collecting data from trains, signaling, platform screen doors, power supply, tracks and other systems, and applying analytics and predictive algorithms to support maintenance, resource and asset renewal management.",
+   "lessons": null,
+   "outcome_quote": "Reduced downtime thanks to smart diagnostic support",
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.mobility.siemens.com/global/en/portfolio/references/reams-singapore.html",
+   "publisher": "Siemens Mobility",
+   "sources": [
+    {
+     "n": 1,
+     "title": "REAMS for Singapore’s Downtown Line - Siemens Mobility Global",
+     "publisher": "Siemens Mobility",
+     "url": "https://www.mobility.siemens.com/global/en/portfolio/references/reams-singapore.html",
+     "published_at": "2023-12-19",
+     "accessed_at": "2026-12-22",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.29,
+   "score_reason": "Vendor-reported | 0 verified result(s) | 2023 | topic 1.00"
+  },
+  {
    "id": "cs-2025-locmaint-gmbh-case-study-locmaint-odoo-for-locomotive",
    "slug": "cs-2025-locmaint-gmbh-case-study-locmaint-odoo-for-locomotive",
    "type": "case_study",
@@ -7186,11 +7384,30 @@
     "Reliability Engineering"
    ],
    "image": {
-    "url": "https://insightfactory.ai/wp-content/uploads/2025/08/Rail_Stock-1024x683.jpeg",
-    "source": "og",
-    "credit": "Image: insightfactory.ai",
-    "credit_url": "https://insightfactory.ai/insights/case-studies/artc-ai-services",
-    "alt": "Predicting Rail Breaks with AI at ARTC"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Usambara_Railway_tracks.jpg",
+    "source": "stock",
+    "credit": "Photo: Jarod Burns, CC BY-SA 2.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=42368077",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "Usambara Railway tracks",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Folkestone%2C_Leas_Cliff_Funicular_railway%2C_tracks_and_lifts.jpg",
+      "source": "stock",
+      "credit": "Photo: Paul Bissegger, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=65385514",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Folkestone, Leas Cliff Funicular railway, tracks and lifts"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
+      "source": "stock",
+      "credit": "Photo: Trocaire, CC BY 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012"
+     }
+    ]
    },
    "status": "published",
    "organisation": "Australian Rail Track Corporation (ARTC)",
@@ -7301,7 +7518,7 @@
      "publisher": "hpe.com",
      "url": "https://www.hpe.com/us/en/customer-case-studies/documents/norfolk-southern.html",
      "published_at": null,
-     "accessed_at": "2026-12-17",
+     "accessed_at": "2026-12-22",
      "evidence": "vendor"
     }
    ],
@@ -7937,6 +8154,95 @@
    "extracted_by": "models/gemini-3.8-flash",
    "score": 0.6,
    "score_reason": "EU research | 0 verified result(s) | 2026 | topic 0.67"
+  },
+  {
+   "id": "pu-nd-crl-crossrail-project-representative-periodi",
+   "slug": "pu-nd-crl-crossrail-project-representative-periodi",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "Crossrail Project Representative Periodic Report & Crossrail Response Period 5 2021",
+   "standfirst": "The report outlines Crossrail’s progress in Period 5, including station handovers, contractor demobilisation and signalling software pre‑commissioning.",
+   "industry": "railways",
+   "region": null,
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Lottstetten_railway_signal_FDV_271_2026-03-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "stock",
+    "credit": "Photo: Entbert, CC BY 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=187415150",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "Lottstetten railway signal FDV 271 2026-03-15",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Railway_signal_at_Utrecht_Centraal.jpg",
+      "source": "stock",
+      "credit": "Photo: G. Wirken, CC BY-SA 2.5",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=1887481",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "alt": "Railway signal at Utrecht Centraal"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Railway_signals_in_Germany_%285%29.jpg",
+      "source": "stock",
+      "credit": "Photo: Hp.Baumeler, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107950231",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Railway signals in Germany (5)"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "CRL",
+   "partners": [
+    "RfLI",
+    "MTREL"
+   ],
+   "asset": null,
+   "technologies": [
+    "ELR100 signalling software",
+    "ELR200 software"
+   ],
+   "context": "During Period 5, Crossrail (CRL) was working towards trial operations, transferring stations to the Infrastructure Manager and preparing signalling upgrades.",
+   "challenge": "Key challenges were operational restrictions on 12 TPH trial running, reliability below targets, and pending software upgrades.",
+   "approach": "CRL completed station transfers, demobilised Tier 1 contractors, performed ELR100 pre‑commissioning and updated the Trial Running Plan (J7).",
+   "lessons": null,
+   "outcome_quote": "CRL completed the transfer of Whitechapel Station to the IM.",
+   "results": [
+    {
+     "value": "7 stations transferred",
+     "label": "Station handovers",
+     "quote": "With 7 stations now transferred, this represents a significant achievement within tight timescales.",
+     "source_n": 1
+    },
+    {
+     "value": "ELR100 pre‑commissioning completed",
+     "label": "Signalling software",
+     "quote": "Further ELR100 software pre-commissioning was completed successfully, building upon previous testing, ahead of full site deployment in the October 2021 Blockade.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "operator",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://content.tfl.gov.uk/project-representative-periodic-report-and-crossrail-response-period-5-2021.pdf",
+   "publisher": "Transport for London",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Crossrail Project Representative Periodic Report & Crossrail Response Period 5 2021",
+     "publisher": "Transport for London",
+     "url": "https://content.tfl.gov.uk/project-representative-periodic-report-and-crossrail-response-period-5-2021.pdf",
+     "published_at": null,
+     "accessed_at": "2026-12-22",
+     "evidence": "operator"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.577,
+   "score_reason": "Operator-published | 2 verified result(s) | year not stated | topic 0.00"
   },
   {
    "id": "pu-nd-hitachi-rail-sts-predictive-analytics-and-asset-aware-tra",
