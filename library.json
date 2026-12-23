@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-22T06:55:35+00:00",
+ "built_at": "2026-12-23T06:22:30+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -937,11 +937,30 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://www.railwaygazette.com/wp-content/uploads/2026/12/PR-26-081-1a-scaled.jpg",
-    "source": "og",
-    "credit": "Image: Railway Gazette International",
-    "credit_url": "https://www.railwaygazette.com/china/2026/12/07/hong-kongs-mtr-corp-deploys-on-track-plant-to-maximise-golden-two-hours-maintenance-window",
-    "alt": "MTR Corp deploys on‑track plant to maximise ‘golden two hours’"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Excavators_clearing_railway_tracks_two_days_after_the_rail_accident_near_Bahanaga_Bazar_Railway_station.jpg",
+    "source": "stock",
+    "credit": "Photo: BMphoto, CC BY-SA 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=132771238",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Excavators clearing railway tracks two days after the rail accident near Bahanaga Bazar Railway station",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Schenker_truck_at_end_of_railway_track_0531.JPG",
+      "source": "stock",
+      "credit": "Photo: User:L.Willms, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=2814035",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Schenker truck at end of railway track 0531"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cross-section_of_Australian_dual-gauge_railway_track.tif",
+      "source": "stock",
+      "credit": "Photo: SCHolar44, Public domain",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107856536",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+      "alt": "Cross-section of Australian dual-gauge railway track"
+     }
+    ]
    },
    "status": "published",
    "organisation": "MTR Corp",
@@ -1303,6 +1322,89 @@
    "extracted_by": "models/gemini-3.7-flash",
    "score": 0.6,
    "score_reason": "Vendor-reported | 4 verified result(s) | 2026 | topic 0.33"
+  },
+  {
+   "id": "cs-2026-hitachi-rail-hitachi-rail-celebrates-10-years-in-scot",
+   "slug": "cs-2026-hitachi-rail-hitachi-rail-celebrates-10-years-in-scot",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Hitachi Rail celebrates 10 years in Scotland with record reliability",
+   "standfirst": "Hitachi Rail marks a decade of operations in Scotland, highlighting reliability improvements, 82% emission cuts and a £30 million depot upgrade.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2026,
+   "published_at": "2026-03-04",
+   "topics": [
+    "Facilities Management"
+   ],
+   "image": {
+    "url": "https://cdn.uc.assets.prezly.com/25e8ebbd-9423-42c5-9c03-d824c543de5f/-/preview/600x600/",
+    "source": "og",
+    "credit": "Image: Hitachi Rail",
+    "credit_url": "https://news.hitachirail.com/hitachi-rail-marks-10-years-in-scotland-with-record-reliability-cleaner-journeys-and-investment",
+    "alt": "Hitachi Rail celebrates 10 years in Scotland with record reliability"
+   },
+   "status": "published",
+   "organisation": "Hitachi Rail",
+   "partners": [
+    "ScotRail",
+    "Transport Scotland",
+    "Network Rail",
+    "Agility Trains",
+    "Powering Futures"
+   ],
+   "asset": "Class 385 electric trains",
+   "technologies": [
+    "digital maintenance",
+    "AI‑enabled digital asset‑management platform HMAX",
+    "battery‑technology solutions",
+    "electric trains"
+   ],
+   "context": "Hitachi Rail has been operating in Scotland since 2016, delivering British‑built Class 385 electric trains for ScotRail and supporting digital maintenance across the network.",
+   "challenge": "Scotland’s rail network needed higher reliability and lower carbon emissions to support growing passenger demand and decarbonisation goals.",
+   "approach": "Introduced the Class 385 fleet, upgraded the historic Craigentinny depot, implemented digital maintenance and the AI‑enabled HMAX platform, and invested in skills, community programmes and future battery‑technology solutions.",
+   "lessons": null,
+   "outcome_quote": "Being fully electric, the Class 385 has played a major role cutting emissions on the Glasgow–Edinburgh corridor by 82% each year, compared to the diesel trains it replaced.",
+   "results": [
+    {
+     "value": "4×",
+     "label": "more reliable than UK industry average",
+     "quote": "the ScotRail Express (Class 385) remains one of the UK’s best‑performing suburban fleets and is currently 4× more reliable than the UK industry average for fleets with over 50 units.",
+     "source_n": 1
+    },
+    {
+     "value": "82%",
+     "label": "reduction in carbon emissions",
+     "quote": "Being fully electric, the Class 385 has played a major role cutting emissions on the Glasgow–Edinburgh corridor by 82% each year, compared to the diesel trains it replaced.",
+     "source_n": 1
+    },
+    {
+     "value": "7.8 million",
+     "label": "customer journeys in 2024‑25",
+     "quote": "In 2024-25 alone, 7.8 million customer journeys were made on Class 385 services between Edinburgh and Glasgow, representing a 5% increase from 2023-24.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://news.hitachirail.com/hitachi-rail-marks-10-years-in-scotland-with-record-reliability-cleaner-journeys-and-investment",
+   "publisher": "Hitachi Rail",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Hitachi Rail marks 10 years in Scotland with record reliability, cleaner journeys and investment",
+     "publisher": "Hitachi Rail",
+     "url": "https://news.hitachirail.com/hitachi-rail-marks-10-years-in-scotland-with-record-reliability-cleaner-journeys-and-investment",
+     "published_at": "2026-03-04",
+     "accessed_at": "2026-12-23",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.6,
+   "score_reason": "Vendor-reported | 3 verified result(s) | 2026 | topic 0.33"
   },
   {
    "id": "cs-nd-prorail-influence-of-railway-track-degradation-o",
@@ -2040,30 +2142,11 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Railway_tracks.jpg",
-    "source": "stock",
-    "credit": "Photo: Pöllö, CC BY-SA 3.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=3020185",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "alt": "Railway tracks",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Overview_of_railway_track_near_T%C5%99ebelovice_train_stop_near_T%C5%99ebelovice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
-      "source": "stock",
-      "credit": "Photo: Jiří Sedláček, CC BY-SA 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=131337409",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "alt": "Overview of railway track near Třebelovice train stop near Třebelovice, Třebíč District"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Probark_-_Railway_tracks_01.jpg",
-      "source": "stock",
-      "credit": "Photo: Yarl, CC BY-SA 3.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=27267853",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "alt": "Probark - Railway tracks 01"
-     }
-    ]
+    "url": "https://imaintain.uk/wp-content/uploads/2026/01/case-study-extending-ai-predictive-maintenance-from-rail-to-manufacturing-assets-1.jpg",
+    "source": "og",
+    "credit": "Image: imaintain.uk",
+    "credit_url": "https://imaintain.uk/case-study-extending-ai-predictive-maintenance-from-rail-to-manufacturing-assets",
+    "alt": "Case Study: Extending AI Predictive Maintenance from Rail to Manufacturing Assets"
    },
    "status": "published",
    "organisation": "iMaintain",
@@ -2330,30 +2413,11 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMyMzUyNy1pbWFnZS1rd3lzNjduai5qcGc.jpg",
-    "source": "stock",
-    "credit": "Photo: unknown, Public domain",
-    "credit_url": "https://www.rawpixel.com/image/5968428/train-railway-city",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "alt": "Train Railway City",
-    "alternatives": [
-     {
-      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQ1OTIxMS1pbWFnZS1rd3Z4eHUyYy5qcGc.jpg",
-      "source": "stock",
-      "credit": "Photo: unknown, Public domain",
-      "credit_url": "https://www.rawpixel.com/image/5923884/free-train-railway-public-domain-cc0-photo",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "alt": "Free train & railway"
-     },
-     {
-      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NDUxMDc4LWltYWdlLWt3dnZoNno4LmpwZw.jpg",
-      "source": "stock",
-      "credit": "Photo: unknown, Public domain",
-      "credit_url": "https://www.rawpixel.com/image/5908673/free-train-railway-public-domain-cc0-photo",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "alt": "Free train & railway"
-     }
-    ]
+    "url": "https://imaintain.uk/wp-content/uploads/2025/11/forklift-moving-shipping-containers-logistics-maintenance-solutions-1.jpg",
+    "source": "og",
+    "credit": "Image: imaintain.uk",
+    "credit_url": "https://imaintain.uk/optimize-rail-infrastructure-maintenance-with-ai-powered-predictive-analytics",
+    "alt": "Mid-sized European freight operator reduces axle failures with iMaintain AI"
    },
    "status": "published",
    "organisation": "iMaintain",
@@ -2720,30 +2784,11 @@
    "published_at": "2026-02-27",
    "topics": [],
    "image": {
-    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTIxNTUwMTQwOTQtaW1hZ2UuanBn.jpg",
-    "source": "stock",
-    "credit": "Photo: unknown, Public domain",
-    "credit_url": "https://www.rawpixel.com/image/11189273/train-railway-transportation-travelling",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "alt": "Train railway transportation travelling",
-    "alternatives": [
-     {
-      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTEzODUwOTQ0NjMtaW1hZ2UuanBn.jpg",
-      "source": "stock",
-      "credit": "Photo: unknown, Public domain",
-      "credit_url": "https://www.rawpixel.com/image/11189590/steam-engine-train-railway-transportation",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "alt": "Steam engine train, railway transportation"
-     },
-     {
-      "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA2OTE5LXdpa2ltZWRpYS1pbWFnZS1rb3dqejd6My5qcGc.jpg",
-      "source": "stock",
-      "credit": "Photo: unknown, Public domain",
-      "credit_url": "https://www.rawpixel.com/image/3290784/free-photo-image-bus-cable-car-carriage",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "alt": "View front train railway tracks"
-     }
-    ]
+    "url": "https://grn.ams3.digitaloceanspaces.com/wp-content/uploads/2026/02/Managing-Cracks-and-Fractures-iStock.jpg",
+    "source": "og",
+    "credit": "Image: Rail Engineer",
+    "credit_url": "https://www.railengineer.co.uk?p=50835",
+    "alt": "Managing cracks and fractures on GWR Class 800 and 802 trains"
    },
    "status": "published",
    "organisation": "Hitachi",
@@ -3680,30 +3725,11 @@
    "published_at": null,
    "topics": [],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Train_Wheels_%28216430377%29.jpeg",
-    "source": "stock",
-    "credit": "Photo: Molly Des Jardin, CC BY 3.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=71412339",
-    "license_url": "https://creativecommons.org/licenses/by/3.0/",
-    "alt": "<div class='fn'> Train Wheels</div>",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Training_wheels_on_a_girl%27s_bicycle%2C_Oude_Pekela_%282019%29_04.jpg",
-      "source": "stock",
-      "credit": "Photo: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 19:41, 1 August 2019 (UTC), CC BY-SA 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=80952627",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "alt": "Training wheels on a girl's bicycle, Oude Pekela (2019) 04"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Little_girl_turning_wrench_for_training_wheel.jpg",
-      "source": "stock",
-      "credit": "Photo: Nathan Jones from Frankston North, Australia, CC BY 2.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=7210834",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "alt": "Little girl turning wrench for training wheel"
-     }
-    ]
+    "url": "https://grn.ams3.digitaloceanspaces.com/wp-content/uploads/2026/06/Class-165-Chiltern-Railways.jpg",
+    "source": "og",
+    "credit": "Image: Rail Engineer",
+    "credit_url": "https://www.railengineer.co.uk/adhere-2026",
+    "alt": "Wheel Slide Protection trial on Chiltern Class 165 unit"
    },
    "status": "published",
    "organisation": "Chiltern Railways",
@@ -6362,6 +6388,74 @@
    "score_reason": "Other source | 1 verified result(s) | 2025 | topic 0.67"
   },
   {
+   "id": "cs-2025-hitachi-rail-rail-maintenance-ai-tech-developed-in-th",
+   "slug": "cs-2025-hitachi-rail-rail-maintenance-ai-tech-developed-in-th",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Rail Maintenance AI Tech Developed in the UK Goes Global",
+   "standfirst": "Hitachi Rail commercialised a digital overhead line monitoring solution, developed with Connected Places Catapult, LNER and Network Rail, to enable real‑time infrastructure monitoring and predictive maintenance.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2025,
+   "published_at": "2025-02-20",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://cp-catapult.s3.amazonaws.com/uploads/2025/02/HMAX_infrastructure_wip02-0-01-34-04-1024x576.png",
+    "source": "og",
+    "credit": "Image: cp.catapult.org.uk",
+    "credit_url": "https://cp.catapult.org.uk/news/rail-maintenance-ai-tech-developed-in-the-uk-goes-global",
+    "alt": "Rail Maintenance AI Tech Developed in the UK Goes Global"
+   },
+   "status": "published",
+   "organisation": "Hitachi Rail",
+   "partners": [
+    "Connected Places Catapult",
+    "LNER",
+    "Network Rail"
+   ],
+   "asset": "overhead lines",
+   "technologies": [
+    "machine learning",
+    "train‑mounted cameras",
+    "digital asset monitoring platform HMAX"
+   ],
+   "context": "The UK railway ecosystem sought better real‑time monitoring and predictive maintenance for overhead line infrastructure.",
+   "challenge": "A need existed for technology that could monitor overhead lines in real time and predict faults to boost punctuality and improve safety for engineers.",
+   "approach": "Connected Places Catapult convened a technical collaboration that used train‑mounted cameras and machine‑learning to automatically identify faults, followed by a six‑month trial on the East Coast Main Line and further development into Hitachi’s HMAX platform.",
+   "lessons": "By spreading the commercial risk of developing new technology between the partners, the Catapult helped bridge what is known in tech innovation spheres as 'the valley of death'.",
+   "outcome_quote": "The collaboration led to a successful six-month trial of Hitachi’s overhead line digital monitoring on the East Coast Main Line.",
+   "results": [
+    {
+     "value": "six-month trial",
+     "label": "trial outcome",
+     "quote": "The collaboration led to a successful six-month trial of Hitachi’s overhead line digital monitoring on the East Coast Main Line.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "other",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://cp.catapult.org.uk/news/rail-maintenance-ai-tech-developed-in-the-uk-goes-global",
+   "publisher": "cp.catapult.org.uk",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Rail Maintenance AI Tech Developed in the UK Goes Global - Connected Places Catapult",
+     "publisher": "cp.catapult.org.uk",
+     "url": "https://cp.catapult.org.uk/news/rail-maintenance-ai-tech-developed-in-the-uk-goes-global",
+     "published_at": "2025-02-20",
+     "accessed_at": "2026-12-23",
+     "evidence": "other"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.353,
+   "score_reason": "Other source | 1 verified result(s) | 2025 | topic 0.67"
+  },
+  {
    "id": "cs-2026-deutsche-bahn-ag-deutsche-bahn-reduces-onsite-visits-with",
    "slug": "cs-2026-deutsche-bahn-ag-deutsche-bahn-reduces-onsite-visits-with",
    "type": "case_study",
@@ -7384,30 +7478,11 @@
     "Reliability Engineering"
    ],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Usambara_Railway_tracks.jpg",
-    "source": "stock",
-    "credit": "Photo: Jarod Burns, CC BY-SA 2.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=42368077",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "alt": "Usambara Railway tracks",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Folkestone%2C_Leas_Cliff_Funicular_railway%2C_tracks_and_lifts.jpg",
-      "source": "stock",
-      "credit": "Photo: Paul Bissegger, CC BY-SA 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=65385514",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "alt": "Folkestone, Leas Cliff Funicular railway, tracks and lifts"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
-      "source": "stock",
-      "credit": "Photo: Trocaire, CC BY 2.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012"
-     }
-    ]
+    "url": "https://insightfactory.ai/wp-content/uploads/2025/08/Rail_Stock-1024x683.jpeg",
+    "source": "og",
+    "credit": "Image: insightfactory.ai",
+    "credit_url": "https://insightfactory.ai/insights/case-studies/artc-ai-services",
+    "alt": "Predicting Rail Breaks with AI at ARTC"
    },
    "status": "published",
    "organisation": "Australian Rail Track Corporation (ARTC)",
