@@ -12495,5 +12495,223 @@
   },
   "model": "groq:openai/gpt-oss-120b",
   "at": "2026-12-22T06:52:40+00:00"
+ },
+ "networkrail.co.uk/wp-content/uploads/2020/10/NRIL-Regulatory-Financial-Statements-for-the-year-ended-31-March-2020.pdf": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is a regulatory financial statements report, not a case study. It presents financial results and performance metrics without a clear problem, specific actions taken to address it, and a measured outcome in the format required for a case study.",
+   "organisation": "Network Rail Infrastructure Limited",
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Regulatory Financial Statements",
+   "standfirst": "Network Rail Infrastructure Limited's regulatory financial statements for the year ended 31 March 2020.",
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": "Network Rail made a good start with its ambitious £3.5bn five-year efficiency programme, to deliver its operating, maintenance and investment programmes within budget, and improve its activity‑adjusted annual cost‑base by £385m.",
+   "results": [
+    {
+     "value": "£385m",
+     "label": "activity‑adjusted annual cost‑base improvement",
+     "quote": "Network Rail made a good start with its ambitious £3.5bn five-year efficiency programme, to deliver its operating, maintenance and investment programmes within budget, and improve its activity‑adjusted annual cost‑base by £385m."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "operator"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-23T06:18:14+00:00"
+ },
+ "railway-technology.com/news/konux-introduces-cobrix-system-in-uk": {
+  "data": {
+   "kind": "news",
+   "reason": "The page announces a new product introduction and includes outcome data from a different market, making it a news article rather than a dedicated case study of the UK deployment.",
+   "organisation": "Konux",
+   "partners": [
+    "Deutsche Bahn"
+   ],
+   "country": "United Kingdom",
+   "asset": "railway switches",
+   "technologies": [
+    "AI",
+    "IoT sensors",
+    "modular platform",
+    "data federation"
+   ],
+   "title": "Konux introduces CoBrix system in UK to improve train reliability",
+   "standfirst": "Konux launches its AI‑driven CoBrix predictive maintenance platform in the UK, aiming to cut delays and boost reliability.",
+   "context": "Rail operators face frequent switch failures that cause service disruptions.",
+   "challenge": "The need to predict infrastructure failures months ahead to reduce train delays.",
+   "approach": "Konux offers the CoBrix platform, a modular AI‑based system that integrates asset data while preserving data sovereignty.",
+   "lessons": null,
+   "outcome_quote": "seven years of continuous data collection show the deployment has delivered a 40% reduction in repair-related downtime and more than a 50% improvement in maintenance effectiveness.",
+   "results": [
+    {
+     "value": "40%",
+     "label": "reduction in repair-related downtime",
+     "quote": "seven years of continuous data collection show the deployment has delivered a 40% reduction in repair-related downtime and more than a 50% improvement in maintenance effectiveness."
+    },
+    {
+     "value": ">50%",
+     "label": "improvement in maintenance effectiveness",
+     "quote": "seven years of continuous data collection show the deployment has delivered a 40% reduction in repair-related downtime and more than a 50% improvement in maintenance effectiveness."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-23T06:18:20+00:00"
+ },
+ "news.hitachirail.com/hitachi-rail-marks-10-years-in-scotland-with-record-reliability-cleaner-journeys-and-investment": {
+  "data": {
+   "kind": "case_study",
+   "reason": "",
+   "organisation": "Hitachi Rail",
+   "partners": [
+    "ScotRail",
+    "Transport Scotland",
+    "Network Rail",
+    "Agility Trains",
+    "Powering Futures",
+    "Rail Safe Friendly"
+   ],
+   "country": "Scotland",
+   "asset": "Class 385 electric trains",
+   "technologies": [
+    "digital maintenance",
+    "AI‑enabled digital asset‑management platform HMAX",
+    "battery‑technology solutions",
+    "electric trains"
+   ],
+   "title": "Hitachi Rail celebrates 10 years in Scotland with record reliability",
+   "standfirst": "Hitachi Rail marks a decade of operations in Scotland, highlighting reliability improvements, 82% emission cuts and a £30 million depot upgrade.",
+   "context": "Hitachi Rail has been operating in Scotland since 2016, delivering British‑built Class 385 electric trains for ScotRail and supporting digital maintenance across the network.",
+   "challenge": "Scotland’s rail network needed higher reliability and lower carbon emissions to support growing passenger demand and decarbonisation goals.",
+   "approach": "Introduced the Class 385 fleet, upgraded the historic Craigentinny depot, implemented digital maintenance and the AI‑enabled HMAX platform, and invested in skills, community programmes and future battery‑technology solutions.",
+   "lessons": null,
+   "outcome_quote": "Being fully electric, the Class 385 has played a major role cutting emissions on the Glasgow–Edinburgh corridor by 82% each year, compared to the diesel trains it replaced.",
+   "results": [
+    {
+     "value": "4×",
+     "label": "more reliable than UK industry average",
+     "quote": "the ScotRail Express (Class 385) remains one of the UK’s best‑performing suburban fleets and is currently 4× more reliable than the UK industry average for fleets with over 50 units."
+    },
+    {
+     "value": "82%",
+     "label": "reduction in carbon emissions",
+     "quote": "Being fully electric, the Class 385 has played a major role cutting emissions on the Glasgow–Edinburgh corridor by 82% each year, compared to the diesel trains it replaced."
+    },
+    {
+     "value": "7.8 million",
+     "label": "customer journeys in 2024‑25",
+     "quote": "In 2024-25 alone, 7.8 million customer journeys were made on Class 385 services between Edinburgh and Glasgow, representing a 5% increase from 2023-24."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-23T06:18:27+00:00",
+  "html_date": "2026-03-04"
+ },
+ "pure-oai.bham.ac.uk/ws/portalfiles/portal/281027368/KhongsomchitL2025Advancing.pdf": {
+  "data": {
+   "kind": "review",
+   "reason": "The page is a literature review article; it does not describe a specific organisation, problem, actions, and measured outcome required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Advancing circular economy for high-speed train rolling stock with digital twins",
+   "standfirst": "This paper reviews the integration of digital twins and artificial intelligence to advance the circular economy and the 10R principles in high‑speed train rolling stock.",
+   "context": "Rolling stock generates substantial waste at the end of its service life, yet the application of the circular economy and the 10R principles in this domain remains limited.",
+   "challenge": "The review finds that most studies focus on data management and efficiency improvement, while few explicitly address the circular economy and 10R principles for high‑waste components.",
+   "approach": "An automated workflow incorporating digital twins, artificial intelligence and the 10R principles is proposed to support condition monitoring and sustainable resource management.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": "2025-10-20",
+   "published_date_quote": "Published: 20 October 2025",
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-23T06:18:54+00:00"
+ },
+ "semanticscholar.org/paper/BIM-based-digital-twin-for-the-management-of-a-Pav%C3%B3n-Alberti/a06c6a7682e686c3d6d6954c53e01e53d8eecdfb": {
+  "data": {
+   "kind": "other",
+   "reason": "The page describes an academic article and does not contain the four required elements of a case study (named organisation, problem, actions, measured outcome).",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "BIM-based digital twin for the management of a railway station",
+   "standfirst": "The paper presents a BIM‑based online web platform that gives full access to the BIM model of a railway station and integrates functionalities such as IoT, big data and cloud computing.",
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "other"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-23T06:19:18+00:00"
+ },
+ "cp.catapult.org.uk/news/rail-maintenance-ai-tech-developed-in-the-uk-goes-global": {
+  "data": {
+   "kind": "case_study",
+   "reason": "Contains a named organisation (Hitachi Rail), a problem (need for real‑time monitoring and predictive maintenance), description of what was done (collaboration, trial, development), and a clear outcome (successful six‑month trial).",
+   "organisation": "Hitachi Rail",
+   "partners": [
+    "Connected Places Catapult",
+    "LNER",
+    "Network Rail"
+   ],
+   "country": "UK",
+   "asset": "overhead lines",
+   "technologies": [
+    "machine learning",
+    "train‑mounted cameras",
+    "digital asset monitoring platform HMAX"
+   ],
+   "title": "Rail Maintenance AI Tech Developed in the UK Goes Global",
+   "standfirst": "Hitachi Rail commercialised a digital overhead line monitoring solution, developed with Connected Places Catapult, LNER and Network Rail, to enable real‑time infrastructure monitoring and predictive maintenance.",
+   "context": "The UK railway ecosystem sought better real‑time monitoring and predictive maintenance for overhead line infrastructure.",
+   "challenge": "A need existed for technology that could monitor overhead lines in real time and predict faults to boost punctuality and improve safety for engineers.",
+   "approach": "Connected Places Catapult convened a technical collaboration that used train‑mounted cameras and machine‑learning to automatically identify faults, followed by a six‑month trial on the East Coast Main Line and further development into Hitachi’s HMAX platform.",
+   "lessons": "By spreading the commercial risk of developing new technology between the partners, the Catapult helped bridge what is known in tech innovation spheres as 'the valley of death'.",
+   "outcome_quote": "The collaboration led to a successful six-month trial of Hitachi’s overhead line digital monitoring on the East Coast Main Line.",
+   "results": [
+    {
+     "value": "six-month trial",
+     "label": "trial outcome",
+     "quote": "The collaboration led to a successful six-month trial of Hitachi’s overhead line digital monitoring on the East Coast Main Line."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "other"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-23T06:19:33+00:00",
+  "html_date": "2025-02-20"
  }
 }
