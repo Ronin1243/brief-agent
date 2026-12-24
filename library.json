@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-23T06:22:30+00:00",
+ "built_at": "2026-12-24T06:25:46+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -1081,6 +1081,71 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.617,
    "score_reason": "Independent press | 2 verified result(s) | 2026 | topic 0.33"
+  },
+  {
+   "id": "cs-2025-network-rail-insight-using-ai-to-run-a-reliable-railw",
+   "slug": "cs-2025-network-rail-insight-using-ai-to-run-a-reliable-railw",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Insight – Using AI to Run a Reliable Railway",
+   "standfirst": "Network Rail’s web‑based decision support tool Insight uses AI and cloud data to predict faults up to a year in advance, helping maintenance teams prevent delays and improve safety.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2025,
+   "published_at": "2025-06-16",
+   "topics": [
+    "Physical Asset Management"
+   ],
+   "image": {
+    "url": "https://www.networkrail.co.uk/wp-content/uploads/2025/06/Martin-at-Waterloo.jpg",
+    "source": "og",
+    "credit": "Image: Network Rail",
+    "credit_url": "https://www.networkrail.co.uk/industry-and-commercial/insight-using-ai-to-run-a-reliable-railway",
+    "alt": "Insight – Using AI to Run a Reliable Railway"
+   },
+   "status": "published",
+   "organisation": "Network Rail",
+   "partners": [
+    "Microsoft"
+   ],
+   "asset": null,
+   "technologies": [
+    "machine learning",
+    "cloud computing"
+   ],
+   "context": "Network Rail needed to improve reliability and safety by better managing defects across the railway network.",
+   "challenge": "Predicting failures in advance and coordinating maintenance without disrupting service.",
+   "approach": "Developed Insight, a web app that aggregates data from measurement trains, track images and remote monitoring, applying machine‑learning algorithms in Microsoft’s cloud to forecast faults.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [
+    {
+     "value": "up to a year",
+     "label": "failure prediction horizon",
+     "quote": "It gives Network Rail the ability to proactively manage defects whilst also providing failure predictions up to a year in advance, giving them time to fix issues before they impact passengers and freight customers.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "operator",
+   "corroborated": true,
+   "project_year": null,
+   "url": "https://www.networkrail.co.uk/industry-and-commercial/insight-using-ai-to-run-a-reliable-railway",
+   "publisher": "Network Rail",
+   "sources": [
+    {
+     "n": 1,
+     "title": "insight – using AI to run a reliable railway - Network Rail",
+     "publisher": "Network Rail",
+     "url": "https://www.networkrail.co.uk/industry-and-commercial/insight-using-ai-to-run-a-reliable-railway",
+     "published_at": "2025-06-16",
+     "accessed_at": "2026-12-24",
+     "evidence": "operator"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.603,
+   "score_reason": "Operator-published | 1 verified result(s) | 2025 | topic 0.33"
   },
   {
    "id": "cs-2026-network-rail-tackling-leaves-on-the-line-with-artific",
@@ -7233,6 +7298,68 @@
    "score_reason": "Vendor-reported | 0 verified result(s) | 2025 | topic 0.33"
   },
   {
+   "id": "cs-nd-obb-infrastruktur-ag-how-obb-infrastruktur-ag-transformed-rai",
+   "slug": "cs-nd-obb-infrastruktur-ag-how-obb-infrastruktur-ag-transformed-rai",
+   "type": "case_study",
+   "subtype": null,
+   "title": "How ÖBB-Infrastruktur AG Transformed Railway Operations",
+   "standfirst": "ÖBB-Infrastruktur AG used ThingsBoard to build a secure internal data channel and a digital twin, improving traffic capacity, safety and predictive maintenance.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "AT",
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://thingsboard.io/open-graph/case-studies/obb-infra.png",
+    "source": "og",
+    "credit": "Image: thingsboard.io",
+    "credit_url": "https://thingsboard.io/case-studies/obb-infra",
+    "alt": "How ÖBB-Infrastruktur AG Transformed Railway Operations"
+   },
+   "status": "published",
+   "organisation": "ÖBB-Infrastruktur AG",
+   "partners": [
+    "ThingsBoard"
+   ],
+   "asset": "railway infrastructure",
+   "technologies": [
+    "ThingsBoard Edge",
+    "ThingsBoard Cloud",
+    "Digital Twin",
+    "IoT",
+    "MQTT",
+    "CoAP"
+   ],
+   "context": "As Austria's pioneer rail transport provider, ÖBB-Infrastruktur AG is responsible for planning, developing, maintaining, and operating Austria's rail infrastructure. The main challenge is rising demand and limited maintenance windows.",
+   "challenge": "ÖBB-Infrastruktur AG aimed to ensure greater traffic capacity while maintaining excellent levels of safety, travel comfort and sustainability, requiring integration of IoT solutions for real‑time data processing, secure communication and predictive analytics.",
+   "approach": "They deployed ThingsBoard Edge on‑premise and a ThingsBoard PE instance in the ÖBB Azure Cloud Tenant, using the country‑wide private fiber network to keep data within the internal IT network, enabling a digital twin and custom dashboards for internal stakeholders.",
+   "lessons": null,
+   "outcome_quote": "The main UI provided by the ThingsBoard PE instance in the ÖBB Azure Cloud Tenant allowed all internal stakeholders to access customized dashboards and insights tailored to their use cases.",
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://thingsboard.io/case-studies/obb-infra",
+   "publisher": "thingsboard.io",
+   "sources": [
+    {
+     "n": 1,
+     "title": "How ÖBB-Infrastruktur AG Transformed Railway Operations | Case Studies | ThingsBoard",
+     "publisher": "thingsboard.io",
+     "url": "https://thingsboard.io/case-studies/obb-infra",
+     "published_at": null,
+     "accessed_at": "2026-12-24",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.26,
+   "score_reason": "Vendor-reported | 0 verified result(s) | year not stated | topic 0.67"
+  },
+  {
    "id": "cs-nd-hitachi-rail-spain-predictive-maintenance-with-advanc",
    "slug": "cs-nd-hitachi-rail-spain-predictive-maintenance-with-advanc",
    "type": "case_study",
@@ -10213,6 +10340,71 @@
      "url": "https://www.nttdata.com/en-nz/insights/case-studies/gysev-transforms-rail-maintenance-with-ai",
      "published_at": null,
      "accessed_at": "2026-12-14",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.21,
+   "score_reason": "Vendor-reported | 0 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "pu-nd-gysev-gysev-transforms-rail-maintenance-with-a-2",
+   "slug": "pu-nd-gysev-gysev-transforms-rail-maintenance-with-a-2",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "GYSEV transforms rail maintenance with AI",
+   "standfirst": "GYSEV partnered with NTT DATA, Dell Technologies and NVIDIA to consolidate AI infrastructure, enabling on‑premise high‑speed sensor processing and digital twins, which cut costs and reduced maintenance time.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "HU",
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://dam.nttdata.com/api/public/content/2560x1440_GettyImages-640182040_5dc4c0?v=37267858",
+    "source": "og",
+    "credit": "Image: NTT DATA",
+    "credit_url": "https://www.nttdata.com/en-us/insights/case-studies/gysev-transforms-rail-maintenance-with-ai",
+    "alt": "GYSEV transforms rail maintenance with AI"
+   },
+   "status": "published",
+   "organisation": "GYSEV",
+   "partners": [
+    "NTT DATA",
+    "Dell Technologies",
+    "NVIDIA",
+    "VMware"
+   ],
+   "asset": null,
+   "technologies": [
+    "AI",
+    "LiDAR",
+    "video",
+    "cameras",
+    "3D scanners",
+    "digital twin"
+   ],
+   "context": "GYSEV, a regional railway operator in Hungary and Austria, relied on manual inspections and fragmented AI systems, leading to high data transfer costs and inefficient maintenance.",
+   "challenge": "The need to process high‑speed sensor data on‑premise without incurring cloud transfer costs and to consolidate disparate AI initiatives into a single, cost‑efficient infrastructure.",
+   "approach": "NTT DATA consulted on AI architecture and delivered a standardized infrastructure using Dell, NVIDIA and VMware hardware, processing train‑mounted camera and LiDAR data on‑premise to create digital twins.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.nttdata.com/en-us/insights/case-studies/gysev-transforms-rail-maintenance-with-ai",
+   "publisher": "NTT DATA",
+   "sources": [
+    {
+     "n": 1,
+     "title": "GYSEV transforms rail maintenance with AI | NTT DATA",
+     "publisher": "NTT DATA",
+     "url": "https://www.nttdata.com/en-us/insights/case-studies/gysev-transforms-rail-maintenance-with-ai",
+     "published_at": null,
+     "accessed_at": "2026-12-24",
      "evidence": "vendor"
     }
    ],
