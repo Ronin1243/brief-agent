@@ -1,224 +1,168 @@
 {
- "built_at": "2026-12-24T06:25:48+00:00",
+ "built_at": "2026-12-25T06:26:15+00:00",
  "items": [
   {
    "type": "brief",
    "title": "Today's brief",
-   "published_at": "2026-12-24",
-   "built_at": "2026-12-24T06:25:45+00:00",
-   "markdown": "# IMA Daily Intelligence Brief  \n**24 December 2026**\n\n## At a glance  \nAI‑driven analytics are moving from pilots into mainstream FM and maintenance platforms, with Archibus adding a natural‑language assistant and Amentum winning a $630 M AI‑predictive‑maintenance contract for a federal facility.  Facilities managers are also confronting expanding wildfire risk and a widening skills gap, while reliability engineers see more practical guidance on avoiding maintenance‑induced failures and leveraging massive sensor data sets.  In operations, Airbus and a new best‑selling diagnostic book spotlight systematic approaches to repeatable excellence.\n\n---\n\n## Facilities Management  \n\n**Eptura Delivers New Era of Operational Intelligence in High‑Growth Archibus Platform**  \nYahoo Finance (via Business Wire) | 22 Dec 2026  \n\nArchibus now includes an “Assistant for Analytics” that lets users query space, workplace, maintenance and asset data in natural language, and adds AI‑based asset forecasting to cut manual work.  \n\n*Why it matters:* Facility teams can obtain instant insights on maintenance trends or building performance without building custom reports, speeding decision‑making.  \n\n[Read the original](https://finance.yahoo.com/technology/ai/articles/eptura-delivers-era-operational-intelligence-120000561.html)  \n\n**How Facility Managers Can Prepare Buildings for Growing Wildfire Risks**  \nMuck Rack | 22 Dec 2026  \n\nAn IBHS report highlights gaps in wildfire‑resistant construction standards and outlines mitigation strategies, noting that AI‑driven data‑center growth adds new power, cooling and security challenges for FM.  \n\n*Why it matters:* Managers must reassess fire‑season preparedness and incorporate resilience measures into existing FM plans.  \n\n[Read the original](https://muckrack.com/media-outlet/facilitiesnet)  \n\n**AI Set to Reshape Facilities Management as Skills Gap Widens, says JLL**  \nBuilt Environment ME | 21 Dec 2026  \n\nJLL’s Global State of FM Report finds 45 % of surveyed firms are already scaling AI, with an expectation that 86 % will do so by 2030, but a shortage of skilled trades could slow adoption.  \n\n*Why it matters:* Investing in upskilling or partnering with AI vendors will be critical to realize efficiency gains.  \n\n[Read the original](https://www.builtenvironmentme.com/ai-set-to-reshape-facilities-management-as-skills-gap-widens-says-jll)  \n\n**Sigonella: New Base Operations Support (BOS) Contract**  \nPizzarotti.it | 21 Dec 2026  \n\nImpresa Pizzarotti secures a BOS contract in Sicily, creating a strategic partnership with CBRE and J&J Worldwide Services for facility management of the military base.  \n\n*Why it matters:* Highlights growing collaboration between global FM providers and defense facilities, potentially opening similar opportunities for local FM firms.  \n\n[Read the original](https://www.pizzarotti.it/en/sigonella-new-base-operations-support-bos-contract)  \n\n**Base development and facilities management**  \nHometownsource.com | 21 Dec 2026  \n\nSummary not available from source.  \n\n[Read the original](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOa01rcmowMjg2S283bG5QY3B5NEJQSy13WFBCUmsyOGFYdEd2TldCQUpTTmZKZVFIZ3BwMWtRVVpTRktGd1VtbHhEOEVSd0dWeU1uRGhKempBaEJDWFVoZHgxdjNrQXFUcnd5Y2dqem1FTDJOQlRDa3I0S2xIdXc4NVZmQURWQm5PYzUxUUt0TTNDZEhXRUpzS1Zocjl3ZGxGalRkVjVvbjdDaUo4NDFYSVJxSzE1cXgxXzNGUXZLbERJNHRGdmxwSGJWU3poTFV1dVJDeGpkUE5qTXYzUmc0?oc=5)  \n\n---\n\n## Maintenance Management  \n\n**Predictive Maintenance, In‑Run Changes, and the Data Context Problem**  \nChromatography Online | 23 Dec 2026  \n\nThe article discusses challenges of integrating real‑time process changes into predictive‑maintenance models, emphasizing the need for contextual data to avoid false alerts.  \n\n*Why it matters:* Maintenance planners must ensure data pipelines capture operational context to maintain model accuracy.  \n\n[Read the original](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbjJXdUpMbmV4OWl6TlRoZTNCNlBIWENLTWJmQVcwT0pQclVvVGVQWHBUdnU4eWQ1VWQ1VF85MmI4U3F2S0stRG10STJ3ejFYcDRyNzhNSDJNeTBpU0xpb2Z5bHhReVJsb1c2QlhKVkNCTGRJTk9teVV3OHI1dkNDbDRFSHVXdkhyMzAxRXM3TWpaczhkR29XUFBHTFZrT0JIaklUS05hMUpBZmpV?oc=5)  \n\n**Amentum to Bring AI Predictive Maintenance to NGA Headquarters Under $630M NICS Contract**  \nGovCon Wire | 23 Dec 2026  \n\nAmentum will deploy AI‑based predictive‑maintenance solutions at the National Geospatial‑Intelligence Agency’s headquarters as part of a $630 M contract.  \n\n*Why it matters:* Demonstrates federal confidence in AI for large‑scale asset reliability, signaling market growth for similar contracts.  \n\n[Read the original](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnppejM4bU1ST2p0NXFETUFYVkJkOGhZM20wR2ItUEJ4Rm9fMWl0NnJVajliaEdQNVA5aFpuaE9Hd1VWYWRCSmJoam9BZFFWX0dzR3YxSjdMYkZGYnBlU1VqQzc0WUpTTXdQODQybEdLNHlydThOTXZlamg2YURxTzVPNFJieTk5Uk1BeGpSaFM?oc=5)  \n\n**J.P. McCurdy Electrical Services Updates Electrical Safety Guide With Preventive Maintenance Priorities for 2027**  \nGwinnett Daily Post | 21 Dec 2026  \n\nThe updated guide outlines new preventive‑maintenance checklists focused on arc‑flash protection, lockout/tagout compliance, and predictive testing of high‑risk equipment.  \n\n*Why it matters:* Provides a ready‑to‑use framework for electrical safety programs entering 2027.  \n\n[Read the original](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPcWwwLW1SRXZrQVU0U0N6Y3M5c0dzQlhza0RBNWpYeWVzMW1SaFg3VHpaRnZJbjAtQ1JOVWVkcURPVFA5Nms2ZVRLeGV4YnRMWVlzLUtWckktckRmbTdkdVNTT2t2aVBqOVdxWm1OUUplUXBjdHNyVVg1WXZyaVFLSUNLUjN0cFlwMnJUX05BRTVCUGJVdi1xV0lzbHo4V2RqNGlLX3VfeXROa1Y3OWo0TUdSelNxWTJVWmxNM24xTFFTUlBkV3ZScFoyUk82dTFHR0lrd2ZkTnBCLW00SjM5TEpSck9feWR5YjBRbHZSUi1lVFNNZ3VDRmw0YXVrTFdDOThtT1hYa1RIUXU3a0FuSTRHTHZBejFiOWd6TjN6YUppOGw5LVdJYXBSUWQ1d3lGQmYtUUthWkdsbHZIVVBYU0dfREthd1hZ?oc=5)  \n\n**Nine Essential Benefits of Using CMMS Software**  \nTwastia.io | 19 Dec 2026  \n\nThe piece enumerates CMMS advantages such as reduced unexpected downtime, better work‑order documentation, and improved asset availability.  \n\n*Why it matters:* Reinforces the business case for upgrading or adopting a CMMS in plants still reliant on spreadsheets.  \n\n[Read the original](https://twastia.io/cmms-software-maintenance-management-guide)  \n\n**Preventive Maintenance Software: How to Choose in India**  \nAffixcenter.com | 18 Dec 2026  \n\nThe guide warns that buying a CMMS without process change yields a “digital drawer,” and outlines six core functions to evaluate when selecting software.  \n\n*Why it matters:* Helps Indian maintenance leaders avoid common implementation pitfalls and align software with existing workflows.  \n\n[Read the original](https://affixcenter.com/blog/preventive-maintenance-software)  \n\n---\n\n## Reliability Engineering  \n\n**Machine Learning in Equipment Reliability: How Waites’ AI Was Trained on 13 Trillion Readings**  \nWaites.net | 21 Dec 2026  \n\nWaites describes training its reliability AI on 13 trillion sensor readings, showing that 89‑92 % of failures in their datasets are not age‑related, underscoring the value of condition‑based analytics.  \n\n*Why it matters:* Validates the shift from time‑based to data‑driven reliability programs across industries.  \n\n[Read the original](https://waites.net/blog/machine-learning-equipment-reliability)  \n\n**Five Tips to Make Machine Data Work for Manufacturers**  \nThe Manufacturer | 17 Dec 2026  \n\nThe article recommends adding vibration sensors, using industrial communication modules, and centralizing data to enable condition monitoring and early fault detection.  \n\n*Why it matters:* Offers actionable steps for manufacturers to translate raw sensor data into reliability improvements.  \n\n[Read the original](https://www.themanufacturer.com/articles/five-tips-to-make-machine-data-work-for-manufacturers)  \n\n**Prevent Maintenance‑Induced Failures: Practical Guide**  \nCryotos.com | 18 Dec 2026  \n\nThe guide explains how maintenance actions can unintentionally cause failures and advocates precision‑focused maintenance over high‑frequency schedules.  \n\n*Why it matters:* Encourages reliability engineers to redesign maintenance procedures to reduce induced failures.  \n\n[Read the original](https://www.cryotos.com/blog/prevent-maintenance-induced-failures)  \n\n**Maintenance Optimization: Strategies and Best Practices**  \nAugury.com | 17 Dec 2026  \n\nIt outlines a reliability‑centered approach: rank assets by criticality, match failure modes to appropriate tasks, and shift from run‑to‑failure to continuous monitoring where justified.  \n\n*Why it matters:* Provides a clear roadmap for prioritizing maintenance resources based on risk and failure patterns.  \n\n[Read the original](https://www.augury.com/blog/asset-care/maintenance-optimization)  \n\n---\n\n## Operations Management  \n\n**Airbus – Driving Operational Excellence in US Aerospace Manufacturing**  \nSigmetrix.com | 17 Dec 2026  \n\nAirbus SVP Daryl Taylor presented a “common operating system” that links purposeful automation, workforce development, and supplier collaboration to lift OEE and reduce waste.  \n\n*Why it matters:* Shows how a unified digital operating model can be scaled across complex aerospace production lines.  \n\n[Read the original](http://www.sigmetrix.com/blog/airbus-driving-operational-excellence-in-us-aerospace-manufacturing)  \n\n**Chris Clevenger’s Amazon #1 Best Seller Addresses Recurring Operational Failures Across Industries**  \nIssueWire | 18 Dec 2026  \n\nThe book follows a plant manager using the 3P Diagnostic System to eliminate structural causes of repeat failures, emphasizing systematic problem‑solving over short‑term pressure.  \n\n*Why it matters:* Offers a proven framework that facilities and plant managers can adopt to break cycles of recurring downtime.  \n\n[Read the original](https://www.issuewire.com/chris-clevengers-amazon-1-best-seller-addresses-recurring-operational-failures-across-industries-1884914907995794)  \n\n**Operational Excellence Practices and Energy Performance Control in Dairy Processing: A Case Study and Assessment Framework**  \nE3S‑Conferences.org | 17 Dec 2026  \n\nA Moroccan dairy plant’s study links standardisation, visual management, and autonomous maintenance to measurable energy‑efficiency gains.  \n\n*Why it matters:* Demonstrates how classic OE tools can directly improve energy performance, a growing KPI for sustainability‑focused operations.  \n\n[Read the original](https://www.e3s-conferences.org/articles/e3sconf/pdf/2026/85/e3sconf_icegc2026_00113.pdf)  \n\n---\n\n## Physical Asset Management  \n\n**COSOL Surges Over 25 % as Asset Management Technology Remains Its Core Focus**  \nKalkine.com.au | 21 Dec 2026  \n\nCOSOL’s share price jump reflects strong demand for its software and services that provide condition, usage, and performance data for asset‑intensive sectors.  \n\n*Why it matters:* Signals market confidence in integrated asset‑management platforms and may spur further investment in similar solutions.  \n\n[Read the original](https://kalkine.com.au/news/small-cap-stocks/cosol-asxcos-surges-over-25-as-asset-management-technology-remains-its-core-focus)  \n\n**SIMATIC PCS 7 Asset Management: Maintenance Station Guide**  \nIndustrial Monitor Direct | 19 Dec 2026  \n\nThe guide explains how PCS 7 embeds lifecycle‑management functions within the DCS, allowing operators to perform maintenance tasks without a separate EAM system.  \n\n*Why it matters:* Offers a practical path for plants to consolidate control and asset‑management functions, reducing system complexity.  \n\n[Read the original](https://industrialmonitordirect.com/blogs/knowledgebase/simatic-pcs-7-asset-management-maintenance-station-configuration)  \n\n---\n\n## Themes  \n\n**Interpretation:** AI‑enabled analytics are rapidly becoming mainstream in FM and maintenance, as shown by Archibus’s natural‑language assistant (1), Amentum’s $630 M AI contract (4), and JLL’s industry‑wide adoption survey (6). Simultaneously, reliability professionals are emphasizing data‑driven condition monitoring (8, 14) and the need to avoid maintenance‑induced failures (22, 28). Together, these sources suggest a convergence toward integrated, AI‑supported reliability and operations strategies across the asset lifecycle.\n\n---\n\n## Thin coverage  \n\n*Physical Asset Management* – only two substantive items; the rest were vendor‑centric or generic guides.  \n\n---\n\n## Excluded  \n\n- Item 5 – vendor‑focused CMMS product description.  \n- Item 12 – Instagram marketing post, not news.  \n- Item 16 – university dean profile, not industry development.  \n- Item 18 – vendor‑centric EAM supplier ranking.  \n- Item 19 – product guide (included as technical insight).  \n- Item 21 – headline only with no extract; retained as headline‑only per rules.  \n- Item 24 – job posting.  \n- Item 25 – generic AMS description, not news.  \n- Item 26 – development guide, not news.  \n- Item 27 – Instagram post, marketing.  \n- Item 28 – included (relevant).  \n- Item 29 – included (relevant).  \n- Item 30 – included (relevant).",
+   "published_at": "2026-12-25",
+   "built_at": "2026-12-25T06:26:11+00:00",
+   "markdown": "# IMA Daily Intelligence Brief  \n**25 December 2026**\n\n## At a glance  \nAI‑driven predictive and prescriptive maintenance is moving from pilot projects to mainstream practice across rail, manufacturing and facilities, as vendors and consultants publish new guidance and case evidence. At the same time, the market for enterprise asset management (EAM) and building‑services software is expanding, reflected in strong earnings from a Japanese facilities operator and fresh analyst commentary on the value of the installed‑base.\n\n## Reliability Engineering  \n\n**The Future of Rolling Stock Reliability: How Data and AI Are…**  \nganymedesolutions.co.uk | 22 Dec 2026  \n\nThe article explains how reliability‑centred maintenance (RCM) combined with remote condition monitoring, predictive analytics and AI can flag faults before they cause service disruption.  \n\n*Why it matters:* Rail reliability engineers can start integrating AI‑based fault detection into existing RCM programmes to reduce unscheduled downtime.  \n\n[Read the original](https://www.ganymedesolutions.co.uk/insights/articles/the-future-of-rolling-stock-reliability-how-data-and-ai-are-changing-fleet-performance)  \n\n**Prescriptive Maintenance: How It Works, Benefits, Examples**  \narchetypeai.io | 18 Dec 2026  \n\nPrescriptive maintenance builds on predictive data by adding context and automated work‑order recommendations, targeting complex, high‑cost equipment where a wrong decision is expensive.  \n\n*Why it matters:* Reliability teams can move from “what might fail” to “what should be done now,” improving decision speed and reducing costly errors.  \n\n[Read the original](https://www.archetypeai.io/guides/prescriptive-maintenance)  \n\n## Maintenance Management  \n\n**Predictive vs Preventive Maintenance: Key Differences Explained**  \nheavyvehicleinspection.com | 22 Dec 2026  \n\nA side‑by‑side table contrasts trigger mechanisms, upfront costs, data needs and skill requirements for preventive (schedule‑based) and predictive (sensor‑based) approaches.  \n\n*Why it matters:* Managers can quickly assess whether their asset mix justifies the higher sensor investment needed for true predictive maintenance.  \n\n[Read the original](https://heavyvehicleinspection.com/blog/post/predictive-vs-preventive-honest-take)  \n\n**Industrial IoT for Manufacturing: Predictive Maintenance**  \nnetmoregroup.com | 19 Dec 2026  \n\nReal‑time monitoring of vibration, temperature, pressure and utility consumption is shown to cut unplanned downtime, extend equipment life and deliver rapid ROI.  \n\n*Why it matters:* Plant engineers have concrete evidence that adding IoT sensors can deliver measurable reliability gains and energy savings.  \n\n[Read the original](https://netmoregroup.com/iot-industrial-manufacturing)  \n\n**AI for Industry — Manufacturing AI**  \ndev.to | 18 Dec 2026  \n\nThe piece outlines how machine‑learning models trained on historical maintenance records and live sensor streams can estimate remaining useful life and optimise scheduling.  \n\n*Why it matters:* Maintenance planners can adopt AI‑based RUL forecasts to fine‑tune work orders and improve asset utilisation.  \n\n[Read the original](https://dev.to/richard_minsoogo/ai-for-industry-ch04-manufacturing-ai-en-4ia0)  \n\n## Facilities Management  \n\n**Building Insights**  \njohnsoncontrols.co.id | 22 Dec 2026  \n\nJohnson Controls’ 2026 AI survey shows manufacturers using AI to boost predictive maintenance, energy optimisation and workflow automation in complex facilities.  \n\n*Why it matters:* Facilities directors can benchmark their AI adoption against industry peers and justify further investment in smart building tools.  \n\n[Read the original](https://www.johnsoncontrols.co.id/building-insights)  \n\n**Nihon Kanri Holdings FY2026 Q2 Earnings Call**  \nfinance.biggo.com | 22 Dec 2026  \n\nThe building‑management and operations segment reported a 7.4 % revenue increase to ¥48.5 bn and a 7.8 % profit rise, indicating robust demand for facilities services.  \n\n*Why it matters:* The financial strength of a major FM operator signals a healthy market for facilities‑software and service contracts.  \n\n[Read the original](https://finance.biggo.com/news/JP_9347.T_2026-11-26)  \n\n## Physical Asset Management  \n\n**Best EAM Software for Plant Spare Parts Planning**  \nhavensightconsulting.com | 21 Dec 2026  \n\nThe article compares leading EAM platforms, highlighting the risk of “spare‑part invisibility” when inventory data and work‑order systems are not fully integrated.  \n\n*Why it matters:* Asset managers can evaluate EAM tools that ensure spare‑part availability, reducing hidden downtime.  \n\n[Read the original](https://www.havensightconsulting.com/blog/best-eam-software-plant-spare-parts-planning)  \n\n**The Hidden Growth Opportunity in Industrial Asset Management**  \nibtimes.co.uk | 18 Dec 2026  \n\nAnalyst commentary stresses that many manufacturers lack visibility into installed equipment and service needs, presenting a growth avenue for asset‑management solutions.  \n\n*Why it matters:* Companies can capture new revenue by offering lifecycle services and software that map the installed base.  \n\n[Read the original](https://www.ibtimes.co.uk/industrial-manufacturers-installed-equipment-data-1839597)  \n\n## Operations Management  \n\n**Manufacturing Operations Management Execution Systems**  \narcweb.com | 18 Dec 2026  \n\nARC Advisory Group outlines next‑generation MES that link process improvements, maintenance spending rationalisation and real‑time decision support across complex plant hierarchies.  \n\n*Why it matters:* Operations leaders can adopt integrated MES to coordinate maintenance, production and cost‑control activities more effectively.  \n\n[Read the original](https://www.arcweb.com/technologies/manufacturing-operations-management)  \n\n## Themes  \n\n**Interpretation:** AI‑enabled predictive and prescriptive maintenance is gaining traction across multiple sectors (Sources 4, 13, 17, 20). The convergence of sensor data, machine‑learning models and workflow automation is prompting both reliability engineers and facilities managers to upgrade their maintenance strategies.  \n\n**Interpretation:** The asset‑management market is expanding, driven by stronger financial performance of FM operators ([finance.biggo.com](https://finance.biggo.com/news/JP_9347.T_2026-11-26)) and analyst recognition of untapped installed‑base services ([ibtimes.co.uk](https://www.ibtimes.co.uk/industrial-manufacturers-installed-equipment-data-1839597)). Demand for integrated EAM/EAM‑MES solutions is rising (Sources 10, 21).  \n\n## Thin coverage  \nNone – all core topics received at least one relevant development.\n\n## Excluded  \n\n- 1 – Personal consultant profile, not industry news.  \n- 2 – Vendor product announcement (Archibus AI assistant).  \n- 3 – Local preventive‑maintenance rollout for CPR machines; limited broader relevance.  \n- 5 – Vendor‑focused FAQ comparison, marketing‑oriented.  \n- 6 – Consultancy service promotion, not independent news.  \n- 8 – Job posting, not a development.  \n- 11 – Checklist guide, not news.  \n- 12 – Vendor case study, promotional.  \n- 15 – Manpower‑supply guide, not news.  \n- 16 – Job posting, not a development.  \n- 18 – Vendor sensor solution description, marketing.  \n- 19 – Vendor‑centric software comparison, promotional.",
    "model": "groq:openai/gpt-oss-120b",
    "citations_ok": true,
    "sources": [
     {
      "n": 1,
-     "title": "Eptura Delivers New Era of Operational Intelligence in High-Growth Archibus Platform",
-     "publisher": "finance.yahoo.com",
-     "url": "https://finance.yahoo.com/technology/ai/articles/eptura-delivers-era-operational-intelligence-120000561.html",
-     "published_at": "2026-12-22"
+     "title": "Andreas Ederer, Senior Reliability Consultant | Condition Monitoring & Predictive Maintenance auf www.freelancermap.de",
+     "publisher": "freelancermap.de",
+     "url": "https://www.freelancermap.de/profil/senior-reliability-consultant-condition-monitoring-und-predictive-maintenance",
+     "published_at": "2026-12-23"
     },
     {
      "n": 2,
-     "title": "FacilitiesNet: Contact Information, Journalists, and Overview | Muck Rack",
-     "publisher": "muckrack.com",
-     "url": "https://muckrack.com/media-outlet/facilitiesnet",
-     "published_at": "2026-12-22"
+     "title": "Eptura Delivers New Era of Operational Intelligence in High-Growth Archibus Platform | Eptura",
+     "publisher": "eptura.com",
+     "url": "https://eptura.com/news/archibus-facility-ai-innovations-december-2026",
+     "published_at": "2026-12-23"
     },
     {
      "n": 3,
-     "title": "Predictive Maintenance, In-Run Changes, and the Data Context Problem - Chromatography Online",
+     "title": "Fayette County EMA gets preventive maintenance checks on all mechanical CPR machines - KWWL",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbjJXdUpMbmV4OWl6TlRoZTNCNlBIWENLTWJmQVcwT0pQclVvVGVQWHBUdnU4eWQ1VWQ1VF85MmI4U3F2S0stRG10STJ3ejFYcDRyNzhNSDJNeTBpU0xpb2Z5bHhReVJsb1c2QlhKVkNCTGRJTk9teVV3OHI1dkNDbDRFSHVXdkhyMzAxRXM3TWpaczhkR29XUFBHTFZrT0JIaklUS05hMUpBZmpV?oc=5",
-     "published_at": "2026-12-23"
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM3FPcVR1TmVVUW9hN2JSTXdhMVdnYUlOaVdpdzNnNGNtczBjVzIyNVYzem5pQkt4bGJFNUpGUDRWWmxjUU5idThqM3ZIeGF2THFaYURXR1hkMlpnckpYOVNUX2tlVy1RLXE5bHc0aHJSUlZ1SFJYdDRERTVnWEZLQmYwcDNBZ2J6TzhtT2FUbFd3S3dvSk8weEZDUEhPUFNya0JjT21nWjF5NTZ1WFMwYWtoTEw1NVhXazRDMTRVdVo3WmI4SjF0dTZyNXRrRFd3NnQ1N3lVLU1QVENpNDMzNUdBdDZubG1jZno3SHF6NDdGQQ?oc=5",
+     "published_at": "2026-12-24"
     },
     {
      "n": 4,
-     "title": "Amentum to Bring AI Predictive Maintenance to NGA Headquarters Under $630M NICS Contract - GovCon Wire",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnppejM4bU1ST2p0NXFETUFYVkJkOGhZM20wR2ItUEJ4Rm9fMWl0NnJVajliaEdQNVA5aFpuaE9Hd1VWYWRCSmJoam9BZFFWX0dzR3YxSjdMYkZGYnBlU1VqQzc0WUpTTXdQODQybEdLNHlydThOTXZlamg2YURxTzVPNFJieTk5Uk1BeGpSaFM?oc=5",
-     "published_at": "2026-12-23"
+     "title": "The Future of Rolling Stock Reliability: How Data and AI Are…",
+     "publisher": "ganymedesolutions.co.uk",
+     "url": "https://www.ganymedesolutions.co.uk/insights/articles/the-future-of-rolling-stock-reliability-how-data-and-ai-are-changing-fleet-performance",
+     "published_at": "2026-12-22"
     },
     {
      "n": 5,
-     "title": "Manufacturing Maintenance Software | MPACT CMMS by MPulse",
-     "publisher": "mpulsesoftware.com",
-     "url": "https://mpulsesoftware.com/about-us/industries/manufacturing-maintenance-software",
-     "published_at": "2026-12-21"
+     "title": "Predictive Maintenance FAQ: Questions Buyers Ask | Groundup.ai",
+     "publisher": "groundup.ai",
+     "url": "https://groundup.ai/resources/blog/predictive-maintenance-faq",
+     "published_at": "2026-12-22"
     },
     {
      "n": 6,
-     "title": "AI Set to Reshape Facilities Management as Skills Gap Widens, says JLL - builtenvironmentme.com",
-     "publisher": "builtenvironmentme.com",
-     "url": "https://www.builtenvironmentme.com/ai-set-to-reshape-facilities-management-as-skills-gap-widens-says-jll",
-     "published_at": "2026-12-21"
+     "title": "D&V Business Consulting Highlights Operational Excellence",
+     "publisher": "openpr.com",
+     "url": "https://www.openpr.com/news/4722983/d-v-business-consulting-highlights-operational-excellence",
+     "published_at": "2026-12-23"
     },
     {
      "n": 7,
-     "title": "Reliability Engineer II Job Details | Amrize",
-     "publisher": "careers.amrize.com",
-     "url": "https://careers.amrize.com/job/Florence-Reliability-Engineer-II-CO-81226/1440906300",
-     "published_at": "2026-12-20"
+     "title": "Predictive vs Preventive Maintenance: Key Differences Explained",
+     "publisher": "heavyvehicleinspection.com",
+     "url": "https://heavyvehicleinspection.com/blog/post/predictive-vs-preventive-honest-take",
+     "published_at": "2026-12-22"
     },
     {
      "n": 8,
-     "title": "Waites' AI Trained on 13T Readings | ML in Equipment Reliability",
-     "publisher": "waites.net",
-     "url": "https://waites.net/blog/machine-learning-equipment-reliability",
-     "published_at": "2026-12-21"
+     "title": "Manager - ILS Reliability Engineering - Tallgrass Energy - Cheyenne, WY | Ladders",
+     "publisher": "theladders.com",
+     "url": "https://www.theladders.com/job/manager-ils-reliability-engineering-tallgrassenergy-cheyenne-wy_90450867",
+     "published_at": "2026-12-22"
     },
     {
      "n": 9,
-     "title": "Pavol Kocis, Interim Manufacturing Executive | Plant Director | Transformation Leader on www.freelancermap.com",
-     "publisher": "freelancermap.com",
-     "url": "https://www.freelancermap.com/profile/interim-manufacturing-executive-plant-director-transformation-leader",
-     "published_at": "2026-12-20"
+     "title": "Building Insights | Johnson Controls",
+     "publisher": "johnsoncontrols.co.id",
+     "url": "https://www.johnsoncontrols.co.id/building-insights",
+     "published_at": "2026-12-22"
     },
     {
      "n": 10,
-     "title": "Sigonella: new Base Operations Support (BOS) contract - Impresa Pizzarotti & C. S.p.A.",
-     "publisher": "pizzarotti.it",
-     "url": "https://www.pizzarotti.it/en/sigonella-new-base-operations-support-bos-contract",
+     "title": "Best EAM Software for Plant Spare Parts Planning | Havensight",
+     "publisher": "havensightconsulting.com",
+     "url": "https://www.havensightconsulting.com/blog/best-eam-software-plant-spare-parts-planning",
      "published_at": "2026-12-21"
     },
     {
      "n": 11,
-     "title": "Leonardo Dentone, Operations Consultant - Operational Excellence, Manufacturing Digitalization & Industrial AI on www.freelancermap.com",
-     "publisher": "freelancermap.com",
-     "url": "https://www.freelancermap.com/profile/operations-consultant-operational-excellence-manufacturing-digitalization-und-industrial-ai",
-     "published_at": "2026-12-20"
+     "title": "Daily & Weekly Facilities Management Checklist | Facilitron",
+     "publisher": "facilitron.com",
+     "url": "https://www.facilitron.com/resources/toolkit/facilities-management-checklist",
+     "published_at": "2026-12-21"
     },
     {
      "n": 12,
-     "title": "Agatechnik on Instagram: \"Building Management (BMS) and Facilities Management (FMS) solve two sides of the same challenge. - B…\"",
-     "publisher": "instagram.com",
-     "url": "https://www.instagram.com/p/DhKAFZ2hD8l",
+     "title": "Productoo | Case study – Eaton",
+     "publisher": "productoo.com",
+     "url": "https://www.productoo.com/articles/eaton",
      "published_at": "2026-12-20"
     },
     {
      "n": 13,
-     "title": "J.P. McCurdy Electrical Services, Inc. Updates Electrical Safety Guide With Preventive Maintenance Priorities for 2027 - Gwinnett Daily Post",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPcWwwLW1SRXZrQVU0U0N6Y3M5c0dzQlhza0RBNWpYeWVzMW1SaFg3VHpaRnZJbjAtQ1JOVWVkcURPVFA5Nms2ZVRLeGV4YnRMWVlzLUtWckktckRmbTdkdVNTT2t2aVBqOVdxWm1OUUplUXBjdHNyVVg1WXZyaVFLSUNLUjN0cFlwMnJUX05BRTVCUGJVdi1xV0lzbHo4V2RqNGlLX3VfeXROa1Y3OWo0TUdSelNxWTJVWmxNM24xTFFTUlBkV3ZScFoyUk82dTFHR0lrd2ZkTnBCLW00SjM5TEpSck9feWR5YjBRbHZSUi1lVFNNZ3VDRmw0YXVrTFdDOThtT1hYa1RIUXU3a0FuSTRHTHZBejFiOWd6TjN6YUppOGw5LVdJYXBSUWQ1d3lGQmYtUUthWkdsbHZIVVBYU0dfREthd1hZ?oc=5",
-     "published_at": "2026-12-21"
+     "title": "Industrial IoT for Manufacturing: Predictive Maintenance",
+     "publisher": "netmoregroup.com",
+     "url": "https://netmoregroup.com/iot-industrial-manufacturing",
+     "published_at": "2026-12-19"
     },
     {
      "n": 14,
-     "title": "Five tips to make machine data work for manufacturers",
-     "publisher": "The Manufacturer",
-     "url": "https://www.themanufacturer.com/articles/five-tips-to-make-machine-data-work-for-manufacturers",
-     "published_at": "2026-12-17"
+     "title": "【Nihon Kanri Holdings FY2026 Q2 Earnings Call】Revenue Up 8.8%, Operating Profit Up 16.9%; Price Revisions and Spec Changes Lift Margin to 30.9%, Full-Year Plan Unchanged — BigGo Finance",
+     "publisher": "finance.biggo.com",
+     "url": "https://finance.biggo.com/news/JP_9347.T_2026-11-26",
+     "published_at": "2026-12-22"
     },
     {
      "n": 15,
-     "title": "CMMS software: 9 Essential Benefits for Maintenance",
-     "publisher": "twastia.io",
-     "url": "https://twastia.io/cmms-software-maintenance-management-guide",
+     "title": "Facility Management Manpower Supply: A Complete Guide",
+     "publisher": "ajeets.com",
+     "url": "https://www.ajeets.com/blogs/facility-management-manpower-supply",
      "published_at": "2026-12-19"
     },
     {
      "n": 16,
-     "title": "Executive Dean, School of Engineering | Malawi University of Business and Applied Sciences",
-     "publisher": "mubas.ac.mw",
-     "url": "https://www.mubas.ac.mw/about/office/executive-dean-school-of-engineering/officer",
+     "title": "Utilities Transmission & Distribution Enterprise Asset Management Senior Manager - Accenture - San Francisco, CA | Ladders",
+     "publisher": "theladders.com",
+     "url": "https://www.theladders.com/job/utilities-transmission-distribution-enterprise-asset-management-senior-manager-accenture-san-francisco-ca_90408405",
      "published_at": "2026-12-19"
     },
     {
      "n": 17,
-     "title": "Preventive Maintenance Software: How to Choose in India",
-     "publisher": "affixcenter.com",
-     "url": "https://affixcenter.com/blog/preventive-maintenance-software",
+     "title": "AI for Industry — Ch.04: Manufacturing AI [EN] - DEV Community",
+     "publisher": "dev.to",
+     "url": "https://dev.to/richard_minsoogo/ai-for-industry-ch04-manufacturing-ai-en-4ia0",
      "published_at": "2026-12-18"
     },
     {
      "n": 18,
-     "title": "Best Enterprise Asset Management Software Suppliers 2027",
-     "publisher": "rfp.wiki",
-     "url": "https://www.rfp.wiki/specialty-industries/manufacturing/enterprise-asset-management-software",
+     "title": "Smart Building Sensors & Facilities Management | Meshed",
+     "publisher": "meshed.network",
+     "url": "https://www.meshed.network/solutions/facilities-management",
      "published_at": "2026-12-19"
     },
     {
      "n": 19,
-     "title": "SIMATIC PCS 7 Asset Management: Maintenance Station Guide | IMD",
-     "publisher": "industrialmonitordirect.com",
-     "url": "https://industrialmonitordirect.com/blogs/knowledgebase/simatic-pcs-7-asset-management-maintenance-station-configuration",
-     "published_at": "2026-12-19"
+     "title": "Biomedical CMMS Software: 5 Options",
+     "publisher": "octopus-itsm.com",
+     "url": "https://www.octopus-itsm.com/en/blog/biomedical-cmms-software-options",
+     "published_at": "2026-12-18"
     },
     {
      "n": 20,
-     "title": "COSOL (ASX:COS) Surges Over 25% as Asset Management Technology Remains Its Core Focus",
-     "publisher": "kalkine.com.au",
-     "url": "https://kalkine.com.au/news/small-cap-stocks/cosol-asxcos-surges-over-25-as-asset-management-technology-remains-its-core-focus",
-     "published_at": "2026-12-21"
+     "title": "Prescriptive Maintenance: How It Works, Benefits, Examples",
+     "publisher": "archetypeai.io",
+     "url": "https://www.archetypeai.io/guides/prescriptive-maintenance",
+     "published_at": "2026-12-18"
     },
     {
      "n": 21,
-     "title": "Base development and facilities management - hometownsource.com",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOa01rcmowMjg2S283bG5QY3B5NEJQSy13WFBCUmsyOGFYdEd2TldCQUpTTmZKZVFIZ3BwMWtRVVpTRktGd1VtbHhEOEVSd0dWeU1uRGhKempBaEJDWFVoZHgxdjNrQXFUcnd5Y2dqem1FTDJOQlRDa3I0S2xIdXc4NVZmQURWQm5PYzUxUUt0TTNDZEhXRUpzS1Zocjl3ZGxGalRkVjVvbjdDaUo4NDFYSVJxSzE1cXgxXzNGUXZLbERJNHRGdmxwSGJWU3poTFV1dVJDeGpkUE5qTXYzUmc0?oc=5",
-     "published_at": "2026-12-21"
+     "title": "Manufacturing Operations Management Execution Systems | ARC Advisory Group",
+     "publisher": "arcweb.com",
+     "url": "https://www.arcweb.com/technologies/manufacturing-operations-management",
+     "published_at": "2026-12-18"
     },
     {
      "n": 22,
-     "title": "Prevent Maintenance-Induced Failures: Practical Guide",
-     "publisher": "cryotos.com",
-     "url": "https://www.cryotos.com/blog/prevent-maintenance-induced-failures",
+     "title": "The Hidden Growth Opportunity in Industrial Asset Management | IBTimes UK",
+     "publisher": "ibtimes.co.uk",
+     "url": "https://www.ibtimes.co.uk/industrial-manufacturers-installed-equipment-data-1839597",
      "published_at": "2026-12-18"
-    },
-    {
-     "n": 23,
-     "title": "Airbus - Driving Operational Excellence in US Aerospace Manufacturing",
-     "publisher": "sigmetrix.com",
-     "url": "http://www.sigmetrix.com/blog/airbus-driving-operational-excellence-in-us-aerospace-manufacturing",
-     "published_at": "2026-12-17"
-    },
-    {
-     "n": 24,
-     "title": "Digital Operational Excellence Sr. Specialist – Myerstown | Bayer Ura",
-     "publisher": "jobs.bayer.com",
-     "url": "https://jobs.bayer.com/fi/digital-operational-excellence-sr-specialist/job/JR10000313",
-     "published_at": "2026-12-17"
-    },
-    {
-     "n": 25,
-     "title": "Asset Management System",
-     "publisher": "narrativegoldmine.com",
-     "url": "https://narrativegoldmine.com/notes/pages/Asset-Management-System",
-     "published_at": "2026-12-18"
-    },
-    {
-     "n": 26,
-     "title": "Custom Facility Management Software Development: A Complete Guide",
-     "publisher": "huggingface.co",
-     "url": "https://huggingface.co/blog/citrusbug/custom-facility-management-software-development",
-     "published_at": "2026-12-17"
-    },
-    {
-     "n": 27,
-     "title": "Amr Habib - Asset Integrity Expert on Instagram: \"The Hidden Cost of Poor Asset Integrity Management Poor asset integrity rarely fails with a single r…\"",
-     "publisher": "instagram.com",
-     "url": "https://www.instagram.com/p/DhKexW2BVJZ",
-     "published_at": "2026-12-20"
-    },
-    {
-     "n": 28,
-     "title": "Maintenance Optimization: Strategies and Best Practices",
-     "publisher": "augury.com",
-     "url": "https://www.augury.com/blog/asset-care/maintenance-optimization",
-     "published_at": "2026-12-17"
-    },
-    {
-     "n": 29,
-     "title": "Chris Clevenger's Amazon #1 Best Seller Addresses Recurring Operational Failures Across Industries - IssueWire",
-     "publisher": "issuewire.com",
-     "url": "https://www.issuewire.com/chris-clevengers-amazon-1-best-seller-addresses-recurring-operational-failures-across-industries-1884914907995794",
-     "published_at": "2026-12-18"
-    },
-    {
-     "n": 30,
-     "title": "Operational excellence practices and energy performance control in dairy processing: A case study and assessment framework",
-     "publisher": "e3s-conferences.org",
-     "url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2026/85/e3sconf_icegc2026_00113.pdf",
-     "published_at": "2026-12-17"
     }
    ]
   }
