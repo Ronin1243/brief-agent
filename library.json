@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-24T06:25:46+00:00",
+ "built_at": "2026-12-25T06:26:13+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -373,11 +373,30 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-025-08084-1/MediaObjects/41598_2025_8084_Fig1_HTML.png",
-    "source": "og",
-    "credit": "Image: nature.com",
-    "credit_url": "https://www.nature.com/articles/s41598-025-08084-1",
-    "alt": "Explainable ML framework for railway predictive maintenance"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jianshui_-_MengBao_Railway_tracks_-_P1370467.JPG",
+    "source": "stock",
+    "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57465323",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Jianshui - MengBao Railway tracks - P1370467",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Victoria_Esplanade_playground_and_railway_track.jpg",
+      "source": "stock",
+      "credit": "Photo: Jonathan Harker, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=85393007",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Victoria Esplanade playground and railway track"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Wadi_Rum_railway_track%2C_Hejaz_railway%2C_Jordan.jpg",
+      "source": "stock",
+      "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=83485729",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Wadi Rum railway track, Hejaz railway, Jordan"
+     }
+    ]
    },
    "status": "published",
    "organisation": "metro operator of Porto, Portugal",
