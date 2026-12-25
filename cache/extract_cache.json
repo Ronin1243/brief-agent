@@ -12835,5 +12835,79 @@
   "model": "groq:openai/gpt-oss-120b",
   "at": "2026-12-24T06:23:24+00:00",
   "html_date": ""
+ },
+ "spravazeleznic.cz/documents/50007830/188149360/press+release+to+download/58a216a8-1146-49cd-bcaf-f9b04dc93743": {
+  "data": {
+   "kind": "news",
+   "reason": "Not a case study because it describes multiple projects without a single defined problem, solution and measured outcome.",
+   "organisation": "Správa železnic",
+   "partners": [],
+   "country": "Czech Republic",
+   "asset": null,
+   "technologies": [
+    "ETCS"
+   ],
+   "title": "Press release",
+   "standfirst": "Year 2026: Construction begins on longest section of railway to the airport, as well as the line to Bavaria",
+   "context": "Správa železnic outlines upcoming construction, modernization and preparation activities for railway projects in 2026, including the Prague‑Airport‑Kladno line and the high‑speed connection to Bavaria.",
+   "challenge": null,
+   "approach": "Správa železnic obtained final permits, began construction of new sections, started geological surveys and prepared tenders for further works across the network.",
+   "lessons": null,
+   "outcome_quote": "Since its introduction in January, more than half a million trains have travelled nearly 40 million kilometres on the main corridors under exclusive operation of the ETCS safety system.",
+   "results": [
+    {
+     "value": "more than half a million trains have travelled nearly 40 million kilometres",
+     "label": "ETCS usage",
+     "quote": "Since its introduction in January, more than half a million trains have travelled nearly 40 million kilometres on the main corridors under exclusive operation of the ETCS safety system."
+    },
+    {
+     "value": "up to 200 km/h",
+     "label": "Pendolino speed record",
+     "quote": "At the beginning of September, Pendolino trains reached speeds of up to 200 km/h for the first time ever on the railway line from Prague to České Budějovice."
+    }
+   ],
+   "published_date": "2025-12-18",
+   "published_date_quote": "18 December 2025",
+   "project_year": "2026",
+   "publisher_type": "operator"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-25T06:23:21+00:00"
+ },
+ "arxiv.org/pdf/2508.05388": {
+  "data": {
+   "kind": "other",
+   "reason": "Not a case study: lacks a named organisation that performed the work",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "An Explainable Machine Learning Framework for Railway Predictive Maintenance",
+   "standfirst": "A real‑time data‑driven predictive maintenance solution using sensor streams from the Metro operator of Porto, achieving over 98 % F‑measure and 99 % accuracy.",
+   "context": "Public transportation generates large volumes of sensor data that, if analyzed adequately, can help anticipate failures and initiate maintenance actions, enhancing quality and productivity.",
+   "challenge": "Many predictive maintenance models are opaque and lack interpretability, making it difficult for decision‑makers to understand the reasoning behind fault predictions.",
+   "approach": "The authors implemented an online processing pipeline comprising sample pre‑processing, incremental classification with machine‑learning models, and an explainability module, and evaluated it on the MetroPT data set from the metro operator of Porto, Portugal.",
+   "lessons": null,
+   "outcome_quote": "The results are above 98 % for F-measure and 99 % for accuracy.",
+   "results": [
+    {
+     "value": "98 %",
+     "label": "F‑measure",
+     "quote": "The results are above 98 % for F-measure and 99 % for accuracy."
+    },
+    {
+     "value": "99 %",
+     "label": "accuracy",
+     "quote": "The results are above 98 % for F-measure and 99 % for accuracy."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": "7 Aug 2025",
+   "project_year": null,
+   "publisher_type": "other"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-25T06:23:28+00:00"
  }
 }
