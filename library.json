@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-25T06:26:13+00:00",
+ "built_at": "2026-12-26T06:19:54+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -4171,6 +4171,98 @@
    "score_reason": "Consultant-reported | 0 verified result(s) | 2026 | topic 1.00"
   },
   {
+   "id": "cs-nd-rete-ferroviaria-ita-rfi-deploys-ai-drones-and-robots-for-mon",
+   "slug": "cs-nd-rete-ferroviaria-ita-rfi-deploys-ai-drones-and-robots-for-mon",
+   "type": "case_study",
+   "subtype": null,
+   "title": "RFI deploys AI, drones and robots for monitoring",
+   "standfirst": "RFI expands its monitoring suite with AI‑driven defect detection, drones and autonomous vehicles to shift from periodic to predictive maintenance.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "IT",
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/01708jfSanta_Mesa_PNR_Station_Pandacan_Railway_tracks_Bridges_Manilafvf_10.jpg",
+    "source": "stock",
+    "credit": "Photo: Judgefloro, Public domain",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=58346869",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "alt": "01708jfSanta Mesa PNR Station Pandacan Railway tracks Bridges Manilafvf 10",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Usambara_Railway_tracks.jpg",
+      "source": "stock",
+      "credit": "Photo: Jarod Burns, CC BY-SA 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=42368077",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt": "Usambara Railway tracks"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Folkestone%2C_Leas_Cliff_Funicular_railway%2C_tracks_and_lifts.jpg",
+      "source": "stock",
+      "credit": "Photo: Paul Bissegger, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=65385514",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Folkestone, Leas Cliff Funicular railway, tracks and lifts"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Rete Ferroviaria Italiana",
+   "partners": [
+    "Aisico",
+    "DJI",
+    "Tesmec",
+    "Sniap",
+    "Fondazione Bruno Kessler"
+   ],
+   "asset": "railway network",
+   "technologies": [
+    "AI",
+    "drones",
+    "autonomous vehicles",
+    "robotics",
+    "laser navigation",
+    "augmented reality"
+   ],
+   "context": "Rete Ferroviaria Italiana (RFI) is modernising its infrastructure monitoring by moving from periodic inspections to data‑driven, real‑time diagnostics across its 16 800 km network.",
+   "challenge": "The need to improve safety, cut costs and increase operational efficiency required a shift to predictive maintenance and better inspection methods for bridges, tunnels and other assets.",
+   "approach": "RFI introduced AI‑powered defect detection, expanded its drone fleet, deployed autonomous inspection trains and ground robots, and created the IODA data platform to collect and analyse inspection data.",
+   "lessons": null,
+   "outcome_quote": "approximately 5 500 bridge spans across the national railway network have already been inspected.",
+   "results": [
+    {
+     "value": "5 500",
+     "label": "bridge spans inspected",
+     "quote": "approximately 5 500 bridge spans across the national railway network have already been inspected.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.railwaygazette.com/in-depth/italy-rfi-deploys-ai-drones-and-robots-as-part-of-monitoring-suite-expansion/70353.article",
+   "publisher": "Railway Gazette International",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Italy: RFI deploys AI, drones and robots as part of monitoring suite expansion - Railway Gazette International",
+     "publisher": "Railway Gazette International",
+     "url": "https://www.railwaygazette.com/in-depth/italy-rfi-deploys-ai-drones-and-robots-as-part-of-monitoring-suite-expansion/70353.article",
+     "published_at": null,
+     "accessed_at": "2026-12-26",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.493,
+   "score_reason": "Independent press | 1 verified result(s) | year not stated | topic 1.00"
+  },
+  {
    "id": "cs-2026-mosdorfer-rail-ltd-tensorex-sense-installed-on-sheffield-su",
    "slug": "cs-2026-mosdorfer-rail-ltd-tensorex-sense-installed-on-sheffield-su",
    "type": "case_study",
@@ -6191,6 +6283,67 @@
    "extracted_by": "groq:openai/gpt-oss-120b",
    "score": 0.377,
    "score_reason": "Vendor-reported | 2 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "cs-2025-belvoir-rail-railway-200-case-study-belvoir-rail",
+   "slug": "cs-2025-belvoir-rail-railway-200-case-study-belvoir-rail",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Railway 200 Case Study – Belvoir Rail",
+   "standfirst": "Belvoir Rail introduced robotic quadruped dogs to inspect railway infrastructure and rolling stock, working with Network Rail to replace traditional culvert inspections.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": 2025,
+   "published_at": "2025-04-06",
+   "topics": [
+    "Maintenance Management"
+   ],
+   "image": {
+    "url": "https://www.railforum.uk/wp-content/uploads/2025/04/Railway-200-Case-Study-4.png",
+    "source": "og",
+    "credit": "Image: railforum.uk",
+    "credit_url": "https://www.railforum.uk/2025/04/railway-200-case-study-belvoir-rail",
+    "alt": "Railway 200 Case Study – Belvoir Rail"
+   },
+   "status": "published",
+   "organisation": "Belvoir Rail",
+   "partners": [
+    "Network Rail"
+   ],
+   "asset": null,
+   "technologies": [
+    "robotic quadrupeds",
+    "robot dogs",
+    "high-resolution cameras",
+    "sensors",
+    "AI"
+   ],
+   "context": "British railways have evolved from manual track inspections to modern measurement trains, drones and sensors, creating a need for more precise, automated inspection tools.",
+   "challenge": "Traditional culvert inspections required line closures, posing safety risks and causing service disruption.",
+   "approach": "Belvoir Rail supplied robot dogs equipped with cameras, sensors and AI, assessed requirements with Network Rail, delivered the solution and provided training for deployment.",
+   "lessons": null,
+   "outcome_quote": "Now, the robot can carry out these checks without service disruption, reducing risk and saving time, while providing a greater understanding of the condition of these structures.",
+   "results": [],
+   "evidence": "press",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.railforum.uk/2025/04/railway-200-case-study-belvoir-rail",
+   "publisher": "railforum.uk",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Railway 200 Case Study - Belvoir Rail - Rail Forum",
+     "publisher": "railforum.uk",
+     "url": "https://www.railforum.uk/2025/04/railway-200-case-study-belvoir-rail",
+     "published_at": "2025-04-06",
+     "accessed_at": "2026-12-26",
+     "evidence": "press"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.37,
+   "score_reason": "Independent press | 0 verified result(s) | 2025 | topic 0.33"
   },
   {
    "id": "cs-2025-northern-lner-and-tr-publicly-owned-train-operators-coordinat",
