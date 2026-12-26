@@ -12909,5 +12909,186 @@
   },
   "model": "groq:openai/gpt-oss-120b",
   "at": "2026-12-25T06:23:28+00:00"
+ },
+ "railforum.uk/2025/04/railway-200-case-study-belvoir-rail": {
+  "data": {
+   "kind": "case_study",
+   "reason": null,
+   "organisation": "Belvoir Rail",
+   "partners": [
+    "Network Rail"
+   ],
+   "country": "United Kingdom",
+   "asset": null,
+   "technologies": [
+    "robotic quadrupeds",
+    "robot dogs",
+    "high-resolution cameras",
+    "sensors",
+    "AI"
+   ],
+   "title": "Railway 200 Case Study – Belvoir Rail",
+   "standfirst": "Belvoir Rail introduced robotic quadruped dogs to inspect railway infrastructure and rolling stock, working with Network Rail to replace traditional culvert inspections.",
+   "context": "British railways have evolved from manual track inspections to modern measurement trains, drones and sensors, creating a need for more precise, automated inspection tools.",
+   "challenge": "Traditional culvert inspections required line closures, posing safety risks and causing service disruption.",
+   "approach": "Belvoir Rail supplied robot dogs equipped with cameras, sensors and AI, assessed requirements with Network Rail, delivered the solution and provided training for deployment.",
+   "lessons": null,
+   "outcome_quote": "Now, the robot can carry out these checks without service disruption, reducing risk and saving time, while providing a greater understanding of the condition of these structures.",
+   "results": [
+    {
+     "value": "",
+     "label": "risk reduction and time saving",
+     "quote": "Now, the robot can carry out these checks without service disruption, reducing risk and saving time, while providing a greater understanding of the condition of these structures."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-26T06:16:33+00:00",
+  "html_date": "2025-04-06"
+ },
+ "rail-research.europa.eu/events/innotrans-2026-europes-rail-joint-undertaking-programme": {
+  "data": {
+   "kind": "news",
+   "reason": "The page describes an event and does not contain the four required elements of a case study (named organisation that did the work, problem, what was done, and measured outcome).",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "InnoTrans 2026 – Europe’s Rail Joint Undertaking Programme",
+   "standfirst": "Europe’s Rail Joint Undertaking partnered with the European Commission and the European Union Agency for Railways to present innovations at InnoTrans 2026.",
+   "context": "The EU‑Rail Joint Undertaking organised a joint stand at InnoTrans 2026, bringing together over 300 participants from the EU rail sector.",
+   "challenge": null,
+   "approach": "A joint stand (Hall 4.2, Stand 260) hosted demonstrations, information points and presentations, including physical and virtual showcases of EU‑Rail projects.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": "2027-02-25",
+   "published_date_quote": "Date : 25 February, 2027",
+   "project_year": null,
+   "publisher_type": "association"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-26T06:16:38+00:00"
+ },
+ "railwaygazette.com/in-depth/italy-rfi-deploys-ai-drones-and-robots-as-part-of-monitoring-suite-expansion/70353.article": {
+  "data": {
+   "kind": "case_study",
+   "reason": "The page describes RFI (named organisation), its need to improve monitoring (problem), the deployment of AI, drones, robots and other technologies (what was done), and reports that approximately 5 500 bridge spans have already been inspected (outcome).",
+   "organisation": "Rete Ferroviaria Italiana",
+   "partners": [
+    "Aisico",
+    "DJI",
+    "Tesmec",
+    "Sniap",
+    "Fondazione Bruno Kessler",
+    "Embedded Systems",
+    "Politecnico di Milano",
+    "Stadler",
+    "MerMec"
+   ],
+   "country": "Italy",
+   "asset": "railway network",
+   "technologies": [
+    "AI",
+    "drones",
+    "autonomous vehicles",
+    "robotics",
+    "laser navigation",
+    "augmented reality",
+    "cloud‑based hydrogeological monitoring"
+   ],
+   "title": "RFI deploys AI, drones and robots for monitoring",
+   "standfirst": "RFI expands its monitoring suite with AI‑driven defect detection, drones and autonomous vehicles to shift from periodic to predictive maintenance.",
+   "context": "Rete Ferroviaria Italiana (RFI) is modernising its infrastructure monitoring by moving from periodic inspections to data‑driven, real‑time diagnostics across its 16 800 km network.",
+   "challenge": "The need to improve safety, cut costs and increase operational efficiency required a shift to predictive maintenance and better inspection methods for bridges, tunnels and other assets.",
+   "approach": "RFI introduced AI‑powered defect detection, expanded its drone fleet, deployed autonomous inspection trains and ground robots, and created the IODA data platform to collect and analyse inspection data.",
+   "lessons": null,
+   "outcome_quote": "approximately 5 500 bridge spans across the national railway network have already been inspected.",
+   "results": [
+    {
+     "value": "5 500",
+     "label": "bridge spans inspected",
+     "quote": "approximately 5 500 bridge spans across the national railway network have already been inspected."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-26T06:16:44+00:00",
+  "html_date": ""
+ },
+ "railway-international.com/news/118941-transforming-modern-railway-maintenance-with-ai-and-digital-twins": {
+  "data": {
+   "kind": "news",
+   "reason": "The page describes multiple vendor technologies and general industry trends, but does not present a single organisation’s project with a clear problem, solution and measured outcome as a unified case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Transforming modern railway maintenance with AI and digital twins",
+   "standfirst": "Plasser & Theurer, Alstom, and Siemens apply AI‑driven predictive maintenance and digital twins to detect track and fleet defects before service disruptions occur.",
+   "context": "Rail networks worldwide face aging tracks, bridges and legacy rolling stock, tighter maintenance budgets and chronic technician shortages, leading to reactive repairs and unplanned service delays.",
+   "challenge": "Scaling predictive maintenance across mixed‑generation rail corridors is hindered by data‑integration gaps, legacy telemetry interfaces and high false‑positive rates that can erode economic returns.",
+   "approach": "Vendors integrate trackside sensors, LiDAR scanning, onboard telemetry and digital‑twin models with AI algorithms to shift operators from calendar‑based to condition‑based maintenance, automating work‑order planning and reducing manual inspections.",
+   "lessons": null,
+   "outcome_quote": "Alstom, HealthHub ... can help reduce downtime by up to 30%.",
+   "results": [
+    {
+     "value": "up to 30%",
+     "label": "downtime reduction",
+     "quote": "can help reduce downtime by up to 30%."
+    },
+    {
+     "value": "up to 30%",
+     "label": "unplanned depot stops reduction",
+     "quote": "can help reduce unplanned depot stops by up to 30%."
+    },
+    {
+     "value": "up to 15%",
+     "label": "material‑cost savings",
+     "quote": "potential material-cost savings of up to 15% through condition-based component replacement."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "press"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-26T06:17:14+00:00"
+ },
+ "innotrans-asia.com/rail-maintenance-technologies": {
+  "data": {
+   "kind": "other",
+   "reason": "The page is a general informational guide about rail maintenance technologies in Asia and does not describe a specific organisation’s work, a problem, actions taken, or measurable outcomes required for a case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "other"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-26T06:17:21+00:00"
  }
 }
