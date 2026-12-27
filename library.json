@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-26T06:19:54+00:00",
+ "built_at": "2026-12-27T06:10:13+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -956,30 +956,11 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Excavators_clearing_railway_tracks_two_days_after_the_rail_accident_near_Bahanaga_Bazar_Railway_station.jpg",
-    "source": "stock",
-    "credit": "Photo: BMphoto, CC BY-SA 4.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=132771238",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "alt": "Excavators clearing railway tracks two days after the rail accident near Bahanaga Bazar Railway station",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Schenker_truck_at_end_of_railway_track_0531.JPG",
-      "source": "stock",
-      "credit": "Photo: User:L.Willms, CC BY-SA 3.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=2814035",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "alt": "Schenker truck at end of railway track 0531"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cross-section_of_Australian_dual-gauge_railway_track.tif",
-      "source": "stock",
-      "credit": "Photo: SCHolar44, Public domain",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=107856536",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
-      "alt": "Cross-section of Australian dual-gauge railway track"
-     }
-    ]
+    "url": "https://www.railwaygazette.com/wp-content/uploads/2026/12/PR-26-081-1a-scaled.jpg",
+    "source": "og",
+    "credit": "Image: Railway Gazette International",
+    "credit_url": "https://www.railwaygazette.com/china/2026/12/07/hong-kongs-mtr-corp-deploys-on-track-plant-to-maximise-golden-two-hours-maintenance-window",
+    "alt": "MTR Corp deploys on‑track plant to maximise ‘golden two hours’"
    },
    "status": "published",
    "organisation": "MTR Corp",
@@ -2868,11 +2849,30 @@
    "published_at": "2026-02-27",
    "topics": [],
    "image": {
-    "url": "https://grn.ams3.digitaloceanspaces.com/wp-content/uploads/2026/02/Managing-Cracks-and-Fractures-iStock.jpg",
-    "source": "og",
-    "credit": "Image: Rail Engineer",
-    "credit_url": "https://www.railengineer.co.uk?p=50835",
-    "alt": "Managing cracks and fractures on GWR Class 800 and 802 trains"
+    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTIxNTUwMTQwOTQtaW1hZ2UuanBn.jpg",
+    "source": "stock",
+    "credit": "Photo: unknown, Public domain",
+    "credit_url": "https://www.rawpixel.com/image/11189273/train-railway-transportation-travelling",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Train railway transportation travelling",
+    "alternatives": [
+     {
+      "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2ZsNTEzODUwOTQ0NjMtaW1hZ2UuanBn.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/11189590/steam-engine-train-railway-transportation",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Steam engine train, railway transportation"
+     },
+     {
+      "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA2OTE5LXdpa2ltZWRpYS1pbWFnZS1rb3dqejd6My5qcGc.jpg",
+      "source": "stock",
+      "credit": "Photo: unknown, Public domain",
+      "credit_url": "https://www.rawpixel.com/image/3290784/free-photo-image-bus-cable-car-carriage",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "View front train railway tracks"
+     }
+    ]
    },
    "status": "published",
    "organisation": "Hitachi",
@@ -3086,30 +3086,11 @@
     "Physical Asset Management"
    ],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Rear_railyard_of_Z%C3%BCrich_Hauptbahnhof.jpg",
-    "source": "stock",
-    "credit": "Photo: David Kernan, CC BY 4.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=142993304",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "alt": "Rear railyard of Zürich Hauptbahnhof",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Train_at_Vatican_City_Railway_Gate.jpg",
-      "source": "stock",
-      "credit": "Photo: Johannes Müller, CC BY-SA 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=40957642",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "alt": "File:Train at Vatican City Railway Gate.jpg"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Hutt_Park_railway_station_Gracefield_02.JPG",
-      "source": "stock",
-      "credit": "Photo: Matthew25187 at en.wikipedia, CC BY 3.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=17929937",
-      "license_url": "https://creativecommons.org/licenses/by/3.0/",
-      "alt": "Hutt Park railway station Gracefield 02"
-     }
-    ]
+    "url": "https://assets.weforum.org/sites/a0eTG00000DbUHRYA3/veaEGuV1hJk.jpg",
+    "source": "og",
+    "credit": "Image: initiatives.weforum.org",
+    "credit_url": "https://initiatives.weforum.org/minds/case-study-details/ai-powered-digital-asset-management-platform-for-rail-operations-and-maintenance/aJYTG000000169p4AA",
+    "alt": "Hitachi Rail AI Digital Asset Management Platform"
    },
    "status": "published",
    "organisation": "Hitachi Rail",
@@ -3809,11 +3790,30 @@
    "published_at": null,
    "topics": [],
    "image": {
-    "url": "https://grn.ams3.digitaloceanspaces.com/wp-content/uploads/2026/06/Class-165-Chiltern-Railways.jpg",
-    "source": "og",
-    "credit": "Image: Rail Engineer",
-    "credit_url": "https://www.railengineer.co.uk/adhere-2026",
-    "alt": "Wheel Slide Protection trial on Chiltern Class 165 unit"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Train_Wheels_%28216430377%29.jpeg",
+    "source": "stock",
+    "credit": "Photo: Molly Des Jardin, CC BY 3.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=71412339",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "<div class='fn'> Train Wheels</div>",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Training_wheels_on_a_girl%27s_bicycle%2C_Oude_Pekela_%282019%29_04.jpg",
+      "source": "stock",
+      "credit": "Photo: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 19:41, 1 August 2019 (UTC), CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=80952627",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Training wheels on a girl's bicycle, Oude Pekela (2019) 04"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Little_girl_turning_wrench_for_training_wheel.jpg",
+      "source": "stock",
+      "credit": "Photo: Nathan Jones from Frankston North, Australia, CC BY 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=7210834",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Little girl turning wrench for training wheel"
+     }
+    ]
    },
    "status": "published",
    "organisation": "Chiltern Railways",
@@ -7777,11 +7777,30 @@
     "Reliability Engineering"
    ],
    "image": {
-    "url": "https://insightfactory.ai/wp-content/uploads/2025/08/Rail_Stock-1024x683.jpeg",
-    "source": "og",
-    "credit": "Image: insightfactory.ai",
-    "credit_url": "https://insightfactory.ai/insights/case-studies/artc-ai-services",
-    "alt": "Predicting Rail Breaks with AI at ARTC"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Usambara_Railway_tracks.jpg",
+    "source": "stock",
+    "credit": "Photo: Jarod Burns, CC BY-SA 2.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=42368077",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "Usambara Railway tracks",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Folkestone%2C_Leas_Cliff_Funicular_railway%2C_tracks_and_lifts.jpg",
+      "source": "stock",
+      "credit": "Photo: Paul Bissegger, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=65385514",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Folkestone, Leas Cliff Funicular railway, tracks and lifts"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kibera_Slum_Railway_Tracks_Nairobi_Kenya_July_2012.jpg",
+      "source": "stock",
+      "credit": "Photo: Trocaire, CC BY 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=28512736",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Kibera Slum Railway Tracks Nairobi Kenya July 2012"
+     }
+    ]
    },
    "status": "published",
    "organisation": "Australian Rail Track Corporation (ARTC)",
@@ -9046,6 +9065,90 @@
      "url": "https://bransch.trafikverket.se/contentassets/75c4f9bd651b448aa8a99bbbe88c9d21/introducing-frmcs-in-sweden-tr-fair-2025-trafikverket.pdf",
      "published_at": null,
      "accessed_at": "2026-12-12",
+     "evidence": "operator"
+    }
+   ],
+   "extracted_by": "models/gemini-3.8-flash",
+   "score": 0.46,
+   "score_reason": "Operator-published | 0 verified result(s) | year not stated | topic 0.33"
+  },
+  {
+   "id": "pu-nd-crossrail-crossrail-project-representative-status",
+   "slug": "pu-nd-crossrail-crossrail-project-representative-status",
+   "type": "news",
+   "subtype": "project_update",
+   "title": "Crossrail Project Representative Status Report and Management Response Period 8 2021",
+   "standfirst": "Crossrail reported on entering Trial Operations Phase 1 and key engineering upgrades delivered over the Christmas period.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "GB",
+   "year": null,
+   "published_at": null,
+   "topics": [
+    "Operations Management"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/North_portal_of_Harecastle_South_Railway_Tunnel.jpg",
+    "source": "stock",
+    "credit": "Photo: Jonathan Hutchins, CC BY-SA 2.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=81738007",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "North portal of Harecastle South Railway Tunnel",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Toft_railway_tunnel_near_Bourne%2C_Lincolnshire_-_geograph.org.uk_-_4333714.jpg",
+      "source": "stock",
+      "credit": "Photo: Rex Needle, CC BY-SA 2.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=128134498",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt": "Toft railway tunnel near Bourne, Lincolnshire - geograph.org.uk - 4333714"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bosnian_Eastern_railway_%E2%80%93_Tunnel_no_6.jpg",
+      "source": "stock",
+      "credit": "Photo: Julian Nyča, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57014316",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "File:Bosnian Eastern railway – Tunnel no 6.jpg"
+     }
+    ]
+   },
+   "status": "published",
+   "organisation": "Crossrail",
+   "partners": [
+    "Jacobs",
+    "Transport for London",
+    "Department for Transport",
+    "Siemens",
+    "Alstom"
+   ],
+   "asset": "Crossrail (Elizabeth line)",
+   "technologies": [
+    "signalling software",
+    "Tunnel Ventilation System (TVS)",
+    "SCADA communications system",
+    "Platform Screen Doors (PSD)",
+    "Voltage Transformers"
+   ],
+   "context": "Crossrail and its sponsors operate under periodic oversight by a Project Representative to scrutinise delivery progress and project milestones.",
+   "challenge": "The project faced challenges completing safety critical upgrades at Canary Wharf station, addressing reliability issues, and concluding protracted Platform Screen Door modifications.",
+   "approach": "Crossrail adopted a phased approach to Trial Operations, commissioning signalling and rolling stock software upgrades, replacing voltage transformers, and advancing Tunnel Ventilation System testing.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "evidence": "operator",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://content.tfl.gov.uk/project-representative-periodic-report-and-crossrail-response-period-8-2021.pdf",
+   "publisher": "Transport for London",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Crossrail Project Representative Periodic Report & Crossrail Response Period 8 2021",
+     "publisher": "Transport for London",
+     "url": "https://content.tfl.gov.uk/project-representative-periodic-report-and-crossrail-response-period-8-2021.pdf",
+     "published_at": null,
+     "accessed_at": "2026-12-27",
      "evidence": "operator"
     }
    ],
