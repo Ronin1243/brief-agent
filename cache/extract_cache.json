@@ -13090,5 +13090,71 @@
   },
   "model": "groq:openai/gpt-oss-120b",
   "at": "2026-12-26T06:17:21+00:00"
+ },
+ "content.tfl.gov.uk/project-representative-periodic-report-and-crossrail-response-period-8-2021.pdf": {
+  "data": {
+   "kind": "project_update",
+   "reason": "This is a periodic project status report and response tracking ongoing construction, testing, and trial operations progress for the Crossrail project rather than a completed case study.",
+   "organisation": "Crossrail",
+   "partners": [
+    "Jacobs",
+    "Transport for London",
+    "Department for Transport",
+    "Siemens",
+    "Alstom",
+    "Network Rail",
+    "MTR",
+    "RFLI"
+   ],
+   "country": "United Kingdom",
+   "asset": "Crossrail (Elizabeth line)",
+   "technologies": [
+    "signalling software",
+    "Tunnel Ventilation System (TVS)",
+    "SCADA communications system",
+    "Platform Screen Doors (PSD)",
+    "Voltage Transformers"
+   ],
+   "title": "Crossrail Project Representative Status Report and Management Response Period 8 2021",
+   "standfirst": "Crossrail reported on entering Trial Operations Phase 1 and key engineering upgrades delivered over the Christmas period.",
+   "context": "Crossrail and its sponsors operate under periodic oversight by a Project Representative to scrutinise delivery progress and project milestones.",
+   "challenge": "The project faced challenges completing safety critical upgrades at Canary Wharf station, addressing reliability issues, and concluding protracted Platform Screen Door modifications.",
+   "approach": "Crossrail adopted a phased approach to Trial Operations, commissioning signalling and rolling stock software upgrades, replacing voltage transformers, and advancing Tunnel Ventilation System testing.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": "2022-01-06",
+   "published_date_quote": "6 January 2022",
+   "project_year": "2021-2022",
+   "publisher_type": "operator"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-27T05:58:31+00:00",
+  "html_date": ""
+ },
+ "link.springer.com/article/10.1007/s40534-026-00448-1": {
+  "data": {
+   "kind": "other",
+   "reason": "Academic research paper presenting laboratory testing and predictive modelling for an intelligent rail pad without a named railway operator, infrastructure manager, or commercial company executing the work.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "peer_reviewed"
+  },
+  "model": "models/gemini-3.7-flash",
+  "at": "2026-12-27T06:03:42+00:00"
  }
 }
