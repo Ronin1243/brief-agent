@@ -13156,5 +13156,55 @@
   },
   "model": "models/gemini-3.7-flash",
   "at": "2026-12-27T06:03:42+00:00"
+ },
+ "3ds.com/products/delmia/blog/maximizing-rolling-stock-availability-3dexperience-platform": {
+  "data": {
+   "kind": "product_page",
+   "reason": "The page does not present a full case study: it lacks a named organisation, a defined problem, detailed actions, and a specific measured outcome for that organisation.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Maximizing Rolling Stock Availability With The 3DEXPERIENCE Platform",
+   "standfirst": "Dassault Systèmes' 3DEXPERIENCE platform offers a transformative solution to address industry‑wide challenges.",
+   "context": "The rail industry faces pressure to improve efficiency, sustainability, reliability and cost‑effectiveness, with challenges such as a digitally native workforce, aging infrastructure and skill gaps.",
+   "challenge": "Operators need to maximize rolling stock availability while reducing failures, downtime and maintenance costs.",
+   "approach": "The 3DEXPERIENCE platform provides a unified digital environment, creating live virtual twins, predictive maintenance and collaborative tools across the value chain.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-28T06:57:05+00:00"
+ },
+ "viperinnovations.com/railway-condition-monitoring": {
+  "data": {
+   "kind": "product_page",
+   "reason": "Not a case study because it lacks a specific organisation that performed the work, a defined problem/start point, a description of what was done, and a measured outcome.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": "Railway Conditioning Monitorin: Its Key Benefits",
+   "standfirst": "Railway Condition Monitoring: Reduce Cost, Cut Risk, Improve Uptime",
+   "context": "The page argues that traditional periodic testing of signalling power assets is costly and ineffective, and promotes continuous real‑time railway condition monitoring aligned with CP7, ORR guidance and Network Rail’s Intelligent Infrastructure programme.",
+   "challenge": "Five‑year testing cycles provide only a snapshot of asset condition, invasive testing increases safety risk, and blanket renewals drive unnecessary capital expenditure.",
+   "approach": "Implement live, remote condition monitoring with a closed‑loop of data, decisions and actions to detect faults early, target interventions and improve network availability.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": "2026-03-20",
+   "published_date_quote": "March 20, 2026",
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2026-12-28T06:57:10+00:00"
  }
 }
