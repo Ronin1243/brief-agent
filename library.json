@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-28T06:59:56+00:00",
+ "built_at": "2026-12-29T07:25:08+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -4604,6 +4604,76 @@
    "score_reason": "Vendor-reported | 2 verified result(s) | year not stated | topic 1.00"
   },
   {
+   "id": "cs-2026-gruppo-fs-italiane-gruppo-fs-launches-nugo-smart-mobility-a",
+   "slug": "cs-2026-gruppo-fs-italiane-gruppo-fs-launches-nugo-smart-mobility-a",
+   "type": "case_study",
+   "subtype": null,
+   "title": "Gruppo FS launches Nugo smart mobility app",
+   "standfirst": "Gruppo FS Italiane partnered with IBM to create Nugo, a multimodal mobility app that integrates over 200 transport providers into a single ticket.",
+   "industry": "railways",
+   "region": "europe",
+   "country": "IT",
+   "year": 2026,
+   "published_at": "2026-12-21",
+   "topics": [],
+   "image": {
+    "url": "https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/stock-assets/getty/image/photography/00/54/123205063.jpg/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+    "source": "og",
+    "credit": "Image: IBM",
+    "credit_url": "https://www.ibm.com/think/insights/nugo-gruppo-fs-smart-mobility-app-trenitalia-cloud-data",
+    "alt": "Gruppo FS launches Nugo smart mobility app"
+   },
+   "status": "published",
+   "organisation": "Gruppo FS Italiane",
+   "partners": [
+    "IBM"
+   ],
+   "asset": "Nugo smart mobility app",
+   "technologies": [
+    "IBM Cloud",
+    "AI-enabled bots",
+    "voice recognition"
+   ],
+   "context": "The century‑old, state‑run rail and infrastructure company sought to modernise its customer experience and respond to EU deregulation by offering seamless multimodal travel across Italy’s varied geography.",
+   "challenge": "FS needed to provide a diverse range of transport options across Italy’s mountains, sea, urban and rural areas while improving customer service in a deregulated market.",
+   "approach": "Using IBM Cloud, FS built the PICO reservation system as a back‑end and created the Nugo app to combine trains, buses, ferries, taxis and more into one interface.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [
+    {
+     "value": "Reduced personal driving from 20,000 km to less than 9,000 km",
+     "label": "Annual personal driving reduction",
+     "quote": "“I used to drive 20,000 kilometers a year, and last year, it was less than 9,000,” thanks to Nugo, Gismondi said.",
+     "source_n": 1
+    },
+    {
+     "value": "Added more than 200 transportation providers in first year",
+     "label": "Provider integration",
+     "quote": "Within the first year of its summer 2018 launch, the Nugo app added more than 200 transportation providers to its platform.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": 2018,
+   "url": "https://www.ibm.com/think/insights/nugo-gruppo-fs-smart-mobility-app-trenitalia-cloud-data",
+   "publisher": "IBM",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Can a smart mobility app propel Italy's century-old railway? | IBM",
+     "publisher": "IBM",
+     "url": "https://www.ibm.com/think/insights/nugo-gruppo-fs-smart-mobility-app-trenitalia-cloud-data",
+     "published_at": "2026-12-21",
+     "accessed_at": "2026-12-29",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "groq:openai/gpt-oss-120b",
+   "score": 0.467,
+   "score_reason": "Vendor-reported | 2 verified result(s) | 2026 | topic 0.00"
+  },
+  {
    "id": "cs-2026-nederlandse-spoorweg-ns-uses-ai-camera-portals-to-inspect-pan",
    "slug": "cs-2026-nederlandse-spoorweg-ns-uses-ai-camera-portals-to-inspect-pan",
    "type": "case_study",
@@ -6491,11 +6561,30 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://research.ibm.com/_next/image?url=https%3A%2F%2Fresearch-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud%2Fblog_tracks_to_tensors_7466572020.jpg&w=1200&q=75",
-    "source": "og",
-    "credit": "Image: IBM",
-    "credit_url": "https://research.ibm.com/blog/ai-model-discovers-railroad-defects-before-theyre-critical",
-    "alt": "AI model discovers railroad defects before they’re critical"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Australian_National_Railways_track_with_concrete_sleepers.jpg",
+    "source": "stock",
+    "credit": "Photo: Australian National Railways Commission employee, CC BY 4.0",
+    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=157551071",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "Australian National Railways track with concrete sleepers",
+    "alternatives": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Railway_tracks.jpg",
+      "source": "stock",
+      "credit": "Photo: Pöllö, CC BY-SA 3.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=3020185",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Railway tracks"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Overview_of_railway_track_near_T%C5%99ebelovice_train_stop_near_T%C5%99ebelovice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+      "source": "stock",
+      "credit": "Photo: Jiří Sedláček, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=131337409",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Overview of railway track near Třebelovice train stop near Třebelovice, Třebíč District"
+     }
+    ]
    },
    "status": "published",
    "organisation": "IBM Research",
