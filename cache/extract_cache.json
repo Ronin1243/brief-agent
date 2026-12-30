@@ -13274,5 +13274,38 @@
   "model": "groq:openai/gpt-oss-120b",
   "at": "2026-12-29T07:22:43+00:00",
   "html_date": "2026-12-21"
+ },
+ "infrabel.be/sites/default/files/wysiwyg-files/Stand%20Your%20Solutions,%20our%20ICT%20-%20Suppliers%20Day%202026.pdf": {
+  "data": {
+   "kind": "other",
+   "reason": "Presentation for Infrabel's Suppliers Day detailing future ICT needs, challenges, and upcoming tenders rather than an implemented project with measured results.",
+   "organisation": "Infrabel",
+   "partners": [],
+   "country": "Belgium",
+   "asset": "Signalling & train control",
+   "technologies": [
+    "FRMCS",
+    "5G",
+    "IP-MPLS",
+    "AI",
+    "DevSecOps",
+    "Drones",
+    "Robots"
+   ],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "operator"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-30T06:45:47+00:00"
  }
 }
