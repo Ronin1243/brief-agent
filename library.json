@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-29T07:25:08+00:00",
+ "built_at": "2026-12-30T06:53:13+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -373,30 +373,11 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jianshui_-_MengBao_Railway_tracks_-_P1370467.JPG",
-    "source": "stock",
-    "credit": "Photo: User:Vmenkov, CC BY-SA 3.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=57465323",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "alt": "Jianshui - MengBao Railway tracks - P1370467",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Victoria_Esplanade_playground_and_railway_track.jpg",
-      "source": "stock",
-      "credit": "Photo: Jonathan Harker, CC BY-SA 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=85393007",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "alt": "Victoria Esplanade playground and railway track"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Wadi_Rum_railway_track%2C_Hejaz_railway%2C_Jordan.jpg",
-      "source": "stock",
-      "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=83485729",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "alt": "Wadi Rum railway track, Hejaz railway, Jordan"
-     }
-    ]
+    "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-025-08084-1/MediaObjects/41598_2025_8084_Fig1_HTML.png",
+    "source": "og",
+    "credit": "Image: nature.com",
+    "credit_url": "https://www.nature.com/articles/s41598-025-08084-1",
+    "alt": "Explainable ML framework for railway predictive maintenance"
    },
    "status": "published",
    "organisation": "metro operator of Porto, Portugal",
@@ -6561,30 +6542,11 @@
     "Maintenance Management"
    ],
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Australian_National_Railways_track_with_concrete_sleepers.jpg",
-    "source": "stock",
-    "credit": "Photo: Australian National Railways Commission employee, CC BY 4.0",
-    "credit_url": "https://commons.wikimedia.org/w/index.php?curid=157551071",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "alt": "Australian National Railways track with concrete sleepers",
-    "alternatives": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Railway_tracks.jpg",
-      "source": "stock",
-      "credit": "Photo: Pöllö, CC BY-SA 3.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=3020185",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "alt": "Railway tracks"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Overview_of_railway_track_near_T%C5%99ebelovice_train_stop_near_T%C5%99ebelovice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
-      "source": "stock",
-      "credit": "Photo: Jiří Sedláček, CC BY-SA 4.0",
-      "credit_url": "https://commons.wikimedia.org/w/index.php?curid=131337409",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "alt": "Overview of railway track near Třebelovice train stop near Třebelovice, Třebíč District"
-     }
-    ]
+    "url": "https://research.ibm.com/_next/image?url=https%3A%2F%2Fresearch-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud%2Fblog_tracks_to_tensors_7466572020.jpg&w=1200&q=75",
+    "source": "og",
+    "credit": "Image: IBM",
+    "credit_url": "https://research.ibm.com/blog/ai-model-discovers-railroad-defects-before-theyre-critical",
+    "alt": "AI model discovers railroad defects before they’re critical"
    },
    "status": "published",
    "organisation": "IBM Research",
