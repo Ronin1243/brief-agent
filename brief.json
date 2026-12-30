@@ -1,132 +1,174 @@
 {
- "built_at": "2026-12-29T07:25:11+00:00",
+ "built_at": "2026-12-30T06:53:16+00:00",
  "items": [
   {
    "type": "brief",
    "title": "Today's brief",
-   "published_at": "2026-12-29",
-   "built_at": "2026-12-29T07:25:08+00:00",
-   "markdown": "# IMA Daily Intelligence Brief  \n**29 December 2026**\n\n## At a glance  \nData‑driven maintenance is the dominant story today. New case evidence shows predictive and condition‑monitoring programs cutting downtime by up to 50 %, while AI‑enabled asset health platforms are moving from alerts to decision support. Facilities teams are also accelerating cloud migrations and re‑thinking workplace roles in the age of AI, and a fresh industry guide outlines the expanding scope of facility asset management.\n\n---\n\n## Reliability Engineering  \n\n**Beyond the Alert – Terrence O'Hanlon & Kushagra Thakur**  \nReliabilityweb | date not stated  \n\nA video discussion introduces “Agentic AI” and human‑in‑the‑loop decision making for asset health insights, vibration analysis, and broader reliability engineering practice.  \n\n*Why it matters:* AI‑augmented analytics can shift reliability teams from reactive alerts to proactive, context‑aware actions, improving equipment uptime.  \n\n[Read the original](https://reliabilityweb.com/reliability-engineering-2678621455)  \n\n**Condition Monitoring Prevents Six Hours Of Downtime And Saves 288,000 Bottles**  \nGoogle News | 24 Dec 2026  \n\nA condition‑monitoring deployment at a bottling operation averted a six‑hour outage, preserving 288 k bottles of product.  \n\n*Why it matters:* Real‑time monitoring directly translates into measurable production savings and reinforces the business case for condition‑based programs.  \n\n[Read the original](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazNMUER5clNva01IZGNGV2VMc1B5amRqNUdyM1l4TGRSeEFEZ1VrVFQybFYyR25EanprTE8xV1VVeE5BUWZkMGtUaTlURWdMYWpNeXdZb210eTJ2NHJVZ0dFU1I2d19TTlZsR1RHNDFKNk1lRHRPSkhJdHlCVVBGUVNZMHU5azdrUWFVZWJ4U0lneElTVnh1VlduX3FfaTNsSW9ubGV3bUk3UQ?oc=5)  \n\n---\n\n## Facilities Management  \n\n**Sedin Technologies Upgrades Leading Saudi Facilities Management Provider to IBM Maximo Application Suite 9.1 on Google Cloud**  \nGoogle News | 29 Dec 2026  \n\nSedin Technologies completed a migration of a major Saudi FM provider to IBM Maximo 9.1 hosted on Google Cloud, modernising their CMMS/EAM platform.  \n\n*Why it matters:* Cloud‑based Maximo offers scalable asset management and analytics, enabling faster rollout of maintenance innovations across large portfolios.  \n\n[Read the original](https://news.google.com/rss/articles/CBMijwJBVV95cUxNWWVza1c0cGdGcXY4ejNIWHNVMXYxMzFmOFhhbjJzV3E3d3NFV1cyUTVkWnA1NDlUYkhJcE1xWTlEWWV6X3JmY1hVMTlQOHdFbzQ1MjQ4Y3JGRmk2YkZ5bkIzelZqcThEclVETjR4UFAyaVBJMDRKY01PQV8xR2lFSktFS3BWR1NIZ2J3STBnMFlDcklKNzZLc0FKVE1TeTRMWEdPY2dkVzVlYmhISXhVVjIwNUJUTHdlcnhLUTdtMU50NkN6VUlVNWZJeEQyQ3BHTmc0c2t3VWJrNi1laVQ4clNoV1RLTGxtY0xuNkY2cG5EN3BGejNOWUpYRThGek9ZUWhpblB0TzBfYVBSamow?oc=5)  \n\n**Staff Autonomy in Facility Management Organizations**  \nFacilitiesNet | 29 Dec 2026  \nSummary not available from source.  \n\n[Read the original](https://www.facilitiesnet.com/facilitiesmanagement/article/Staff-Autonomy-in-Facility-Management-Organizations--21225)  \n\n**The Office Has a New Job: Rethinking the Workplace in the Age of AI**  \nFacilitiesNet | 29 Dec 2026  \nSummary not available from source.  \n\n[Read the original](https://www.facilitiesnet.com/software/article/The-Office-Has-a-New-Job-Rethinking-the-Workplace-in-the-Age-of-AI--21226)  \n\n**Being a Good Manager Means Putting the Ego Aside – Facilities Management Insights**  \nFacilitiesNet | 23 Dec 2026  \n\nThe article argues that facilities managers should adopt centralized, integrated platforms for real‑time monitoring and prioritize operational excellence before capital upgrades to unlock energy savings.  \n\n*Why it matters:* Emphasising integrated digital platforms and operational discipline can deliver cost reductions without large CAPEX.  \n\n[Read the original](https://www.facilitiesnet.com/facilitiesmanagement/article/Being-a-Good-Manager-Means-Putting-the-Ego-Aside--21228)  \n\n**Food Safety Doesn't Stop at Sanitation: Why Maintenance Has Become a Critical Compliance Function**  \nProcessing Magazine | date not stated  \n\nMaintenance is now integral to food‑safety compliance, supporting audits, traceability, and regulatory documentation in addition to uptime.  \n\n*Why it matters:* Maintenance teams must align work orders and records with food‑safety standards, expanding the scope of compliance responsibilities.  \n\n[Read the original](https://www.processingmagazine.com/maintenance-safety/article/55421062/food-safety-doesnt-stop-at-sanitation-why-maintenance-has-become-a-critical-compliance-function)  \n\n---\n\n## Maintenance Management  \n\n**Predictive Maintenance Data: Proven 30‑50 % Downtime Cut**  \nallerin.com | 25 Dec 2026  \n\nThe article contrasts reactive, preventive, and predictive maintenance, highlighting that sensor‑driven analytics can reduce downtime by 30‑50 % versus traditional approaches.  \n\n*Why it matters:* Quantified downtime reductions make a strong ROI case for investing in predictive sensor and analytics stacks.  \n\n[Read the original](https://www.allerin.com/blog/predictive-maintenance-data-sensors)  \n\n**Preventive Maintenance Intervals: How to Set and Adjust Them**  \nmpulsesoftware.com | 25 Dec 2026  \n\nGuidance on deriving intervals from codes, manufacturers, and failure history, with emphasis on using a CMMS to record conditions and automatically adjust schedules.  \n\n*Why it matters:* Data‑backed interval tuning improves maintenance efficiency and reduces unnecessary part replacements.  \n\n[Read the original](https://mpulsesoftware.com/blog/cmms/preventive-maintenance-intervals)  \n\n---\n\n## Physical Asset Management  \n\n**Facility Asset Management: 2027 Guide**  \nOperio | 23 Dec 2026  \n\nThe guide defines facility asset management as maintaining an authoritative asset register, condition data, and cost information for HVAC, electrical, elevators, etc., and distinguishes it from generic CMMS/EAM solutions.  \n\n*Why it matters:* Clarifying the asset‑management discipline helps organisations select the right tools and governance structures for comprehensive asset visibility.  \n\n[Read the original](https://operio.co/en/blog/facility-asset-management)  \n\n---\n\n## Themes  \n\n**Interpretation:** Items 1, 5, 6, 16 collectively illustrate a growing shift toward data‑centric and AI‑enabled maintenance strategies. Predictive analytics (5) and condition monitoring (16) are delivering tangible downtime savings, while AI‑driven decision support (1) and CMMS‑based interval optimization (6) show how organizations are embedding data into everyday work orders.  \n\n---\n\n## Thin coverage  \n\n*Operations Management* – No independent industry developments reported in today’s set.\n\n---\n\n## Excluded  \n\n- 8 – Job posting, not industry news.  \n- 9 – Job posting, not industry news.  \n- 11 – Vendor marketing of CMMS software.  \n- 12 – Job posting, not industry news.  \n- 13 – Local event announcement, not broader industry development.  \n- 14 – Historical/novelty story, not relevant to core asset management practice.  \n- 17 – Product page for a vendor app, marketing material.",
+   "published_at": "2026-12-30",
+   "built_at": "2026-12-30T06:53:13+00:00",
+   "markdown": "# IMA Daily Intelligence Brief  \n**30 December 2026**\n\n## At a glance  \nAI‑driven predictive maintenance is moving from pilot projects into routine CMMS work orders, while a new hybrid reliability methodology (QRO) promises tighter risk‑based decision making. Facilities teams are accelerating the shift to dynamic digital twins that feed real‑time data into building‑management systems, a trend underscored by a $6.1 bn AI data‑center investment. Reliability hiring continues to focus on proven certifications rather than formal degrees.\n\n---\n\n## Reliability Engineering  \n\n**Reliability engineer recruitment: how to become one in FMCG**  \ntrgfmcg.com | 29 December 2026  \n\nMost reliability roles still do not require a university degree; they demand demonstrable competence. The article recommends RCM/FMEA training, Lean or Six‑Sigma credentials, and notes many engineers rise through apprenticeships before adding root‑cause analysis skills.  \n\n*Why it matters:* Recruiters can target the most valued certifications to fill reliability gaps quickly.  \n\n[Read the original](https://www.trgfmcg.com/insights/reliability-engineer-recruitment-how-to-become-one-in-fmcg)  \n\n**QRO in Industrial Assets: Reliability, Risk, and Costs**  \ninspenet.com | 28 December 2026  \n\nThe QRO (Quantitative Risk‑Based Optimization) methodology blends RBI, RCM and RAM with statistical simulation to evaluate how failure mechanisms affect plant availability and risk, offering a unified framework for asset‑level risk optimisation.  \n\n*Why it matters:* Provides a new analytical tool for engineers seeking a data‑rich alternative to traditional RBI/RCM approaches.  \n\n[Read the original](https://inspenet.com/en/articles/qro-in-industrial-assets-reliability)  \n\n**Data Center Selection for Long Term Efficiency and Reliability**  \nBuilding Operating Management | 30 December 2026  \n\nSummary not available from source.  \n\n[Read the original](https://www.facilitiesnet.com/datacenters/article/Data-Center-Selection-for-Long-Term-Efficiency-and-Reliability--21227)  \n\n**Aircraft Dispatch Reliability | NAAC Insights**  \nnaac.com | 26 December 2026  \n\nThe piece explains how RCM begins with the required aircraft function, then selects maintenance tasks—interval‑based, condition‑monitoring, or functional checks—based on failure‑mode analysis and consequence severity.  \n\n*Why it matters:* Demonstrates a concrete RCM application that can be adapted to other high‑availability assets.  \n\n[Read the original](https://naac.com/insights/aircraft-dispatch-reliability-proactive-maintenance)  \n\n**What Deferred Maintenance Costs a Business**  \nglobalbankingandfinance.com | 28 December 2026  \n\nCiting DOE guidance, the article frames RCM as a strategic mix of reactive, preventive, and predictive actions plus root‑cause analysis, stressing that different equipment types merit different maintenance mixes.  \n\n*Why it matters:* Encourages managers to tailor maintenance strategies rather than applying a one‑size‑fits‑all model.  \n\n[Read the original](https://www.globalbankingandfinance.com/what-deferred-maintenance-costs-a-business)  \n\n---\n\n## Maintenance Management  \n\n**AI in Predictive Maintenance: A Guide for Reliability Teams**  \naugury.com | 29 December 2026  \n\nDescribes the AI‑driven predictive maintenance loop: sensors → AI diagnostics → analyst validation → CMMS/EAM work order creation (e.g., SAP PM, Maximo). Prescriptive alerts include recommended repairs directly in the work order.  \n\n*Why it matters:* Shows how to embed AI alerts into existing CMMS workflows for faster, data‑backed decision making.  \n\n[Read the original](https://www.augury.com/blog/machine-health/ai-in-predictive-maintenance)  \n\n**Predictive Maintenance in Manufacturing: AI Use Cases, Data**  \nneuronimbus.com | 28 December 2026  \n\nExplains that predictive maintenance leverages sensor data and AI models to detect early wear, contrasting it with schedule‑based preventive maintenance and reactive fixes.  \n\n*Why it matters:* Reinforces the operational advantage of condition‑based over time‑based maintenance.  \n\n[Read the original](https://www.neuronimbus.com/blog/ai-predictive-maintenance-in-manufacturing)  \n\n**Preventive vs Predictive Maintenance: The Difference (UK Guide)**  \nsoftwaredevelopment.co.uk | 27 December 2026  \n\nProvides a side‑by‑side table comparing triggers, examples and data requirements for preventive (time/usage) versus predictive (condition‑based forecasts) maintenance.  \n\n*Why it matters:* Gives teams a quick reference to decide which approach best fits a given asset.  \n\n[Read the original](https://www.softwaredevelopment.co.uk/blog/preventive-vs-predictive-maintenance)  \n\n**From Reactive to Predictive: How AI Can Transform Industrial Maintenance**  \nbuilder.aws.com | 23 December 2026  \n\nExplores combining machine‑learning and reinforcement‑learning techniques to build intelligent predictive maintenance systems that estimate failure likelihood and guide maintenance decisions.  \n\n*Why it matters:* Highlights emerging AI methods that could further improve prediction accuracy and automation.  \n\n[Read the original](https://builder.aws.com/content/3NskS4Z9Y6QLSk7SBLe5nkM16Na/from-reactive-to-predictive-how-ai-can-transform-industrial-maintenance)  \n\n---\n\n## Facilities Management  \n\n**What are the definitive digital twin facilities management trends for 2026 and how do they impact B2B virtual utilities?**  \nvuti.app | 27 December 2026  \n\nNotes the shift from static 3D models to dynamic operational twins that integrate with BMS and vendor platforms, delivering real‑time synchronization and predictive capabilities for facility efficiency.  \n\n*Why it matters:* Signals that facilities teams should invest in live digital twins to unlock predictive operations.  \n\n[Read the original](https://vuti.app/knowledge/what_are_the_definitive_digital_twin_facilities_management_trends_for_2026_and_how_do_they_impact_b2b_virtual_utilities.php)  \n\n**CoreWeave’s $6.1B Mississippi AI Data Center Investment**  \nfacilitiesupgrade.com | 23 December 2026  \n\nThe investment emphasizes smart facility management: continuous monitoring of temperature, power, equipment health, and the use of sensors and digital twins to trigger predictive maintenance before failures occur.  \n\n*Why it matters:* Demonstrates major capital backing for AI‑enabled facility monitoring, indicating industry momentum toward predictive upkeep.  \n\n[Read the original](https://facilitiesupgrade.com/coreweaves-6-1-billion-mississippi-ai-data-center-a-new-era-for-us-digital-infrastructure)  \n\n---\n\n## Themes  \n\n**Interpretation:** Items 2, 5, 7, 21 (Maintenance Management) and 9, 19 (Facilities Management) all point to a rapid adoption of AI‑driven predictive maintenance and digital‑twin technologies across both plant and building environments. This convergence suggests that organizations should prioritize integrating sensor data streams with their CMMS/EAM and BMS platforms to realize cost and downtime reductions.  \n\n---\n\n## Thin coverage  \n\n*Physical Asset Management* – No dedicated news items this cycle.  \n\n---\n\n## Excluded  \n\n- **[3]** Local store shutdown – limited geographic relevance.  \n- **[6]** ExlAthena product description – vendor marketing page.  \n- **[8]** Sappi reliability engineer co‑op – job posting.  \n- **[12]** ServiceNow EAM buyer’s guide – vendor‑focused guide.  \n- **[14]** Operations Director job ad – recruitment posting.  \n- **[15]** Instagram post on FM trends – social media content, not news.  \n- **[16]** Sodexo facilities director job – recruitment.  \n- **[17]** Runwal Realty appointment – vendor announcement.  \n- **[18]** Plant Manager job – recruitment.  \n- **[20]** Arridex integrity platform – vendor product page.  \n- **[22]** Octave company profile – vendor information.  \n- **[23]** D&V consulting services – service‑selling page.",
    "model": "groq:openai/gpt-oss-120b",
    "citations_ok": true,
    "sources": [
     {
      "n": 1,
-     "title": "Beyond the Alert - Terrence O'Hanlon & Kushagra Thakur | Reliabilityweb.com",
-     "publisher": "Reliabilityweb",
-     "url": "https://reliabilityweb.com/reliability-engineering-2678621455",
-     "published_at": null
+     "title": "Reliability engineer recruitment: how to become one in FMCG",
+     "publisher": "trgfmcg.com",
+     "url": "https://www.trgfmcg.com/insights/reliability-engineer-recruitment-how-to-become-one-in-fmcg",
+     "published_at": "2026-12-29"
     },
     {
      "n": 2,
-     "title": "Sedin Technologies Upgrades Leading Saudi Facilities Management Provider to IBM Maximo Application Suite 9.1 on Google Cloud - PR Newswire UK",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNWWVza1c0cGdGcXY4ejNIWHNVMXYxMzFmOFhhbjJzV3E3d3NFV1cyUTVkWnA1NDlUYkhJcE1xWTlEWWV6X3JmY1hVMTlQOHdFbzQ1MjQ4Y3JGRmk2YkZ5bkIzelZqcThEclVETjR4UFAyaVBJMDRKY01PQV8xR2lFSktFS3BWR1NIZ2J3STBnMFlDcklKNzZLc0FKVE1TeTRMWEdPY2dkVzVlYmhISXhVVjIwNUJUTHdlcnhLUTdtMU50NkN6VUlVNWZJeEQyQ3BHTmc0c2t3VWJrNi1laVQ4clNoV1RLTGxtY0xuNkY2cG5EN3BGejNOWUpYRThGek9ZUWhpblB0TzBfYVBSamow?oc=5",
+     "title": "AI in Predictive Maintenance: A Guide for Reliability Teams",
+     "publisher": "augury.com",
+     "url": "https://www.augury.com/blog/machine-health/ai-in-predictive-maintenance",
      "published_at": "2026-12-29"
     },
     {
      "n": 3,
-     "title": "Staff Autonomy in Facility Management Organizations",
-     "publisher": "FacilitiesNet",
-     "url": "https://www.facilitiesnet.com/facilitiesmanagement/article/Staff-Autonomy-in-Facility-Management-Organizations--21225",
-     "published_at": "2026-12-29"
+     "title": "South Korea's Homeplus to Fully Shut Down Leased Stores by Jan. 10 as Elevator, Facility Management Halts and Tenants Told to Vacate - BigGo Finance",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTjBQZDQxb1ZrNlZQazBZcC15d3hFRUZVNTBPUklxTFNnaDY2S2dKLUN2Z21Na0pKMUc1QVNRdXJvN2t0a2VUVUJYcFNlN2NaUGhmQ0RIWWlISXJweHU4MkVERmU3aHVhNkNPeEVENTRveTAzZlE?oc=5",
+     "published_at": "2026-12-30"
     },
     {
      "n": 4,
-     "title": "The Office Has a New Job: Rethinking the Workplace in the Age of AI",
-     "publisher": "FacilitiesNet",
-     "url": "https://www.facilitiesnet.com/software/article/The-Office-Has-a-New-Job-Rethinking-the-Workplace-in-the-Age-of-AI--21226",
-     "published_at": "2026-12-29"
+     "title": "QRO in Industrial Assets: Reliability, Risk, and Costs",
+     "publisher": "inspenet.com",
+     "url": "https://inspenet.com/en/articles/qro-in-industrial-assets-reliability",
+     "published_at": "2026-12-28"
     },
     {
      "n": 5,
-     "title": "Predictive Maintenance Data: Proven 30-50% Downtime Cut",
-     "publisher": "allerin.com",
-     "url": "https://www.allerin.com/blog/predictive-maintenance-data-sensors",
-     "published_at": "2026-12-25"
+     "title": "Predictive Maintenance in Manufacturing: AI Use Cases, Data",
+     "publisher": "neuronimbus.com",
+     "url": "https://www.neuronimbus.com/blog/ai-predictive-maintenance-in-manufacturing",
+     "published_at": "2026-12-28"
     },
     {
      "n": 6,
-     "title": "Preventive Maintenance Intervals: How to Set and Adjust Them",
-     "publisher": "mpulsesoftware.com",
-     "url": "https://mpulsesoftware.com/blog/cmms/preventive-maintenance-intervals",
-     "published_at": "2026-12-25"
+     "title": "Predictive Maintenance Software for Manufacturing | ExlAthena",
+     "publisher": "exlathena.com",
+     "url": "https://www.exlathena.com/solutions/predictive-maintenance",
+     "published_at": "2026-12-27"
     },
     {
      "n": 7,
-     "title": "Being a Good Manager Means Putting the Ego Aside - Facilities Management Insights",
-     "publisher": "FacilitiesNet",
-     "url": "https://www.facilitiesnet.com/facilitiesmanagement/article/Being-a-Good-Manager-Means-Putting-the-Ego-Aside--21228",
-     "published_at": "2026-12-23"
+     "title": "Preventive vs Predictive Maintenance: The Difference (UK Guide)",
+     "publisher": "softwaredevelopment.co.uk",
+     "url": "https://www.softwaredevelopment.co.uk/blog/preventive-vs-predictive-maintenance",
+     "published_at": "2026-12-27"
     },
     {
      "n": 8,
-     "title": "Operational Excellence Engineer - Schreiber Foods Inc. | Dice.com",
-     "publisher": "dice.com",
-     "url": "https://www.dice.com/job-detail/5f3b1abc-09c4-4e1b-a560-58fdef85a49e",
-     "published_at": "2026-12-24"
+     "title": "Reliability Engineer Co-op Job Details | Sappi",
+     "publisher": "careers.sappi.com",
+     "url": "https://careers.sappi.com/job/Cloquet-Reliability-Engineer-Co-op/1422568533",
+     "published_at": "2026-12-27"
     },
     {
      "n": 9,
-     "title": "INDUSTRIAL EXCELLENCE PROFESSIONAL | OPmobility",
-     "publisher": "opmobility.com",
-     "url": "https://www.opmobility.com/careers/industrial-excellence-professional",
-     "published_at": "2026-12-23"
+     "title": "What are the definitive digital twin facilities management trends for 2026 and how do they impact B2B virtual utilities? | vuti.app",
+     "publisher": "vuti.app",
+     "url": "https://vuti.app/knowledge/what_are_the_definitive_digital_twin_facilities_management_trends_for_2026_and_how_do_they_impact_b2b_virtual_utilities.php",
+     "published_at": "2026-12-27"
     },
     {
      "n": 10,
-     "title": "Facility Asset Management: 2027 Guide - Operio",
-     "publisher": "operio.co",
-     "url": "https://operio.co/en/blog/facility-asset-management",
-     "published_at": "2026-12-23"
+     "title": "Data Center Selection for Long Term Efficiency and Reliability",
+     "publisher": "Building Operating Management",
+     "url": "https://www.facilitiesnet.com/datacenters/article/Data-Center-Selection-for-Long-Term-Efficiency-and-Reliability--21227",
+     "published_at": "2026-12-30"
     },
     {
      "n": 11,
-     "title": "Preventive Maintenance CMMS Software | Automated Work Orders",
-     "publisher": "softwareassociates.co.in",
-     "url": "https://www.softwareassociates.co.in/preventive-maintenance-cmms-software",
-     "published_at": "2026-12-22"
+     "title": "Aircraft Dispatch Reliability | NAAC Insights",
+     "publisher": "naac.com",
+     "url": "https://naac.com/insights/aircraft-dispatch-reliability-proactive-maintenance",
+     "published_at": "2026-12-26"
     },
     {
      "n": 12,
-     "title": "Senior Maintenance Reliability Engineer - Perdue Farms - Accomac, VA | Ladders",
-     "publisher": "theladders.com",
-     "url": "https://www.theladders.com/job/senior-maintenance-reliability-engineer-perduefarms-accomac-va_87957094?source=industry",
-     "published_at": "2026-12-22"
+     "title": "ServiceNow Enterprise Asset Management Buyer's Guide 2027",
+     "publisher": "stackingo.com",
+     "url": "https://www.stackingo.com/post/servicenow-enterprise-asset-management-buyers-guide",
+     "published_at": "2026-12-27"
     },
     {
      "n": 13,
-     "title": "East Campus CU Recharge grand opening: Thurs. Jan. 7 - University of Colorado Boulder",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcEs0WXlSQVZjcGtjWjdmSWdkZEt5TV80NUw3TU5HSmNFbzZFeHA5OTZiT0JoWVhUakYtdWhLSDdmQmwzMTNic2xIcXZreE1Qd1Vod1pOVlNLejVGX1ZJcVpmUlhsRG01Y1A0MDhyUjN1UUJ1VUVSQjdsMjl0SkFmOXZiSEZkRFJyVXpkdm00SXdFZw?oc=5",
+     "title": "What Deferred Maintenance Costs a Business",
+     "publisher": "globalbankingandfinance.com",
+     "url": "https://www.globalbankingandfinance.com/what-deferred-maintenance-costs-a-business",
      "published_at": "2026-12-28"
     },
     {
      "n": 14,
-     "title": "Modern technology supports historic Horse Cavalry Detachment mission - Army.mil",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaUtBclVUVDY2NUlhRENXeHF1M3laOFN6dzVXd3ZKcXM5SzNMZmNqal80Um92aXhRb0xsRzc0NnVxTllSTHk0TUpIMkdTRUhQNFZ6SktJU3ktZ2c0OHBxS2Q4cXdydER1R0x1VndFTjRaR09saWdpazNkVkF1aTBseDk1X20zblg0bkc3U3pSWjhwa25iOU0tMmNLaFR6ZlgteVBFS194MNIBrAFBVV95cUxOSVNodU9VVUNULS0xZEk5RlhZSVp6QTBWZkFvcUZXLXQyNFBlTzVZX013UmZRc2Q3WXVaTVk5YjVaQmd0SGo2NEFmb1NCd0RpSFU5a1hOMjZWVlBDOGZhbkYwTlVoY0xBdEk3dktPcGNHLTRrVlZCcEY1QnRUUmZlb0ItdVowaW53eTZkdGxfeFQ3Nll3Z2Fuc2NFRGdoWG85X1FTMWxHblBwOV84?oc=5",
-     "published_at": "2026-12-28"
+     "title": "Director of Operations — Lean Excellence & Growth | Jacksonville | JobLeads.com",
+     "publisher": "jobleads.com",
+     "url": "https://www.jobleads.com/us/job/director-of-operations-lean-excellence-growth--jacksonville--e1e473e20ec0f86ce9f5d4e04c21eadc4",
+     "published_at": "2026-12-25"
     },
     {
      "n": 15,
-     "title": "Food Safety Doesn't Stop at Sanitation: Why Maintenance Has Become a Critical Compliance Function | Processing Magazine",
-     "publisher": "Processing Magazine",
-     "url": "https://www.processingmagazine.com/maintenance-safety/article/55421062/food-safety-doesnt-stop-at-sanitation-why-maintenance-has-become-a-critical-compliance-function",
-     "published_at": null
+     "title": "Casa Grande PropCare on Instagram: \"𝐓𝐡𝐢𝐬 𝐘𝐞𝐚𝐫 𝐢𝐧 𝐅𝐌 𝐓𝐫𝐞𝐧𝐝𝐬: 𝐇𝐨𝐰 𝐋𝐞𝐬𝐬𝐨𝐧𝐬 𝐟𝐫𝐨𝐦 𝟐𝟎𝟐𝟔 𝐒𝐡𝐨𝐮𝐥𝐝 𝐒𝐡𝐚𝐩𝐞 𝐏𝐫𝐢𝐨𝐫𝐢𝐭𝐢𝐞𝐬 𝐟𝐨𝐫 𝟐𝟎𝟐𝟕 What if the biggest l…\"",
+     "publisher": "instagram.com",
+     "url": "https://www.instagram.com/p/DhZyMcCvLsD",
+     "published_at": "2026-12-26"
     },
     {
      "n": 16,
-     "title": "Condition Monitoring Prevents Six Hours Of Downtime And Saves 288,000 Bottles - Mena FN",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazNMUER5clNva01IZGNGV2VMc1B5amRqNUdyM1l4TGRSeEFEZ1VrVFQybFYyR25EanprTE8xV1VVeE5BUWZkMGtUaTlURWdMYWpNeXdZb210eTJ2NHJVZ0dFU1I2d19TTlZsR1RHNDFKNk1lRHRPSkhJdHlCVVBGUVNZMHU5azdrUWFVZWJ4U0lneElTVnh1VlduX3FfaTNsSW9ubGV3bUk3UQ?oc=5",
-     "published_at": "2026-12-24"
+     "title": "Sodexo Jobs: Overview | Sodexo",
+     "publisher": "jobs.us.sodexo.com",
+     "url": "https://jobs.us.sodexo.com/director-2-facilities-operations/job/P27-3538400-2",
+     "published_at": "2026-12-25"
     },
     {
      "n": 17,
-     "title": "Velosi AIMS® - Apps on Google Play",
-     "publisher": "play.google.com",
-     "url": "https://play.google.com/store/apps/details?id=com.vail_plant&hl=en_US",
+     "title": "Runwal Realty Appoints Sachin Agrawal As Head of Sales, CRM & Facility management - Realty Plus Magazine",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVzRhc08teWlsZGFydmVjaEdYcWVNd0Jiak5uVXN2VnpJNF84bUtlYk45NnllbURHdmhjMlpZdkZlajgxMVpKNDhwOGJnOUJDWVhpdlFvMXBpMk5qSjA1TjdxamI2Q2tmX2dZZUhSOTJYcDdoQnkwR0M1Nk5WRVVWdXk3dzMyQUZBVWRrSE9qZExfYVdBNXpKQTRzUC1wOXBFcFBSc3RWLWEyRkNzYU9kZHdTczYxUFBJMWRfMVlLaUQxcXZ0UUtjcTN3?oc=5",
+     "published_at": "2026-12-30"
+    },
+    {
+     "n": 18,
+     "title": "Plant Manager Job Details | ATS Automation",
+     "publisher": "jobs.atsautomation.com",
+     "url": "https://jobs.atsautomation.com/job/Souderton-Plant-Manager-PA-18964/1442500833",
+     "published_at": "2026-12-24"
+    },
+    {
+     "n": 19,
+     "title": "CoreWeave’s $6.1B Mississippi AI Data Center Investment",
+     "publisher": "facilitiesupgrade.com",
+     "url": "https://facilitiesupgrade.com/coreweaves-6-1-billion-mississippi-ai-data-center-a-new-era-for-us-digital-infrastructure",
+     "published_at": "2026-12-23"
+    },
+    {
+     "n": 20,
+     "title": "Integrity Assurance | Arridex",
+     "publisher": "arridex.com",
+     "url": "https://arridex.com/integrity-assurance",
+     "published_at": "2026-12-26"
+    },
+    {
+     "n": 21,
+     "title": "From Reactive to Predictive: How AI Can Transform Industrial Maintenance | AWS Builder Center",
+     "publisher": "builder.aws.com",
+     "url": "https://builder.aws.com/content/3NskS4Z9Y6QLSk7SBLe5nkM16Na/from-reactive-to-predictive-how-ai-can-transform-industrial-maintenance",
+     "published_at": "2026-12-23"
+    },
+    {
+     "n": 22,
+     "title": "Octave company profile: firmographics, business model, customers, competitors | akta.pro",
+     "publisher": "akta.pro",
+     "url": "https://akta.pro/company-profiles/00q5gqu/octave",
+     "published_at": "2026-12-25"
+    },
+    {
+     "n": 23,
+     "title": "Factory Setup & Manufacturing Plant Consulting Services in India | D&V Business Consulting",
+     "publisher": "dvconsulting.co.in",
+     "url": "https://www.dvconsulting.co.in/factory-setup-manufacturing-plant-consulting-services-in-india",
      "published_at": "2026-12-23"
     }
    ]
