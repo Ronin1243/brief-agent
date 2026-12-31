@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-30T06:53:13+00:00",
+ "built_at": "2026-12-31T06:47:12+00:00",
  "items": [
   {
    "id": "cs-2026-renfe-renfe-validates-predictive-maintenance-f",
@@ -7661,6 +7661,71 @@
    "extracted_by": "groq:openai/gpt-oss-20b",
    "score": 0.26,
    "score_reason": "Vendor-reported | 0 verified result(s) | year not stated | topic 0.67"
+  },
+  {
+   "id": "cs-nd-kazakhstan-temir-zho-leo-satellite-connectivity-deployment-on",
+   "slug": "cs-nd-kazakhstan-temir-zho-leo-satellite-connectivity-deployment-on",
+   "type": "case_study",
+   "subtype": null,
+   "title": "LEO Satellite Connectivity Deployment on Kazakhstan's National Railway",
+   "standfirst": "Kazakhstan Temir Zholy partnered with Eutelsat to deploy low Earth orbit satellite connectivity on the rail route between Astana and Almaty.",
+   "industry": "railways",
+   "region": "other",
+   "country": null,
+   "year": null,
+   "published_at": null,
+   "topics": [],
+   "image": {
+    "url": "https://www.eutelsat.com/sites/default/files/2026-07/IMAGE_Hero_Casestudy_National-railway-network-operators-Kazakhstan.webp",
+    "source": "og",
+    "credit": "Image: eutelsat.com",
+    "credit_url": "https://www.eutelsat.com/mediacentre/case-study/railway-network-solution-case-study-ktz-kazakhstan",
+    "alt": "LEO Satellite Connectivity Deployment on Kazakhstan's National Railway"
+   },
+   "status": "published",
+   "organisation": "Kazakhstan Temir Zholy (KTZ)",
+   "partners": [
+    "Eutelsat"
+   ],
+   "asset": "rolling stock",
+   "technologies": [
+    "LEO satellite connectivity",
+    "onboard Wi-Fi",
+    "telemetry",
+    "ruggedised rail-certified hardware"
+   ],
+   "context": "Kazakhstan has 16,000 kilometres of railway traversing remote steppes, mountainous terrain, and extreme climates carrying millions of passengers and freight.",
+   "challenge": "Persistent terrestrial connectivity gaps along remote corridors created blind spots for passenger internet, real-time train positioning, signalling, and telemetry for predictive maintenance.",
+   "approach": "KTZ piloted Eutelsat's LEO satellite architecture with ruggedised, rail-certified hardware to provide high-speed, low-latency connectivity on the 17-hour Astana to Almaty line.",
+   "lessons": null,
+   "outcome_quote": "The deployment of Eutelsat's satellite solution delivered measurable improvements for passengers and staff on the Almaty to Astana line.",
+   "results": [
+    {
+     "value": "50-100 Mbps",
+     "label": "passenger internet speed delivered in challenging conditions",
+     "quote": "We have demonstrated that even in challenging conditions, it is possible to provide passengers with high-speed (50-100 Mbps) and stable internet.",
+     "source_n": 1
+    }
+   ],
+   "evidence": "vendor",
+   "corroborated": false,
+   "project_year": null,
+   "url": "https://www.eutelsat.com/mediacentre/case-study/railway-network-solution-case-study-ktz-kazakhstan",
+   "publisher": "eutelsat.com",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Railway Network Solution Case Study: KTZ Kazakhstan | Eutelsat",
+     "publisher": "eutelsat.com",
+     "url": "https://www.eutelsat.com/mediacentre/case-study/railway-network-solution-case-study-ktz-kazakhstan",
+     "published_at": null,
+     "accessed_at": "2026-12-31",
+     "evidence": "vendor"
+    }
+   ],
+   "extracted_by": "models/gemini-3.8-flash",
+   "score": 0.243,
+   "score_reason": "Vendor-reported | 1 verified result(s) | year not stated | topic 0.00"
   },
   {
    "id": "cs-nd-cross-river-rail-a-digital-twin-helps-australias-newest-s",
