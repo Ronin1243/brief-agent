@@ -13307,5 +13307,94 @@
   },
   "model": "models/gemini-3.8-flash",
   "at": "2026-12-30T06:45:47+00:00"
+ },
+ "eutelsat.com/mediacentre/case-study/railway-network-solution-case-study-ktz-kazakhstan": {
+  "data": {
+   "kind": "case_study",
+   "reason": "It presents a named railway operator (KTZ) and vendor (Eutelsat), an operational problem (connectivity gaps in remote corridors), an implemented solution (LEO satellite connectivity deployment), and measured operational results.",
+   "organisation": "Kazakhstan Temir Zholy (KTZ)",
+   "partners": [
+    "Eutelsat"
+   ],
+   "country": "Kazakhstan",
+   "asset": "rolling stock",
+   "technologies": [
+    "LEO satellite connectivity",
+    "onboard Wi-Fi",
+    "telemetry",
+    "ruggedised rail-certified hardware"
+   ],
+   "title": "LEO Satellite Connectivity Deployment on Kazakhstan's National Railway",
+   "standfirst": "Kazakhstan Temir Zholy partnered with Eutelsat to deploy low Earth orbit satellite connectivity on the rail route between Astana and Almaty.",
+   "context": "Kazakhstan has 16,000 kilometres of railway traversing remote steppes, mountainous terrain, and extreme climates carrying millions of passengers and freight.",
+   "challenge": "Persistent terrestrial connectivity gaps along remote corridors created blind spots for passenger internet, real-time train positioning, signalling, and telemetry for predictive maintenance.",
+   "approach": "KTZ piloted Eutelsat's LEO satellite architecture with ruggedised, rail-certified hardware to provide high-speed, low-latency connectivity on the 17-hour Astana to Almaty line.",
+   "lessons": null,
+   "outcome_quote": "The deployment of Eutelsat's satellite solution delivered measurable improvements for passengers and staff on the Almaty to Astana line.",
+   "results": [
+    {
+     "value": "50-100 Mbps",
+     "label": "passenger internet speed delivered in challenging conditions",
+     "quote": "We have demonstrated that even in challenging conditions, it is possible to provide passengers with high-speed (50-100 Mbps) and stable internet."
+    }
+   ],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": "2025",
+   "publisher_type": "vendor"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-31T06:43:42+00:00",
+  "html_date": ""
+ },
+ "wsp.com/en-gb/insights/digital-asset-management": {
+  "data": {
+   "kind": "review",
+   "reason": "The page is a thought-leadership article discussing trends and factors driving innovation in digital asset management with general examples, rather than a dedicated case study of a specific project.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": "2025-09-08",
+   "published_date_quote": "08 September 2025",
+   "project_year": null,
+   "publisher_type": "consultant"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-31T06:43:53+00:00"
+ },
+ "tuv.com/tw-en/rail/capabilities/operation-maintenance/condition-based-maintenance-condition-monitoring": {
+  "data": {
+   "kind": "product_page",
+   "reason": "This is a service capability and marketing page detailing TÜV Rheinland's condition-based maintenance consulting and monitoring offerings, not a specific project case study.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2026-12-31T06:44:04+00:00"
  }
 }
