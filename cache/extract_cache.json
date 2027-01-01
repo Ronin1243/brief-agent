@@ -13396,5 +13396,42 @@
   },
   "model": "models/gemini-3.8-flash",
   "at": "2026-12-31T06:44:04+00:00"
+ },
+ "mobility.siemens.com/global/en/transform-mobility/innovation/digital-twin-rail.html": {
+  "data": {
+   "kind": "product_page",
+   "reason": "The page describes Siemens Mobility’s digital‑twin solution and its applications, but does not present a specific organisation’s problem, the work performed and a measured outcome required for a case study.",
+   "organisation": "Siemens Mobility",
+   "partners": [
+    "TU Graz",
+    "ÖBB"
+   ],
+   "country": null,
+   "asset": "rolling stock, rail infrastructure",
+   "technologies": [
+    "digital twin",
+    "Industrial Metaverse",
+    "IoT",
+    "Railigent X",
+    "BIM",
+    "WebXR",
+    "AR",
+    "VR"
+   ],
+   "title": "The comprehensive digital twin for rail",
+   "standfirst": "Siemens Mobility presents a digital twin covering the full lifecycle of rail assets, enabling engineering improvements, cost savings and predictive maintenance.",
+   "context": "The rail industry manages long‑lifecycle assets such as rolling stock and infrastructure, requiring tools that span design, production and operation.",
+   "challenge": "Traditional document‑based processes and time‑based maintenance struggle to handle the complexity and data quality across the asset lifecycle.",
+   "approach": "Siemens Mobility offers a comprehensive digital twin and Industrial Metaverse that creates product, production and operation twins, integrating real‑time sensor data for simulation, optimisation and condition‑based maintenance.",
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "groq:openai/gpt-oss-120b",
+  "at": "2027-01-01T07:13:45+00:00"
  }
 }
