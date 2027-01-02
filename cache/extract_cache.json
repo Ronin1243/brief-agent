@@ -13433,5 +13433,55 @@
   },
   "model": "groq:openai/gpt-oss-120b",
   "at": "2027-01-01T07:13:45+00:00"
+ },
+ "mobility.siemens.com/uk/en/portfolio/digital-solutions-software/digital-services/digital-depot.html": {
+  "data": {
+   "kind": "product_page",
+   "reason": "The page is a marketing and product overview for Siemens Mobility's Digital Depot offering rather than a specific case study of a completed project.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2027-01-02T06:41:04+00:00"
+ },
+ "mobility.siemens.com/global/en/portfolio/rail-services/depot-service-network/rail-service-center-dortmund.html": {
+  "data": {
+   "kind": "product_page",
+   "reason": "This is a vendor service and facility overview page marketing the capabilities, infrastructure, and maintenance offerings of Siemens Mobility's Rail Service Center Dortmund, rather than a case study addressing a specific challenge.",
+   "organisation": null,
+   "partners": [],
+   "country": null,
+   "asset": null,
+   "technologies": [],
+   "title": null,
+   "standfirst": null,
+   "context": null,
+   "challenge": null,
+   "approach": null,
+   "lessons": null,
+   "outcome_quote": null,
+   "results": [],
+   "published_date": null,
+   "published_date_quote": null,
+   "project_year": null,
+   "publisher_type": "vendor"
+  },
+  "model": "models/gemini-3.8-flash",
+  "at": "2027-01-02T06:41:19+00:00"
  }
 }
