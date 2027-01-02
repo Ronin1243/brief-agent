@@ -1,119 +1,161 @@
 {
- "built_at": "2027-01-01T07:16:34+00:00",
+ "built_at": "2027-01-02T06:45:17+00:00",
  "items": [
   {
    "type": "brief",
    "title": "Today's brief",
-   "published_at": "2027-01-01",
-   "built_at": "2027-01-01T07:16:31+00:00",
-   "markdown": "# IMA Daily Intelligence Brief  \n**01 January 2027**\n\n## At a glance  \nEnterprises are accelerating digital and data‑driven asset strategies: OpenGov reports 117 new enterprise asset‑management go‑lives, while a Korean county saved over KRW 1.3 bn by shifting projects in‑house. In India, preventive data‑center upkeep is being linked to lower outages and emissions, and a new thermographic reporting framework is urging maintenance teams to act on condition data rather than images.\n\n## Physical Asset Management  \n\n**OpenGov Accelerates Enterprise Asset Management Momentum with 117 Customer Go-Lives in 2026**  \nGoogle News | 31 Dec 2026  \n\nOpenGov announced that 117 customers completed go‑live implementations of its enterprise asset‑management solution during 2026, indicating rapid adoption across sectors.  \n\n*Why it matters:* Faster roll‑outs mean more organisations can leverage integrated asset data for planning, budgeting and reliability decisions.  \n\n[Read the original](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS1hDMlBmRDVFNlF1dzRva09wWk5kaG1MaU5CUTE1X2dtc0E5dXZOWlBmcEhsdURVQWNjbDY4MXVVV3RsWW9EV25zSFk2VVVtY1p1OElHaHdSeEs0X18xWnhmNllTTmd1UTBsMGxCV1ItREFMNExiZnlwNHVZaEVqNDhYS3RnOHQ1Y2ZheW1jcVdidXZmSjhWMm91UFV3eXpWN3RGTEJRejBNck9qZ3dWUktqdjVCa2t4RkgteDNzNjdkM2Zvd0FrdzFTRUpqa0hYeTE0TUlkTzBndmtZX3g3eQ?oc=5)  \n\n## Facilities Management  \n\n**Changnyeong County Facilities Management Corporation Saves KRW 1.32 Billion Through In‑House Projects**  \n아시아경제 | 1 Jan 2027  \n\nThe county’s facilities arm cut costs by KRW 1.32 bn by moving projects from external contractors to internal teams, demonstrating the financial upside of building internal capability.  \n\n*Why it matters:* Demonstrates a tangible ROI for organisations that invest in internal project delivery and workforce development.  \n\n[Read the original](https://news.google.com/rss/articles/CBMicEFVX3lxTE1OYXVEb3llYnF3aWhfS1F3UnVvWldtazYybHlzWVJ1R3NqeXg4NFYzck90Tmc0QmdjbTVLR093NEtwbEJvdzg5dm4tRXdzRlQtUk9tWWNUTTV2X0hjamVfQWJaUGR3RW9VS0RGcm93TVU?oc=5)  \n\n**US Hard Facilities Management Valuation 2026: Contracts**  \ndealflowagent.com | 26 Dec 2026  \n\nSummary not available from source.  \n\n[Read the original](https://www.dealflowagent.com/blog/valuing-us-hard-facilities-management-business-2026-contracts-multiples)  \n\n## Maintenance Management  \n\n**Preventive data center maintenance can cut outages, energy use and emissions in India**  \nET CIO | 1 Jan 2027  \n\nA study highlights that routine preventive maintenance in Indian data centres reduces unplanned outages, lowers energy consumption and cuts associated carbon emissions.  \n\n*Why it matters:* Reinforces the business case for scheduled upkeep as a lever for reliability and sustainability targets.  \n\n[Read the original](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbjRhWm1jeFBrQUVRVU95QnhIeWhjY2dLWmdjR29aclM2eU5xQnY1MmtKcEJZMG5VSkQwVGJCU0JjT09EcTcyQU9tN3l5eTZJWU9rU0lWUmZPa3lGNUpFY1k5eTRBNlp1NHVEcFp3eE9XOEVOYzNRNXE2c3JIQ2lmRWRxSkJOTlpiMUFtVGhnWlo5Q1BoNEZoVXNpV2YtMDk5Rk13TlFvTDhVX3Qya052dEZLbEJoSDJkbWY3LUhmRXhZSHVHMUpjZHNZMVZQTGlLT1dXRXJkQllZTzVud3dMamVCSHp6SkXSAewBQVVfeXFMUG9NdWxRNmRubVJ4eGV2bkk0ZVRXV1N1SEo2MmlQTG5LMm5tcWsyckIyWVFFOW9aT2RabjNqNjhKS0F4NktLNjdDZ2pmamVnVzdkSmw2czVSYVU4OWxWeUhVek1yYVIzLUM1dzVZVEdGVU9sdVh0Sk8yQUhaVkRoa05wMk9IcVdlaTdJeGxlY1E4QlhtZ3NILUE4UENfekVOeU9MNHRWMmxzVTVEWUNLc3UtSjZXVE54XzUxZEtkQmZaaXF0Sm5MLUIwMmgzRFBfNnR1U3N5bXdpc1ZlTjdCMi1QckNQNGJrT1E0enY?oc=5)  \n\n**Thermographic reports that drive action: structure, severity criteria and prioritization**  \nReliabilityweb.com | date not stated  \n\nThe article argues that thermographic surveys must move beyond image archives to provide clear severity rankings and actionable work orders, helping teams prioritize limited resources.  \n\n*Why it matters:* Offers a practical framework to turn condition‑monitoring data into effective maintenance planning.  \n\n[Read the original](https://reliabilityweb.com/thermographic-reports-that-drive-action-structure-severity-criteria-and-prioritization)  \n\n**Cenmed Launches Vueline™ – an Intelligent Laboratory CMMS and Asset Management Platform Built for Life Sciences**  \nNewswire | 1 Jan 2027 | Vendor announcement  \n\nCenmed introduced Vueline™, a CMMS tailored for laboratory environments, integrating asset tracking, work‑order management and compliance features.  \n\n*Why it matters:* Provides life‑science labs with a purpose‑built digital tool to improve equipment uptime and regulatory adherence.  \n\n[Read the original](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQlJKUlZ6aERwRm1MSmZaOGFuUHEyUFpYRkJNTU1zdVR1LWlfYTBYX3U2R0hTOHloajNOcm9KT1dDTDNHRko2OGZ5UzlwbVlCLWphWUJ6NEtQSEhQOUJFNjE3VlA3NmM3VDdSZ0R2MDR4NGYyWFVCNnc3SWlqMjY5RTg3eDZ4cVdmWkF1WjVKUTlrbDNJZDc4UzREOGFtZFkzVHhNdVhXWlM4ZzdSa0Iya3ZQaGpEbFpjY0ZwV3ktOUFOX2VaM245ZWtoS2RkTWN1V08zU2pMd1ZPVXZfZFpJY1VaTkM?oc=5)  \n\n## Themes  \n\n**Interpretation:** Items 6 and 8 both underscore a shift toward proactive, data‑driven maintenance—preventive scheduling to curb outages and structured condition‑monitoring (thermography) to prioritize work. This convergence suggests growing industry emphasis on turning sensor and inspection data into concrete reliability actions.  \n\n## Thin coverage  \n\n- Reliability Engineering – no independent news items this cycle.  \n- Operations Management – no independent news items this cycle.  \n\n## Excluded  \n\n- **1** – Job posting, not an industry development.  \n- **3** – General CMMS overview article, educational rather than news.  \n- **4** – Job description, not an industry development.  \n- **7** – Vendor product description; not independent news.  \n- **9** – How‑to guide on digital transformation; educational content.  \n- **10** – Ranked software list; promotional rather than news.  \n- **12** – Software review; not a news development.  \n- **14** – Educational article on predictive maintenance in Japanese; no news angle.  \n- **15** – Staff appointment announcement; not a broader industry development.",
-   "model": "groq:openai/gpt-oss-120b",
+   "published_at": "2027-01-02",
+   "built_at": "2027-01-02T06:45:13+00:00",
+   "markdown": "# IMA Daily Intelligence Brief\n**02 January 2027**\n\n## At a glance\nDisruption to facilities management contractor payments at South Korean retail chain Homeplus has triggered potential store closures due to statutory regulations requiring stationed facilities and safety staff. On the plant floor, operational guidance from a Malaysian packaging line demonstrates how matching predictive versus preventive maintenance to specific component failure modes controls instrumentation costs. Meanwhile, survey data shows energy management and HVAC sub-metering remain the primary operational targets for facility managers deploying artificial intelligence.\n\n## Facilities Management\n\n**Homeplus Funding Crunch Fallout Spreads to Tenant Businesses ... Store Operations at Risk From the 10th of Next Month**\nen.fnnews.com | 2026-12-30\n\nHomeplus notified retail tenants that store operations may be suspended from January 10 due to delayed payments to facilities management contractors, resulting in localized power cutoffs and restricted use of elevators and moving walkways. Under South Korean safety statutes, commercial buildings cannot legally operate without certified facilities and safety personnel stationed on-site.\n\n*Why it matters:* Highlights that facilities management contracts are a critical operational dependency, where vendor payment disputes can force immediate facility shutdowns under statutory life-safety laws.\n\n[Read the original](https://en.fnnews.com/news/202612301053577074)\n\n**Mr. J’s Story Corner on Instagram: \"Today's trending subject in technology, asset management and facility management: energy optimisatio…\"**\ninstagram.com | 2026-12-28\n\nAn IFMA survey of 260 U.S. facility managers indicates that tracking and controlling energy use is the most common current and planned application for AI and smart-building systems, with 22% seeing it as the area of highest long-term potential. In the UAE, Dubai Municipality published an Existing Buildings Greening Guide establishing operational efficiency standards and recommending dedicated sub-metering for chillers, pumps, and air handling units.\n\n*Why it matters:* Confirms energy management as the primary ROI driver for smart facility investments and highlights increasing regulatory pressure for granular HVAC and pump monitoring.\n\n[Read the original](https://www.instagram.com/p/DhgAGhWiUE5)\n\n**BluePeak Facility Managers targets improved property operations with 18 years of expertise - PM News Nigeria**\nGoogle News | 2027-01-01\n\nSummary not available from source\n\n[Read the original](https://news.google.com/rss/articles/CBMixwFBVV95cUxPdWtsWmxudnowYkR3TG9tSHdFdC15YW5WTE1uQmFHanB2LTZlUmlYdHFzODk0aU5vVXd6YzdJWF92ZjZMRGRsRFNqcEVfclNVM0o1QU1VZEhuRVpsWmdiVGpuMUkwV1lKdXNNYzNWdHNIMTRMM0pnT25VbXRCYzMzY2xJM3R0NVNJR1hJT19HbmcxQkpCUUY0MjJ6UEEtTUZHZGJDeDM5THFUZndmQWV6S1RuYTlOcllCbG42NFRuQzA4QTNXc1U4?oc=5)\n\n## Maintenance Management\n\n**Predictive vs Preventive Maintenance: Pick per Failure Mode**\ndnc-automation.com | 2026-12-27\n\nA deployment framework from a Malaysian packaging line outlines criteria to choose between predictive and preventive maintenance across individual component failure modes, evaluating load cells, cutter blades, and conveyor bearings through cost tests, failure-type evaluations, and threshold data logged by PLCs or CMMS software.\n\n*Why it matters:* Provides a structured method to prevent over-investing in predictive sensor hardware where calendar- or usage-based preventive maintenance remains more cost-effective.\n\n[Read the original](https://www.dnc-automation.com/predictive-vs-preventive-maintenance)\n\n**Preventive maintenance cuts outages and emissions in Indian data centers - ET Datacenters**\nGoogle News | 2027-01-01\n\nSummary not available from source\n\n[Read the original](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQa3V6NkxxT2FFVkxvSUhRQUNfMVV1d0tzT3Jadld5eHVyY0phcGdQcVpXWkVnX2xFUUc1MU5ESTBPMEtjeW5WdVd1dXVxUWE4TkFOalJiV3BoUEttOC14emJLZTZ1X0F6TUlrUk05VDg1WnMtSWdfZllUbTBoR1FUQUJ3VDNLQkd6VTNHMF9DNTkza2xXdlVsSE5TSEl5THNkRVdhVGhOZ0lBaUdZZ3AxZ0lrUkMyVUJsNk1TM3B0cE82U3lPUS0yVG1VOHREWkVNaEcyak1oY054TU9samNKcGtOeWpUNlExb0wwVjNEd1BOVEk5TnpkM3J30gH_AUFVX3lxTE5xSGtIRlRHQlpGZU0xVmQ2VnlTSnBKcWNVVGlseFc0NmhoY19IVHRLT0NKUkVoenlHNFVZeDBqZVF3V3M3RWI0VTJoRDZWZm9GdDNmSW1mT3ZadHJSYzB0TWlST1F2S2JxaDdMSFo1OE1Nd3RCVm0wVmJUUWp0N1JVNFJUa0xuMWJzYVZTM0kyLTNsMmxwVGdmMmpOb2tnYk9kNDE1dDgtZVlUYlVETjltUlFsR3FkOWhnQk1hcjQ0Vkg2enBybmh1TEFPdXY0dDRoMDhuV2h2NzNIUXM2NEp6Q3JETGljMmtHLXZyVTlhY2xpaGpJSERzQ3NYRlU2TQ?oc=5)\n\n## Operations Management\n\n**Digital Twins and Telemetry Drive OEE Gains in Mexico - Mexico Business News**\nGoogle News | 2026-12-31\n\nSummary not available from source\n\n[Read the original](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMXc5alNSVkV0aU1XekZiai0wQzlpalFZZzhjaGk1Z0VoQktaVGxMQjZZT0dVWGswS0hQX285UHJqTmVkb0Q1NERYLWgyN0pENDVVT0F1Z29zZ25zZXE3TGdrd0dlYjlrQXJPZ1BvZTNvT0p0ZFVwelRSRlh1ZENrcXZ5WW5jTm9zLXExRnRnalM3ZXhTR2JxNFFB?oc=5)\n\n## Physical Asset Management\n\n**Irth Asset Integrity - yespress.io**\nGoogle News | 2026-12-31\n\nSummary not available from source\n\n[Read the original](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XV0pEZjhTX1phUmpfb1pKYVpxRk5QMjladC1SS2FyTnBIQVZrbjJJangyNmNSN3h3ZjZqUkphelZfNEhJcXlKMFRYOEZOeFM3RWc?oc=5)\n\n## Themes\nNo cross-source pattern in today's material.\n\n## Thin coverage\n- **Reliability Engineering:** No eligible developments; candidate items were restricted to recruitment postings and generic educational summaries.\n- **Operations Management:** Limited to a single headline-only item regarding digital twins and telemetry in Mexico.\n- **Physical Asset Management:** Limited to a single headline-only item regarding asset integrity.\n\n## Excluded\n- [1] Plant Manager @ Kela Technologies | Lux Capital Job Board: Recruitment listing.\n- [2] Manufacturing performance improvement services | EY - Global: Consultancy service offering.\n- [3] Technologist, Process Engineering and Operations Excellence - Western Digital | Built In: Recruitment listing.\n- [4] How Industrial AI Works: From Smart Factories to Autonomous Manufacturing | Gate EU: Introductory educational explainer rather than industry news.\n- [5] Top 10 Asset Performance Management (Industrial) Platforms: Features, Benefits, and Comparison – SurgeryPlanet: Commercial software directory and buyer's guide.\n- [7] Top Facility Management Resources of 2026: IFMA’s Year-End Roundup: Institutional annual link roundup.\n- [8] What is a CMMS? Features, Benefits, Types, and How it Works | ezo.io: Basic educational guide for entry-level audiences.\n- [9] Maintenance Assessment Test | halajeddah.mediaoneonline.com: SEO-oriented content marketing.\n- [11] 10 Best Enterprise Asset Management (EAM) Software in 2026 | facilio.com: Vendor software comparison listicle.\n- [12] Senior Engineer, Reliability / Apotex Inc. | Eluta.ca: Recruitment listing.\n- [13] Top 10 Best Maintenance Management Software for 2027 | 9cv9: Commercial software listicle.\n- [15] Multisoft Systems Offers IBM Maximo Training to Develop Enterprise Asset Management Skills -- Multisoft Systems | PRLog: Training course advertisement.\n- [16] Operations & Maintenance | primo.ai: Generic maintenance explainer referencing historical 2021 content.\n- [21] Odoo Maintenance Module vs a CMMS | Productoo P4: Vendor product comparison and marketing page.",
+   "model": "models/gemini-3.8-flash",
    "citations_ok": true,
    "sources": [
     {
      "n": 1,
-     "title": "Power Generation Reliability Engineering Leader | Climatebase",
-     "publisher": "climatebase.org",
-     "url": "https://climatebase.org/job/79859640/power-generation-reliability-engineering-leader?source=job_directory&queryID=5533c55ee579816ae0448d038eeb30ad",
-     "published_at": "2026-12-30"
-    },
-    {
-     "n": 2,
-     "title": "OpenGov Accelerates Enterprise Asset Management Momentum with 117 Customer Go-Lives in 2026 - PR Newswire",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS1hDMlBmRDVFNlF1dzRva09wWk5kaG1MaU5CUTE1X2dtc0E5dXZOWlBmcEhsdURVQWNjbDY4MXVVV3RsWW9EV25zSFk2VVVtY1p1OElHaHdSeEs0X18xWnhmNllTTmd1UTBsMGxCV1ItREFMNExiZnlwNHVZaEVqNDhYS3RnOHQ1Y2ZheW1jcVdidXZmSjhWMm91UFV3eXpWN3RGTEJRejBNck9qZ3dWUktqdjVCa2t4RkgteDNzNjdkM2Zvd0FrdzFTRUpqa0hYeTE0TUlkTzBndmtZX3g3eQ?oc=5",
-     "published_at": "2026-12-31"
-    },
-    {
-     "n": 3,
-     "title": "What Is CMMS Software? Maintenance System Explained",
-     "publisher": "kirtas-tech.com",
-     "url": "https://kirtas-tech.com/what-is-cmms-software",
-     "published_at": "2026-12-29"
-    },
-    {
-     "n": 4,
-     "title": "Operational Excellence Champion at Takeda Pharmaceutical",
-     "publisher": "jobs.takeda.com",
-     "url": "https://jobs.takeda.com/job/tianjin/operational-excellence-champion/1113/105197546992",
-     "published_at": "2026-12-29"
-    },
-    {
-     "n": 5,
-     "title": "Changnyeong County Facilities Management Corporation Saves KRW 1.32 Billion Through In-House Projects - 아시아경제",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OYXVEb3llYnF3aWhfS1F3UnVvWldtazYybHlzWVJ1R3NqeXg4NFYzck90Tmc0QmdjbTVLR093NEtwbEJvdzg5dm4tRXdzRlQtUk9tWWNUTTV2X0hjamVfQWJaUGR3RW9VS0RGcm93TVU?oc=5",
+     "title": "Plant Manager @ Kela Technologies | Lux Capital Job Board",
+     "publisher": "jobs.luxcapital.com",
+     "url": "https://jobs.luxcapital.com/companies/kela-technologies/jobs/104446032-plant-manager",
      "published_at": "2027-01-01"
     },
     {
+     "n": 2,
+     "title": "Manufacturing performance improvement services | EY - Global",
+     "publisher": "ey.com",
+     "url": "https://www.ey.com/en_pk/services/consulting/smart-factory",
+     "published_at": "2027-01-01"
+    },
+    {
+     "n": 3,
+     "title": "Technologist, Process Engineering and Operations Excellence - Western Digital | Built In",
+     "publisher": "builtin.com",
+     "url": "https://builtin.com/job/technologist-process-engineering-and-operations-excellence/13761341",
+     "published_at": "2027-01-01"
+    },
+    {
+     "n": 4,
+     "title": "How Industrial AI Works: From Smart Factories to Autonomous Manufacturing | Gate EU",
+     "publisher": "gate.com",
+     "url": "https://www.gate.com/en-eu/learn/articles/-how-industrial-ai-works-smart-factories/302",
+     "published_at": "2026-12-31"
+    },
+    {
+     "n": 5,
+     "title": "Top 10 Asset Performance Management (Industrial) Platforms: Features, Benefits, and Comparison – SurgeryPlanet",
+     "publisher": "surgeryplanet.com",
+     "url": "https://www.surgeryplanet.com/blog/top-10-asset-performance-management-industrial-platforms-features-benefits-and-comparison",
+     "published_at": "2026-12-31"
+    },
+    {
      "n": 6,
-     "title": "Preventive data center maintenance can cut outages, energy use and emissions in India - ET CIO",
+     "title": "Preventive maintenance cuts outages and emissions in Indian data centers - ET Datacenters",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbjRhWm1jeFBrQUVRVU95QnhIeWhjY2dLWmdjR29aclM2eU5xQnY1MmtKcEJZMG5VSkQwVGJCU0JjT09EcTcyQU9tN3l5eTZJWU9rU0lWUmZPa3lGNUpFY1k5eTRBNlp1NHVEcFp3eE9XOEVOYzNRNXE2c3JIQ2lmRWRxSkJOTlpiMUFtVGhnWlo5Q1BoNEZoVXNpV2YtMDk5Rk13TlFvTDhVX3Qya052dEZLbEJoSDJkbWY3LUhmRXhZSHVHMUpjZHNZMVZQTGlLT1dXRXJkQllZTzVud3dMamVCSHp6SkXSAewBQVVfeXFMUG9NdWxRNmRubVJ4eGV2bkk0ZVRXV1N1SEo2MmlQTG5LMm5tcWsyckIyWVFFOW9aT2RabjNqNjhKS0F4NktLNjdDZ2pmamVnVzdkSmw2czVSYVU4OWxWeUhVek1yYVIzLUM1dzVZVEdGVU9sdVh0Sk8yQUhaVkRoa05wMk9IcVdlaTdJeGxlY1E4QlhtZ3NILUE4UENfekVOeU9MNHRWMmxzVTVEWUNLc3UtSjZXVE54XzUxZEtkQmZaaXF0Sm5MLUIwMmgzRFBfNnR1U3N5bXdpc1ZlTjdCMi1QckNQNGJrT1E0enY?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQa3V6NkxxT2FFVkxvSUhRQUNfMVV1d0tzT3Jadld5eHVyY0phcGdQcVpXWkVnX2xFUUc1MU5ESTBPMEtjeW5WdVd1dXVxUWE4TkFOalJiV3BoUEttOC14emJLZTZ1X0F6TUlrUk05VDg1WnMtSWdfZllUbTBoR1FUQUJ3VDNLQkd6VTNHMF9DNTkza2xXdlVsSE5TSEl5THNkRVdhVGhOZ0lBaUdZZ3AxZ0lrUkMyVUJsNk1TM3B0cE82U3lPUS0yVG1VOHREWkVNaEcyak1oY054TU9samNKcGtOeWpUNlExb0wwVjNEd1BOVEk5TnpkM3J30gH_AUFVX3lxTE5xSGtIRlRHQlpGZU0xVmQ2VnlTSnBKcWNVVGlseFc0NmhoY19IVHRLT0NKUkVoenlHNFVZeDBqZVF3V3M3RWI0VTJoRDZWZm9GdDNmSW1mT3ZadHJSYzB0TWlST1F2S2JxaDdMSFo1OE1Nd3RCVm0wVmJUUWp0N1JVNFJUa0xuMWJzYVZTM0kyLTNsMmxwVGdmMmpOb2tnYk9kNDE1dDgtZVlUYlVETjltUlFsR3FkOWhnQk1hcjQ0Vkg2enBybmh1TEFPdXY0dDRoMDhuV2h2NzNIUXM2NEp6Q3JETGljMmtHLXZyVTlhY2xpaGpJSERzQ3NYRlU2TQ?oc=5",
      "published_at": "2027-01-01"
     },
     {
      "n": 7,
-     "title": "Industrial Chiller COP Benchmarks and Efficiency Guide",
-     "publisher": "ifactoryapp.com",
-     "url": "https://ifactoryapp.com/blog/industrial-chiller-cop-benchmarks-efficiency",
-     "published_at": null
-    },
-    {
-     "n": 8,
-     "title": "Thermographic reports that drive action: structure, severity criteria and prioritization | Reliabilityweb.com",
-     "publisher": "Reliabilityweb",
-     "url": "https://reliabilityweb.com/thermographic-reports-that-drive-action-structure-severity-criteria-and-prioritization",
-     "published_at": null
-    },
-    {
-     "n": 9,
-     "title": "How to Build a Digital Facility Transformation Strategy — Campus Pro",
-     "publisher": "blog.campuspro-fm.com",
-     "url": "https://blog.campuspro-fm.com/how-to-build-digital-facility-transformation-strategy",
+     "title": "Top Facility Management Resources of 2026: IFMA’s Year-End Roundup",
+     "publisher": "IFMA",
+     "url": "https://blog.ifma.org/top-facility-management-resources-of-2026-ifmas-year-end-roundup",
      "published_at": "2026-12-27"
     },
     {
+     "n": 8,
+     "title": "What is a CMMS? Features, Benefits, Types, and How it Works",
+     "publisher": "ezo.io",
+     "url": "https://ezo.io/ezofficeinventory/blog/what-is-cmms",
+     "published_at": "2026-12-30"
+    },
+    {
+     "n": 9,
+     "title": "Maintenance Assessment Test",
+     "publisher": "halajeddah.mediaoneonline.com",
+     "url": "https://halajeddah.mediaoneonline.com/academic-papers/f189b7/b2c6b3/maintenance-assessment-test.pdf",
+     "published_at": "2026-12-30"
+    },
+    {
      "n": 10,
-     "title": "Top 10 Best Predictive Maintenance Software In India In 2027 - Inventiva",
-     "publisher": "inventiva.co.in",
-     "url": "https://www.inventiva.co.in/trends/top-10-best-predictive-maintenance-software-in-india-in-2027",
-     "published_at": "2026-12-26"
+     "title": "Homeplus Funding Crunch Fallout Spreads to Tenant Businesses ... Store Operations at Risk From the 10th of Next Month - First-Class Business Newspaper Financial News",
+     "publisher": "en.fnnews.com",
+     "url": "https://en.fnnews.com/news/202612301053577074",
+     "published_at": "2026-12-30"
     },
     {
      "n": 11,
-     "title": "Cenmed Launches Vueline(TM), an Intelligent Laboratory CMMS and Asset Management Platform Built for Life Sciences - Newswire",
-     "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQlJKUlZ6aERwRm1MSmZaOGFuUHEyUFpYRkJNTU1zdVR1LWlfYTBYX3U2R0hTOHloajNOcm9KT1dDTDNHRko2OGZ5UzlwbVlCLWphWUJ6NEtQSEhQOUJFNjE3VlA3NmM3VDdSZ0R2MDR4NGYyWFVCNnc3SWlqMjY5RTg3eDZ4cVdmWkF1WjVKUTlrbDNJZDc4UzREOGFtZFkzVHhNdVhXWlM4ZzdSa0Iya3ZQaGpEbFpjY0ZwV3ktOUFOX2VaM245ZWtoS2RkTWN1V08zU2pMd1ZPVXZfZFpJY1VaTkM?oc=5",
-     "published_at": "2027-01-01"
+     "title": "10 Best Enterprise Asset Management (EAM) Software in 2026",
+     "publisher": "facilio.com",
+     "url": "https://facilio.com/blog/best-eam-software",
+     "published_at": "2026-12-30"
     },
     {
      "n": 12,
-     "title": "IFS Ultimo · Enterprise Fit: Security & Scale (2026)",
-     "publisher": "rfp.wiki",
-     "url": "https://www.rfp.wiki/specialty-industries/manufacturing/enterprise-asset-management-software/ifs-ultimo",
-     "published_at": "2026-12-25"
+     "title": "Senior Engineer, Reliability / Apotex Inc. | Eluta.ca",
+     "publisher": "eluta.ca",
+     "url": "https://www.eluta.ca/spl/senior-engineer-reliability-b0255a2aafb0f42012ace46f29da721d",
+     "published_at": "2026-12-29"
     },
     {
      "n": 13,
-     "title": "US Hard Facilities Management Valuation 2026: Contracts",
-     "publisher": "dealflowagent.com",
-     "url": "https://www.dealflowagent.com/blog/valuing-us-hard-facilities-management-business-2026-contracts-multiples",
-     "published_at": "2026-12-26"
+     "title": "Top 10 Best Maintenance Management Software for 2027 | 9cv9",
+     "publisher": "blog.9cv9.com",
+     "url": "https://blog.9cv9.com/top-10-best-maintenance-management-software-for-2027",
+     "published_at": "2026-12-30"
     },
     {
      "n": 14,
-     "title": "予知保全(予兆保全)とは？予防方法との違いやAIやIoTを活用した導入ステップを紹介 ｜現場と人",
-     "publisher": "kaminashi.jp",
-     "url": "https://kaminashi.jp/media/predictive-maintenance",
-     "published_at": "2026-12-31"
+     "title": "BluePeak Facility Managers targets improved property operations with 18 years of expertise - PM News Nigeria",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdWtsWmxudnowYkR3TG9tSHdFdC15YW5WTE1uQmFHanB2LTZlUmlYdHFzODk0aU5vVXd6YzdJWF92ZjZMRGRsRFNqcEVfclNVM0o1QU1VZEhuRVpsWmdiVGpuMUkwV1lKdXNNYzNWdHNIMTRMM0pnT25VbXRCYzMzY2xJM3R0NVNJR1hJT19HbmcxQkpCUUY0MjJ6UEEtTUZHZGJDeDM5THFUZndmQWV6S1RuYTlOcllCbG42NFRuQzA4QTNXc1U4?oc=5",
+     "published_at": "2027-01-01"
     },
     {
      "n": 15,
-     "title": "Newmark India Appoints Nellie Samuel As Senior Vice President of Business Operations - https://www.facilitiesmanagement-now.com/",
+     "title": "Multisoft Systems Offers IBM Maximo Training to Develop Enterprise Asset Management Skills -- Multisoft Systems | PRLog",
+     "publisher": "prlog.org",
+     "url": "https://www.prlog.org/13192801-multisoft-systems-offers-ibm-maximo-training-to-develop-enterprise-asset-management-skills.html",
+     "published_at": "2026-12-29"
+    },
+    {
+     "n": 16,
+     "title": "Operations & Maintenance",
+     "publisher": "primo.ai",
+     "url": "https://primo.ai/wiki/Operations_%26_Maintenance",
+     "published_at": "2026-12-28"
+    },
+    {
+     "n": 17,
+     "title": "Mr. J’s Story Corner on Instagram: \"Today's trending subject in technology, asset management and facility management: energy optimisatio…\"",
+     "publisher": "instagram.com",
+     "url": "https://www.instagram.com/p/DhgAGhWiUE5",
+     "published_at": "2026-12-28"
+    },
+    {
+     "n": 18,
+     "title": "Irth Asset Integrity - yespress.io",
      "publisher": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWF9uWTN2SnNNMk9wdzVNUUVZaTA0TGxvRTVjRkVXYlNiQmhsZWR1LUpCanBvQ3lYeHI0Y1F0Y25YcHFiWWxKN1BnSmI2YXhITWcwcVZvaHZlc3RhLXMyaUY0LURHYjB5bnNwVkVfQWFLeG5nREdyM1RQRGNvclFjd1FSU1lseHU1YnlrQTFndHBVNzVJMlczbDFSYTdfM1F1RHZwT29adERhcWhSRklMX3BPRlg2d2J5M0ZrV1Rab2xMUl9MU2V6TTFUVENBQWszUXY0UmFxSQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XV0pEZjhTX1phUmpfb1pKYVpxRk5QMjladC1SS2FyTnBIQVZrbjJJangyNmNSN3h3ZjZqUkphelZfNEhJcXlKMFRYOEZOeFM3RWc?oc=5",
      "published_at": "2026-12-31"
+    },
+    {
+     "n": 19,
+     "title": "Digital Twins and Telemetry Drive OEE Gains in Mexico - Mexico Business News",
+     "publisher": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMXc5alNSVkV0aU1XekZiai0wQzlpalFZZzhjaGk1Z0VoQktaVGxMQjZZT0dVWGswS0hQX285UHJqTmVkb0Q1NERYLWgyN0pENDVVT0F1Z29zZ25zZXE3TGdrd0dlYjlrQXJPZ1BvZTNvT0p0ZFVwelRSRlh1ZENrcXZ5WW5jTm9zLXExRnRnalM3ZXhTR2JxNFFB?oc=5",
+     "published_at": "2026-12-31"
+    },
+    {
+     "n": 20,
+     "title": "Predictive vs Preventive Maintenance: Pick per Failure Mode",
+     "publisher": "dnc-automation.com",
+     "url": "https://www.dnc-automation.com/predictive-vs-preventive-maintenance",
+     "published_at": "2026-12-27"
+    },
+    {
+     "n": 21,
+     "title": "Odoo Maintenance Module vs a CMMS | Productoo P4",
+     "publisher": "productoo.com",
+     "url": "https://www.productoo.com/blog/odoo-maintenance-vs-cmms",
+     "published_at": "2026-12-27"
     }
    ]
   }
